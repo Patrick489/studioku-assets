@@ -1,0 +1,8 @@
+{
+  "original_packed_authoring_sha256": "df2838717f03d37259e5b98d56e8bd13e34f90c53577c1eb965e708266b4901a",
+  "monolithic_runtime_sha256": "411f79bb86d1decf4bf61e6cfad3fc71c4a902d43ac06e6f905487a7be1f155c",
+  "portable_export_manifest_sha256": "01e0022536a313fe0e4a74b82c8dc36c43606785137e49958aecd3bfd07487ad",
+  "portable_authoring_sha256": "a26e081c4049147df5c1f2537af26b997170192629f44c1c7461406f9a6448b7",
+  "portable_runtime_loader_sha256": "33c410ad5dec164c306715e0d81dcd472335c94a71559ec918d9a7207f70ac18",
+  "delivery": "Original authoring geometry/UV/transforms retained in external-texture editable copy. Final verified collision belongs to runtime and GLBs, not original authoring auxiliaries. Full runtime delivered as 54 relative editable district libraries plus main scene."
+}

@@ -1,0 +1,306 @@
+{
+  "pass": true,
+  "image_count": 30,
+  "images": [
+    {
+      "path": "textures/00968c3737fddd84a405585cc18fd833a34861e2d42fa6f534e8295dae556248.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/119f0ccb010352f43e10ceb24ca787b878907dc7ba539f0625fefba088eed1d2.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/19b5f1fa1419c80b08bf4625ad87312af0570a231bb081d4343a676b03a7a4f1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/1f8d5cc12f609c516195f24a91daf7246e170df47842a1d9006ac66dca5fa283.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/2e4c2e0775052822a2f203439a29f4448a148cd84f9073f69005dd9094027002.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/3425993f126ebd0b56549f3737ae82058d1198d2311aadd8f882fd731c4d3634.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/3ad858f92627aa40d1c555cfba872d76602a765c47ce5666cf63745be60a3d2e.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/3f0e65c9d97db3aee20b05307d84c6c3aa4dbf1b815069218ee1271a3fbd87c1.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/40bcbc7020e6c9fc168d416b21460589818cbd721911607525e12e75b6fa8a8d.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/41ec20f59f7dbaba34d82289ab10a5600fb634197ad2fb5f4681ef889d3dbe05.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/6a63e846e11fc1f27013856b5f6aaeefe8f89e1d2260e3bf48837c4c0caf6100.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/7453ef990765cf32f1d2669ba82504105552b30e599fc69f0ab4c545f05b2c48.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/7c9545a97a2186c4e3d1b4ca40f4017f01b340e0264ad65d3638c49340b98189.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/7ee0387fd4749a64a9257eae4870ed889ea2bc0507cad1916691c0de8d742dc8.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/851c357318d8d5ac74c9ecba32e356d51b0676009fccafe70763ca9701676057.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/8ce5f0c7f8568143efc91a8c18fd38c0115c2308badfe268a7921d632b10fe7f.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/8e5e787a1ca5403ad67b24975c39b66947d3ae9e15669b5979cbbcdd7702c40d.png",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/96805c3b8da314aa38c3f1d1adf5bc3c2a89cfa177c34cd1ea62f2ac90298852.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/9b7d307618cada3d4c170264e7e4dea0e03f2aa0e007498411dd5d79768dc5f3.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/a2883dd425c85c3de27b80e1c6e6d08ea8ea441f99cc2ca0bf55056bf6b37098.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/a751f5f8b0d317f159e2bcca050fab495c862a1c99083ca973bc2f7d0be1dc7e.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/a944e1c20a34b463e24d94015d9d9fc06d3760dd3a722f1cfd8afd3e01ffc18d.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/b0b359e51388f8132eef5b776b46173b9b3361dedc698d9a50cabbb477e9d236.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/c2f9ce9a490d4aa8d62ea39ec545bf69cb1a29f51b95b24faf2befd9c0f25418.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/c579f4083830b895345839e6e8e9ca5c93d46cd94b2d7e35481c5643a27b580e.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/c739d027ac27472bfc2c4f01b57a0c845e454c079c3e37998f57da7332a778f3.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/cee0c31746f4d482daea48108c400b6a1673c9ae508b98793098f0edff122387.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/deb6faf65c1b4743607f017328863cfec43ffc2c4a87b3e7623b0c6c3dfc389b.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/f125addbc5ad4f58de7854fc5c229d2e5dbb65b26fa9fde421a44474360af156.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    },
+    {
+      "path": "textures/f487a4f79879e405aa8853062cbbf22620470a1d0e04bf2a3443d2f2deeaccf7.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256_verified": true,
+      "png_decode_pass": true
+    }
+  ]
+}

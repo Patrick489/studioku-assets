@@ -1,0 +1,22 @@
+{
+  "Assets/modern_life/delivery_van/delivery_van.glb": {
+    "bytes": 4520204,
+    "sha256": "d0aacf09f513f131c9057a5b311c312eb14cd112004279d8372f60d4a1a67076"
+  },
+  "Assets/nature/flowers_meadow/flowers_meadow.glb": {
+    "bytes": 296844,
+    "sha256": "bdaaf48ebf178c0c4896b098765777dfc4f77e369c8282ead6f717bcf4229f6e"
+  },
+  "Assets/street_props/bicycle_rack/bicycle_rack.glb": {
+    "bytes": 4679836,
+    "sha256": "e227d12d3bba3273c89f0df74c9ca7158974449a9c8925816d13dc546010d24d"
+  },
+  "Assets/street_props/notice_board/notice_board_LOD1.glb": {
+    "bytes": 7131476,
+    "sha256": "a7e08b19fd67d1d3521284ff568744c9c51304bc0e03d29f07cdf7823398a0f4"
+  },
+  "Assets/street_props/street_lamp/street_lamp.glb": {
+    "bytes": 4778940,
+    "sha256": "3a17f6e79d5eeafc7ca6481044f4e993588a22b0c0b08fc9ecac7b565d39612d"
+  }
+}

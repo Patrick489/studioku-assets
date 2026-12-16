@@ -1,0 +1,485 @@
+[
+  {
+    "body_path": "/root/@StaticBody3D@2",
+    "mode": "original",
+    "passed": false,
+    "samples": [
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [
+              134.16667175293,
+              0.0499999932944775,
+              -2.0
+            ],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.203125,
+              0.208984375
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              134.16667175293,
+              0.0,
+              -2.0
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.59375,
+              0.59765625
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.02,
+        "surface_center": [
+          134.16667175293,
+          0.0,
+          -2.0
+        ],
+        "triangle_index": 0
+      },
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": false,
+            "safe_unsafe_motion_fraction": [
+              1.0,
+              1.0
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": false
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": false,
+            "ray_hit_position": [
+              134.16667175293,
+              0.0166666656732559,
+              -396.0
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              1.0,
+              1.0
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": false
+          }
+        ],
+        "passed": false,
+        "sphere_radius_m": 0.00416666626427244,
+        "surface_center": [
+          134.16667175293,
+          0.0166666656732559,
+          -396.0
+        ],
+        "triangle_index": 16
+      },
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": false,
+            "safe_unsafe_motion_fraction": [
+              0.4609375,
+              0.46484375
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              3.0,
+              0.0166666656732559,
+              -397.5
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.484375,
+              0.48828125
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.00416608800246395,
+        "surface_center": [
+          3.0,
+          0.0166666656732559,
+          -397.5
+        ],
+        "triangle_index": 32
+      }
+    ],
+    "shape_class": "ConcavePolygonShape3D",
+    "shape_path": "/root/@StaticBody3D@2/@CollisionShape3D@3",
+    "successful_surface_samples": 2,
+    "surface_orientation": {
+      "boundary_edges_after_position_weld": 0,
+      "closed_manifold": true,
+      "nonmanifold_edges_after_position_weld": 0,
+      "note": "Godot clockwise front faces have negative signed volume when outward. Position welding ignores normal/UV seam vertex splitting; open support surfaces do not receive a closed-volume verdict.",
+      "outward_godot_clockwise": true,
+      "signed_volume_godot_clockwise_m3": -236.999624888102
+    },
+    "tested_surface_samples": 3
+  },
+  {
+    "body_path": "/root/@StaticBody3D@4",
+    "mode": "local_center_preserve_world",
+    "passed": true,
+    "samples": [
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [
+              134.16667175293,
+              0.0499999970197678,
+              -2.0
+            ],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.0595703125,
+              0.0625
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              134.16667175293,
+              0.00000000186264514923096,
+              -2.0
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.41015625,
+              0.4140625
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.02,
+        "surface_center": [
+          134.16667175293,
+          0.0,
+          -2.0
+        ],
+        "triangle_index": 0
+      },
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": false,
+            "safe_unsafe_motion_fraction": [
+              0.47265625,
+              0.4765625
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              134.16667175293,
+              0.0166666656732559,
+              -396.0
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.58984375,
+              0.59375
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.00416666626427244,
+        "surface_center": [
+          134.16667175293,
+          0.0166666656732559,
+          -396.0
+        ],
+        "triangle_index": 16
+      },
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": false,
+            "safe_unsafe_motion_fraction": [
+              0.46875,
+              0.47265625
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              3.0,
+              0.0166666656732559,
+              -397.5
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.47265625,
+              0.4765625
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.00416608800246395,
+        "surface_center": [
+          3.0,
+          0.0166666656732559,
+          -397.5
+        ],
+        "triangle_index": 32
+      }
+    ],
+    "shape_class": "ConcavePolygonShape3D",
+    "shape_path": "/root/@StaticBody3D@4/@CollisionShape3D@5",
+    "successful_surface_samples": 3,
+    "surface_orientation": {
+      "boundary_edges_after_position_weld": 0,
+      "closed_manifold": true,
+      "nonmanifold_edges_after_position_weld": 0,
+      "note": "Godot clockwise front faces have negative signed volume when outward. Position welding ignores normal/UV seam vertex splitting; open support surfaces do not receive a closed-volume verdict.",
+      "outward_godot_clockwise": true,
+      "signed_volume_godot_clockwise_m3": -237.000391642253
+    },
+    "tested_surface_samples": 3
+  },
+  {
+    "body_path": "/root/@StaticBody3D@6",
+    "mode": "world_shift_only",
+    "passed": true,
+    "samples": [
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [
+              -65.8333435058594,
+              0.0249999929219484,
+              198.0
+            ],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.0595703125,
+              0.0625
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              -65.8333435058594,
+              -0.025000000372529,
+              198.0
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.4140625,
+              0.41796875
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.02,
+        "surface_center": [
+          -65.8333358764648,
+          -0.025000000372529,
+          198.0
+        ],
+        "triangle_index": 0
+      },
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": false,
+            "safe_unsafe_motion_fraction": [
+              0.64453125,
+              0.6484375
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              -65.8333435058594,
+              -0.00833333469927311,
+              -196.0
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.71484375,
+              0.71875
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.00416666626427244,
+        "surface_center": [
+          -65.8333358764648,
+          -0.00833333469927311,
+          -196.0
+        ],
+        "triangle_index": 16
+      },
+      {
+        "directions": [
+          {
+            "direction": 1.0,
+            "intended_exterior_front": false,
+            "passed": false,
+            "ray_hit_position": [],
+            "ray_sampled_surface_hit": false,
+            "ray_target_hit": false,
+            "safe_unsafe_motion_fraction": [
+              0.4609375,
+              0.46484375
+            ],
+            "sphere_overlap_target": false,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          },
+          {
+            "direction": -1.0,
+            "intended_exterior_front": true,
+            "passed": true,
+            "ray_hit_position": [
+              -197.0,
+              -0.00833333469927311,
+              -197.5
+            ],
+            "ray_sampled_surface_hit": true,
+            "ray_target_hit": true,
+            "safe_unsafe_motion_fraction": [
+              0.484375,
+              0.48828125
+            ],
+            "sphere_overlap_target": true,
+            "sphere_started_clear": true,
+            "sphere_sweep_blocked": true
+          }
+        ],
+        "passed": true,
+        "sphere_radius_m": 0.00416608800246395,
+        "surface_center": [
+          -197.0,
+          -0.00833333469927311,
+          -197.5
+        ],
+        "triangle_index": 32
+      }
+    ],
+    "shape_class": "ConcavePolygonShape3D",
+    "shape_path": "/root/@StaticBody3D@6/@CollisionShape3D@7",
+    "successful_surface_samples": 3,
+    "surface_orientation": {
+      "boundary_edges_after_position_weld": 0,
+      "closed_manifold": true,
+      "nonmanifold_edges_after_position_weld": 0,
+      "note": "Godot clockwise front faces have negative signed volume when outward. Position welding ignores normal/UV seam vertex splitting; open support surfaces do not receive a closed-volume verdict.",
+      "outward_godot_clockwise": true,
+      "signed_volume_godot_clockwise_m3": -236.999624888102
+    },
+    "tested_surface_samples": 3
+  }
+]

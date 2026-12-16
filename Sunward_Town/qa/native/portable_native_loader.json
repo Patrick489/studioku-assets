@@ -1,0 +1,224 @@
+{
+  "main": "native_runtime/Sunward_Town_Open_Me.blend",
+  "bytes": 114626,
+  "sha256": "33c410ad5dec164c306715e0d81dcd472335c94a71559ec918d9a7207f70ac18",
+  "missing_datablocks_in_build": [],
+  "libraries": [
+    {
+      "path": "//districts/RT_A1_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A1_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A1_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A2_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A2_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A2_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A3_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A3_LOD0.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A3_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A3_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A4_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A4_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_A4_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B1_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B1_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B1_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B2_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B2_LOD0.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B2_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B2_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B3_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B3_LOD0.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B3_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B3_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B4_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B4_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_B4_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C1_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C1_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C1_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C2_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C2_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C2_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C3_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C3_LOD0.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C3_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C3_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C4_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C4_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_C4_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D1_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D1_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D1_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D2_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D2_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D2_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D3_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D3_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D3_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D4_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D4_LOD1.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_D4_LOD2.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_WORLD_COLLISION.blend",
+      "parent": null
+    },
+    {
+      "path": "//districts/RT_WORLD_LOD1.blend",
+      "parent": null
+    }
+  ]
+}

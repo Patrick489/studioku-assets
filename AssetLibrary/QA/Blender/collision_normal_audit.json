@@ -1,0 +1,1694 @@
+[
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__slab.001",
+    "signed_volume": 0.4320001773834292,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__deck.001",
+    "signed_volume": 0.05606244964897346,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__corbel.002",
+    "signed_volume": 0.05135870369345787,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__corbel.003",
+    "signed_volume": 0.051358703693457866,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__top_rail.001",
+    "signed_volume": 0.009800028246661263,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__bottom_rail.001",
+    "signed_volume": 0.005000017285361924,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.011",
+    "signed_volume": 0.0009420784004592862,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.012",
+    "signed_volume": 0.0009420784004592862,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.013",
+    "signed_volume": 0.0009420784004592862,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.014",
+    "signed_volume": 0.0009420801552200301,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.015",
+    "signed_volume": 0.0009420801552200296,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.016",
+    "signed_volume": 0.0009420800455474833,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.017",
+    "signed_volume": 0.0009420801552200294,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.018",
+    "signed_volume": 0.0009420801552200292,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.019",
+    "signed_volume": 0.0009420784004592862,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.020",
+    "signed_volume": 0.0009420784004592867,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.021",
+    "signed_volume": 0.0009420784004592862,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__base_plate.002",
+    "signed_volume": 0.0005039999259710337,
+    "boundary_edges": 24
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__base_plate.003",
+    "signed_volume": 0.000503999925971034,
+    "boundary_edges": 24
+  },
+  {
+    "id": "column",
+    "mesh": "COL_column__post.001",
+    "signed_volume": 0.12000000357627871,
+    "boundary_edges": 24
+  },
+  {
+    "id": "column",
+    "mesh": "COL_column__base.001",
+    "signed_volume": 0.023120000830888762,
+    "boundary_edges": 24
+  },
+  {
+    "id": "column",
+    "mesh": "COL_column__capital.001",
+    "signed_volume": 0.01849598274993859,
+    "boundary_edges": 24
+  },
+  {
+    "id": "corner_external",
+    "mesh": "COL_corner_external__corner_x.001",
+    "signed_volume": 0.7500000111758709,
+    "boundary_edges": 24
+  },
+  {
+    "id": "corner_external",
+    "mesh": "COL_corner_external__vertical_quoin.001",
+    "signed_volume": 0.04319999538660062,
+    "boundary_edges": 24
+  },
+  {
+    "id": "corner_internal",
+    "mesh": "COL_corner_internal__corner_x.001",
+    "signed_volume": 0.7500000111758709,
+    "boundary_edges": 24
+  },
+  {
+    "id": "corner_internal",
+    "mesh": "COL_corner_internal__inside_cover.001",
+    "signed_volume": 0.007499999105930355,
+    "boundary_edges": 24
+  },
+  {
+    "id": "cornice",
+    "mesh": "COL_cornice__lower.001",
+    "signed_volume": 0.03679999984502791,
+    "boundary_edges": 24
+  },
+  {
+    "id": "cornice",
+    "mesh": "COL_cornice__crown.001",
+    "signed_volume": 0.09519999634027478,
+    "boundary_edges": 24
+  },
+  {
+    "id": "cornice",
+    "mesh": "COL_cornice__drip.001",
+    "signed_volume": 0.004799999189376792,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.018",
+    "signed_volume": 0.029866687631603807,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.019",
+    "signed_volume": 0.02986667149861403,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.020",
+    "signed_volume": 0.029866658147176657,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.021",
+    "signed_volume": 0.02986668039957567,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.022",
+    "signed_volume": 0.029866680399575598,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.023",
+    "signed_volume": 0.029866687075299308,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.024",
+    "signed_volume": 0.02986663589477762,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.025",
+    "signed_volume": 0.029866642570491354,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.026",
+    "signed_volume": 0.029866639232634454,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.027",
+    "signed_volume": 0.029866639232634454,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.028",
+    "signed_volume": 0.02986664257049132,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.029",
+    "signed_volume": 0.029866635894777616,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.030",
+    "signed_volume": 0.029866642570491445,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.031",
+    "signed_volume": 0.029866635894777862,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.032",
+    "signed_volume": 0.029866635894777713,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.033",
+    "signed_volume": 0.0298666358947777,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.034",
+    "signed_volume": 0.02986664924620485,
+    "boundary_edges": 24
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.035",
+    "signed_volume": 0.029866662597632383,
+    "boundary_edges": 24
+  },
+  {
+    "id": "foundation_step",
+    "mesh": "COL_foundation_step__plinth.001",
+    "signed_volume": 0.180000014305115,
+    "boundary_edges": 24
+  },
+  {
+    "id": "foundation_step",
+    "mesh": "COL_foundation_step__approach.001",
+    "signed_volume": 0.18000001430511497,
+    "boundary_edges": 24
+  },
+  {
+    "id": "parapet_corner",
+    "mesh": "COL_parapet_corner__wall_x.001",
+    "signed_volume": 0.15000000819563872,
+    "boundary_edges": 24
+  },
+  {
+    "id": "parapet_corner",
+    "mesh": "COL_parapet_corner__coping_x.001",
+    "signed_volume": 0.026450015833974803,
+    "boundary_edges": 24
+  },
+  {
+    "id": "parapet_straight",
+    "mesh": "COL_parapet_straight__wall.001",
+    "signed_volume": 0.2400000131130219,
+    "boundary_edges": 24
+  },
+  {
+    "id": "parapet_straight",
+    "mesh": "COL_parapet_straight__coping.001",
+    "signed_volume": 0.04800002765655617,
+    "boundary_edges": 24
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__canopy.001",
+    "signed_volume": 0.2880000228881841,
+    "boundary_edges": 24
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__fascia.001",
+    "signed_volume": 0.02239997396469562,
+    "boundary_edges": 24
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__wall_bracket.002",
+    "signed_volume": 0.035494913600018635,
+    "boundary_edges": 24
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__mount_plate.002",
+    "signed_volume": 0.0027000002145767255,
+    "boundary_edges": 24
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__wall_bracket.003",
+    "signed_volume": 0.035494913600018635,
+    "boundary_edges": 24
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__mount_plate.003",
+    "signed_volume": 0.0027000002145767255,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_flat",
+    "mesh": "COL_roof_flat__deck.001",
+    "signed_volume": 0.43999999761581404,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__case.001",
+    "signed_volume": 0.4139999986141915,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__fan_recess.001",
+    "signed_volume": 0.011531994907617492,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__isolator.002",
+    "signed_volume": 0.004864000627517675,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__isolator.003",
+    "signed_volume": 0.0048640006275176735,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__drain_pipe.001",
+    "signed_volume": 0.0004500005006791252,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__roof_slope.002",
+    "signed_volume": 4.512094706346944,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__roof_slope.003",
+    "signed_volume": 4.512094706346943,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__ridge_cap.001",
+    "signed_volume": 0.04500003039836996,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__gable.001",
+    "signed_volume": 0.8639999828338603,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__gable_fascia.002",
+    "signed_volume": 0.2684451051873702,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__gable_fascia.003",
+    "signed_volume": 0.2684461883540888,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_middle",
+    "mesh": "COL_roof_pitched_middle__roof_slope.002",
+    "signed_volume": 4.512094706346944,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_middle",
+    "mesh": "COL_roof_pitched_middle__roof_slope.003",
+    "signed_volume": 4.512094706346943,
+    "boundary_edges": 24
+  },
+  {
+    "id": "roof_pitched_middle",
+    "mesh": "COL_roof_pitched_middle__ridge_cap.001",
+    "signed_volume": 0.04500003039836996,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.008",
+    "signed_volume": 0.06859102401524134,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.008",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.009",
+    "signed_volume": 0.06859100779165772,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.009",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.010",
+    "signed_volume": 0.06859101184755359,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.010",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.011",
+    "signed_volume": 0.0685910118475536,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.011",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.012",
+    "signed_volume": 0.06859101184755359,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.012",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.013",
+    "signed_volume": 0.0685910118475536,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.013",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.014",
+    "signed_volume": 0.06859100779165771,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.014",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.015",
+    "signed_volume": 0.06859102401524134,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.015",
+    "signed_volume": 0.0016874984577297525,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__brace.002",
+    "signed_volume": 0.021894863326653413,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__brace.003",
+    "signed_volume": 0.0218948633266534,
+    "boundary_edges": 24
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__module_frame.001",
+    "signed_volume": 0.6343453943138577,
+    "boundary_edges": 24
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__frame_leg.002",
+    "signed_volume": 0.0009749992668626642,
+    "boundary_edges": 24
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__brace.002",
+    "signed_volume": 0.00950833544193341,
+    "boundary_edges": 24
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__frame_leg.003",
+    "signed_volume": 0.0009749992668626637,
+    "boundary_edges": 24
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__brace.003",
+    "signed_volume": 0.00950833544193341,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__wall_substrate.001",
+    "signed_volume": 0.6960000132322319,
+    "boundary_edges": 48
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__glazing.001",
+    "signed_volume": 0.05626000586554426,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__door_kick_panel.001",
+    "signed_volume": 0.024794999960660903,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__threshold.001",
+    "signed_volume": 0.02710400036406515,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__wall_substrate.001",
+    "signed_volume": 0.47999997854232745,
+    "boundary_edges": 48
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__glazing.001",
+    "signed_volume": 0.08236000366836776,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__door_kick_panel.001",
+    "signed_volume": 0.03653999977827068,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__threshold.001",
+    "signed_volume": 0.03718399857950211,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_shop_window",
+    "mesh": "COL_wall_shop_window__wall_substrate.001",
+    "signed_volume": 0.3950000642985114,
+    "boundary_edges": 48
+  },
+  {
+    "id": "wall_shop_window",
+    "mesh": "COL_wall_shop_window__glazing.001",
+    "signed_volume": 0.09268499866958685,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_solid",
+    "mesh": "COL_wall_solid__wall_substrate.001",
+    "signed_volume": 1.2000000178813934,
+    "boundary_edges": 24
+  },
+  {
+    "id": "wall_window",
+    "mesh": "COL_wall_window__wall_substrate.001",
+    "signed_volume": 0.8399999982118604,
+    "boundary_edges": 48
+  },
+  {
+    "id": "wall_window",
+    "mesh": "COL_wall_window__glazing.001",
+    "signed_volume": 0.03976000437915338,
+    "boundary_edges": 24
+  },
+  {
+    "id": "car_compact",
+    "mesh": "COL_car_chassis.001",
+    "signed_volume": 4.141619962344169,
+    "boundary_edges": 24
+  },
+  {
+    "id": "car_compact",
+    "mesh": "COL_car_cabin.001",
+    "signed_volume": 2.5993106628983114,
+    "boundary_edges": 24
+  },
+  {
+    "id": "delivery_van",
+    "mesh": "COL_van_chassis.001",
+    "signed_volume": 6.065387999783992,
+    "boundary_edges": 24
+  },
+  {
+    "id": "delivery_van",
+    "mesh": "COL_van_cargo.001",
+    "signed_volume": 6.388991424766555,
+    "boundary_edges": 24
+  },
+  {
+    "id": "delivery_van",
+    "mesh": "COL_van_cab.001",
+    "signed_volume": 2.5250398560774325,
+    "boundary_edges": 24
+  },
+  {
+    "id": "vending_machine",
+    "mesh": "COL_vending.001",
+    "signed_volume": 1.8487039047164926,
+    "boundary_edges": 24
+  },
+  {
+    "id": "cafe_table",
+    "mesh": "COL_table_top.001",
+    "signed_volume": 0.03605546643305732,
+    "boundary_edges": 72
+  },
+  {
+    "id": "cafe_table",
+    "mesh": "COL_table_pedestal.001",
+    "signed_volume": 0.012671352602711683,
+    "boundary_edges": 48
+  },
+  {
+    "id": "cafe_table",
+    "mesh": "COL_table_base.001",
+    "signed_volume": 0.03665641794214934,
+    "boundary_edges": 48
+  },
+  {
+    "id": "cafe_chair",
+    "mesh": "COL_chair_lower.001",
+    "signed_volume": 0.12484799254024045,
+    "boundary_edges": 24
+  },
+  {
+    "id": "cafe_chair",
+    "mesh": "COL_chair_back.001",
+    "signed_volume": 0.02708999508738543,
+    "boundary_edges": 24
+  },
+  {
+    "id": "patio_umbrella",
+    "mesh": "COL_umbrella_base.001",
+    "signed_volume": 0.0376520184224855,
+    "boundary_edges": 48
+  },
+  {
+    "id": "patio_umbrella",
+    "mesh": "COL_umbrella_pole.001",
+    "signed_volume": 0.012128295142676259,
+    "boundary_edges": 48
+  },
+  {
+    "id": "patio_umbrella",
+    "mesh": "COL_umbrella_canopy.001",
+    "signed_volume": 0.894772760440077,
+    "boundary_edges": 48
+  },
+  {
+    "id": "shop_crate",
+    "mesh": "COL_crate.001",
+    "signed_volume": 0.18772320702806716,
+    "boundary_edges": 24
+  },
+  {
+    "id": "ev_charger",
+    "mesh": "COL_charger.001",
+    "signed_volume": 0.39216000744581214,
+    "boundary_edges": 24
+  },
+  {
+    "id": "ev_charger",
+    "mesh": "COL_cable_reserve.001",
+    "signed_volume": 0.07391999039411566,
+    "boundary_edges": 24
+  },
+  {
+    "id": "tree_broadleaf",
+    "mesh": "COL_MT_tree_broadleaf.001",
+    "signed_volume": 0.36431894817391575,
+    "boundary_edges": 176
+  },
+  {
+    "id": "tree_street_tall",
+    "mesh": "COL_MT_tree_street_tall.001",
+    "signed_volume": 0.27911809461565285,
+    "boundary_edges": 176
+  },
+  {
+    "id": "tree_pine_layered",
+    "mesh": "COL_MT_tree_pine_layered.001",
+    "signed_volume": 0.21159371812729866,
+    "boundary_edges": 176
+  },
+  {
+    "id": "tree_blossom",
+    "mesh": "COL_MT_tree_blossom.001",
+    "signed_volume": 0.10490440162731425,
+    "boundary_edges": 176
+  },
+  {
+    "id": "rock_single",
+    "mesh": "COL_MT_rock_single.001",
+    "signed_volume": 0.461442989149982,
+    "boundary_edges": 198
+  },
+  {
+    "id": "curb_ramp",
+    "mesh": "COL_curb_ramp__ramp.001",
+    "signed_volume": 0.3000000119209289,
+    "boundary_edges": 18
+  },
+  {
+    "id": "drain_channel",
+    "mesh": "COL_drain_channel__drain_bed.001",
+    "signed_volume": 0.023999998182058224,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__base.001",
+    "signed_volume": 0.2800000011920929,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.016",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.017",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.018",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.019",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.020",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.021",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.022",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.023",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.024",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.025",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.026",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.027",
+    "signed_volume": 0.014113501393377824,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.028",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.029",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.030",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.031",
+    "signed_volume": 0.014113501393377827,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__center.001",
+    "signed_volume": 6.480000257492065,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__x_branch.002",
+    "signed_volume": 2.1600000858306885,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__x_branch.003",
+    "signed_volume": 2.1600000858306885,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__y_branch.002",
+    "signed_volume": 2.1600000858306885,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__y_branch.003",
+    "signed_volume": 2.1600000858306885,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_curve",
+    "mesh": "COL_road_curve__curved_roadbed.001",
+    "signed_volume": 11.870452032855548,
+    "boundary_edges": 396
+  },
+  {
+    "id": "road_straight",
+    "mesh": "COL_road_straight__substrate.001",
+    "signed_volume": 4.320000171661377,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__center.001",
+    "signed_volume": 6.480000257492065,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__x_branch.002",
+    "signed_volume": 2.1600000858306885,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__x_branch.003",
+    "signed_volume": 2.1600000858306885,
+    "boundary_edges": 24
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__y_branch.001",
+    "signed_volume": 2.1600000858306885,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__corner_pavement.001",
+    "signed_volume": 0.37591541803504547,
+    "boundary_edges": 84
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.012",
+    "signed_volume": 0.0152148186081144,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.013",
+    "signed_volume": 0.01815089678082423,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.014",
+    "signed_volume": 0.02067510824819612,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.015",
+    "signed_volume": 0.022827833720858427,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.016",
+    "signed_volume": 0.024492936526530867,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.017",
+    "signed_volume": 0.025354861682589304,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.018",
+    "signed_volume": 0.025354861682589304,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.019",
+    "signed_volume": 0.024492936526530867,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.020",
+    "signed_volume": 0.022827833720858427,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.021",
+    "signed_volume": 0.02067510824819612,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.022",
+    "signed_volume": 0.018150896780824235,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.023",
+    "signed_volume": 0.0152148186081144,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__corner_pavement.001",
+    "signed_volume": 1.1277462541051364,
+    "boundary_edges": 156
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.012",
+    "signed_volume": 0.01716613371861392,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.013",
+    "signed_volume": 0.020499349860682373,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.014",
+    "signed_volume": 0.023372601364473233,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.015",
+    "signed_volume": 0.02581594807215294,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.016",
+    "signed_volume": 0.027695588365478186,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.017",
+    "signed_volume": 0.0286685638187536,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.018",
+    "signed_volume": 0.0286685638187536,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.019",
+    "signed_volume": 0.027695588365478183,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.020",
+    "signed_volume": 0.025815943607480143,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.021",
+    "signed_volume": 0.023372601364473236,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.022",
+    "signed_volume": 0.020499349860682373,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.023",
+    "signed_volume": 0.017166131013202246,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__base.001",
+    "signed_volume": 0.7200000286102295,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb.004",
+    "signed_volume": 0.05122000582724792,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb.005",
+    "signed_volume": 0.05121999962836499,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb.006",
+    "signed_volume": 0.05121999962836499,
+    "boundary_edges": 24
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb.007",
+    "signed_volume": 0.05122000582724792,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__post.001",
+    "signed_volume": 0.017248000053405762,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__collar.001",
+    "signed_volume": 0.00180000110864647,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__base.001",
+    "signed_volume": 0.003920000091791153,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor.004",
+    "signed_volume": 1.2873757402647314e-05,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor.005",
+    "signed_volume": 1.2873759565443512e-05,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor.006",
+    "signed_volume": 1.287375740264731e-05,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor.007",
+    "signed_volume": 1.2873759565443512e-05,
+    "boundary_edges": 24
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__post.001",
+    "signed_volume": 0.021870002124309604,
+    "boundary_edges": 24
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__base.001",
+    "signed_volume": 0.002800000095367432,
+    "boundary_edges": 24
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__arrow.002",
+    "signed_volume": 0.027999996513128338,
+    "boundary_edges": 24
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__arrow.003",
+    "signed_volume": 0.028000008434057033,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__base.001",
+    "signed_volume": 0.019200000143051135,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__barrel.001",
+    "signed_volume": 0.05248800625705743,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__flange.001",
+    "signed_volume": 0.009072007518768866,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__dome.001",
+    "signed_volume": 0.013500000938772832,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__side_cap.002",
+    "signed_volume": 0.00486000186681768,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__cap_nut.002",
+    "signed_volume": 0.0001503004135351501,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__side_cap.003",
+    "signed_volume": 0.004860001866817681,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__cap_nut.003",
+    "signed_volume": 0.00015030041353515007,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__front_outlet.001",
+    "signed_volume": 0.008400000256299937,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__front_cap.001",
+    "signed_volume": 0.003744000321149754,
+    "boundary_edges": 24
+  },
+  {
+    "id": "fountain",
+    "mesh": "COL_fountain__basin_profile.001",
+    "signed_volume": 1.848607938354236,
+    "boundary_edges": 1056
+  },
+  {
+    "id": "fountain",
+    "mesh": "COL_fountain__center_pedestal.001",
+    "signed_volume": 0.1490400164794928,
+    "boundary_edges": 24
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg.004",
+    "signed_volume": 0.017839412036437123,
+    "boundary_edges": 24
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg.005",
+    "signed_volume": 0.017839399290521567,
+    "boundary_edges": 24
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg.006",
+    "signed_volume": 0.01783941203643712,
+    "boundary_edges": 24
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg.007",
+    "signed_volume": 0.017839399290521564,
+    "boundary_edges": 24
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__panel_frame.001",
+    "signed_volume": 0.029184000141143765,
+    "boundary_edges": 24
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__planter_body.001",
+    "signed_volume": 0.7526400363159182,
+    "boundary_edges": 24
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_x.002",
+    "signed_volume": 0.011520007095337435,
+    "boundary_edges": 24
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_x.003",
+    "signed_volume": 0.011520007095337436,
+    "boundary_edges": 24
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_y.002",
+    "signed_volume": 0.009600005531311238,
+    "boundary_edges": 24
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_y.003",
+    "signed_volume": 0.009600005531311238,
+    "boundary_edges": 24
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__feet.002",
+    "signed_volume": 0.006300000236928463,
+    "boundary_edges": 24
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__feet.003",
+    "signed_volume": 0.006300000236928461,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__wall_arm.001",
+    "signed_volume": 0.0032400052008051405,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__wall_plate.001",
+    "signed_volume": 0.008639998884200924,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_hanger.002",
+    "signed_volume": 0.00010368018509398531,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_hanger.003",
+    "signed_volume": 0.00010368005634782358,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_board.001",
+    "signed_volume": 0.02887499918416142,
+    "boundary_edges": 24
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_face.001",
+    "signed_volume": 0.0058751998599529225,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__post.001",
+    "signed_volume": 0.0435599983739853,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__base.001",
+    "signed_volume": 0.009000000849366212,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__signal_case.001",
+    "signed_volume": 0.07603200820541411,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__lens.003",
+    "signed_volume": 0.0016939982022048802,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__visor.003",
+    "signed_volume": 0.006422005337238024,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__lens.004",
+    "signed_volume": 0.0016939982022048793,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__visor.004",
+    "signed_volume": 0.006422005337238041,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__lens.005",
+    "signed_volume": 0.0016939982022048789,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__visor.005",
+    "signed_volume": 0.006421993559360816,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__crossing_button_box.001",
+    "signed_volume": 0.00806399931621549,
+    "boundary_edges": 24
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__push_button.001",
+    "signed_volume": 0.00015999988198277,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_00_roof.001",
+    "signed_volume": 1.7361720655617707,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_01_rear_post.001",
+    "signed_volume": 0.046648002640247356,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_02_rear_post.001",
+    "signed_volume": 0.046648002640247356,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_03_rear_glazing.001",
+    "signed_volume": 0.4124119632015239,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_04_left_windbreak.001",
+    "signed_volume": 0.16469699193811416,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_stop_sign",
+    "mesh": "UCX_MT_bus_stop_sign_00_post.001",
+    "signed_volume": 0.02166000031709669,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_stop_sign",
+    "mesh": "UCX_MT_bus_stop_sign_01_route_flag.001",
+    "signed_volume": 0.05277999677002434,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bus_stop_sign",
+    "mesh": "UCX_MT_bus_stop_sign_02_timetable.001",
+    "signed_volume": 0.02671199973320956,
+    "boundary_edges": 24
+  },
+  {
+    "id": "trash_bin",
+    "mesh": "UCX_MT_trash_bin_00_cabinet_envelope.001",
+    "signed_volume": 0.3489678772980376,
+    "boundary_edges": 24
+  },
+  {
+    "id": "recycling_bin",
+    "mesh": "UCX_MT_recycling_bin_00_cabinet_envelope.001",
+    "signed_volume": 0.39251254344065484,
+    "boundary_edges": 24
+  },
+  {
+    "id": "post_box",
+    "mesh": "UCX_MT_post_box_00_pedestal.001",
+    "signed_volume": 0.021760000066757188,
+    "boundary_edges": 24
+  },
+  {
+    "id": "post_box",
+    "mesh": "UCX_MT_post_box_01_mailbox.001",
+    "signed_volume": 0.2082581821845533,
+    "boundary_edges": 24
+  },
+  {
+    "id": "parcel_locker",
+    "mesh": "UCX_MT_parcel_locker_00_cabinet_envelope.001",
+    "signed_volume": 2.666606779812696,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_00_upright.001",
+    "signed_volume": 0.0046079999771118105,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_01_upright.001",
+    "signed_volume": 0.0046079999771118105,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_02_toprail.001",
+    "signed_volume": 0.007199999755620957,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_03_lowerrail.001",
+    "signed_volume": 0.0031679998412132288,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_00_bicycle_envelope.001",
+    "signed_volume": 1.055973056655114,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_00_upright.001",
+    "signed_volume": 0.0046079999771118105,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_01_upright.001",
+    "signed_volume": 0.0046079999771118105,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_02_toprail.001",
+    "signed_volume": 0.007199999755620957,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_03_lowerrail.001",
+    "signed_volume": 0.0031679998412132288,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_00_seat.001",
+    "signed_volume": 0.08775000911951096,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_01_back.001",
+    "signed_volume": 0.1131975091490152,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_02_leg_frame.001",
+    "signed_volume": 0.026460002617836084,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_03_armrest.001",
+    "signed_volume": 0.005320000035166739,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_04_leg_frame.001",
+    "signed_volume": 0.026460002617836084,
+    "boundary_edges": 24
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_05_armrest.001",
+    "signed_volume": 0.005320000035166739,
+    "boundary_edges": 24
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_00_base.001",
+    "signed_volume": 0.046240001661777524,
+    "boundary_edges": 24
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_01_pole.001",
+    "signed_volume": 0.08055000468492507,
+    "boundary_edges": 24
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_02_arm.001",
+    "signed_volume": 0.01458599911320211,
+    "boundary_edges": 24
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_03_luminaire.001",
+    "signed_volume": 0.0411839992053508,
+    "boundary_edges": 24
+  },
+  {
+    "id": "notice_board",
+    "mesh": "UCX_MT_notice_board_00_cabinet.001",
+    "signed_volume": 0.5651519498310102,
+    "boundary_edges": 24
+  },
+  {
+    "id": "notice_board",
+    "mesh": "UCX_MT_notice_board_01_post.001",
+    "signed_volume": 0.014220001163184675,
+    "boundary_edges": 24
+  },
+  {
+    "id": "notice_board",
+    "mesh": "UCX_MT_notice_board_02_post.001",
+    "signed_volume": 0.014220001163184675,
+    "boundary_edges": 24
+  },
+  {
+    "id": "drinking_fountain",
+    "mesh": "UCX_MT_drinking_fountain_00_pedestal.001",
+    "signed_volume": 0.07316699619030957,
+    "boundary_edges": 24
+  },
+  {
+    "id": "drinking_fountain",
+    "mesh": "UCX_MT_drinking_fountain_01_basin.001",
+    "signed_volume": 0.047487996577262916,
+    "boundary_edges": 24
+  }
+]

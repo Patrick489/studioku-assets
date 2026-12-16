@@ -1,0 +1,34 @@
+{
+  "Assets/architecture/exterior_stair/exterior_stair_Collision.glb": {
+    "bytes": 20276,
+    "sha256": "9211e85f27e885b1eba304004003857c9e02d8b8fc479d48d88a4214faf9db87"
+  },
+  "Assets/architecture/solar_rack/solar_rack.glb": {
+    "bytes": 196420,
+    "sha256": "8a7e1ecfa430acfe769e327cb1e789dbf608305a9868e61868929526bbcd4153"
+  },
+  "Assets/nature/tree_street_tall/tree_street_tall_LOD1.glb": {
+    "bytes": 738328,
+    "sha256": "e9f5ed69a81ae19d65ca748e377eef6ac0c04b2727442a8d9f2cba939670e56f"
+  },
+  "Assets/roads/parking_marking/parking_marking.glb": {
+    "bytes": 19304,
+    "sha256": "2135a8b8eb8193dafa15f2474dc385cfe4c3df3f547a073492d3d402a6c4cf48"
+  },
+  "Assets/street_extras/fountain/fountain.glb": {
+    "bytes": 1009364,
+    "sha256": "a498bb5018ede2d43d0c69469ca5916e93d3992c44660bd30390abb2ab8c5cef"
+  },
+  "Assets/street_extras/shop_hanging_sign/shop_hanging_sign_Collision.glb": {
+    "bytes": 7176,
+    "sha256": "da002f760c48c53d8db20ad4306d036e1c63221c08bda1bf0044581a2e60982d"
+  },
+  "Assets/street_props/bench/bench.glb": {
+    "bytes": 10971352,
+    "sha256": "f5db2d63fb6b7c62e8f6ac0b60b38f6c136a0849ca5bc02a0a1c1770dafbb06d"
+  },
+  "Assets/street_props/parcel_locker/parcel_locker.glb": {
+    "bytes": 8145708,
+    "sha256": "f70b0724c3024364b717de1da30e71ff1bd92fefafd54bd4960e1a4717ebde10"
+  }
+}

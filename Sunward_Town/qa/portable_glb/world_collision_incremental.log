@@ -1,0 +1,15 @@
+Extensions: writing cache failed ([Errno 30] Read-only file system: '<build-home>/.config/blender').
+08:21:05 | INFO: Data are loaded, start creating Blender stuff
+08:21:05 | INFO: Blender create Mesh node 400M_CONTINUOUS_PERIMETER_WALK_shared_mesh.002
+08:21:05 | INFO: Blender create Mesh node 400x400m_ground_slab_shared_mesh.002
+08:21:05 | INFO: Blender create Mesh node CONNECTED_6M_CARRIAGEWAY_10_STREETS_shared_mesh.003
+08:21:05 | INFO: Blender create Mesh node CONTINUOUS_2M_FLUSH_SIDEWALKS_shared_mesh.002
+08:21:05 | INFO: Blender create Mesh node LEVEL_CORNER_J_00_-4_-4_shared_mesh.002
+08:21:05 | INFO: Blender create Mesh node RAISED_TABLE_J_00_shared_mesh.002
+08:21:05 | INFO: Blender create Mesh node VEHICLE_APPROACH_SLOPE_J_00_E_shared_mesh.002
+08:21:05 | INFO: Blender create Mesh node WORLD_UNION_CONTINUOUS_WALK_NETWORK_shared_mesh.003
+08:21:05 | INFO: glTF import finished in 0.18s
+PORTABLE_WORLD_COLLISION_UPDATE_PASS {"sha256": "7d9df54206f5b65d323c8e31eba1ada86b0b5cc570973db17b97c3ab9aa50efb", "triangles": 127036, "mesh_objects": 8, "retained_sha_verified_actual_imports": 53, "total_passed": 54}
+Blender 4.3.2
+
+Blender quit

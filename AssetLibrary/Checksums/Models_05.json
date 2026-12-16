@@ -1,0 +1,114 @@
+{
+  "Assets/architecture/balcony_railing/balcony_railing_Collision.glb": {
+    "bytes": 17124,
+    "sha256": "f8dd3f3864e150d5c07e36d0052c5134e452442615f36e0b10d3b70c3d8735b8"
+  },
+  "Assets/architecture/porch_canopy/porch_canopy_Collision.glb": {
+    "bytes": 6996,
+    "sha256": "185872454a281566fbde36bc45ebcc42e97f1fe8453ab85bcac9b839eed523e0"
+  },
+  "Assets/architecture/roof_hvac/roof_hvac_Collision.glb": {
+    "bytes": 5952,
+    "sha256": "8313f06aac12eee4d8fb6cf69b0f32c441817496e50579df4a76cde5ff8d0a3e"
+  },
+  "Assets/architecture/roof_pitched_end/roof_pitched_end_Collision.glb": {
+    "bytes": 6972,
+    "sha256": "4a42f31a7dfb6d5bede5952eb113525e299a998440c1f05f4331010abdc23dbb"
+  },
+  "Assets/architecture/wall_entry/wall_entry_Collision.glb": {
+    "bytes": 6188,
+    "sha256": "e4eec6e297a4919d51900f09be17c6855aaa85ef080ffc986152bab93fb2acda"
+  },
+  "Assets/architecture/wall_shop_window/wall_shop_window_Collision.glb": {
+    "bytes": 4028,
+    "sha256": "e8f8ec0542e0cc1993f5a3b5b5053d0079137745a2c6ad1c3e2eb79b139090ca"
+  },
+  "Assets/architecture/wall_window/wall_window_Collision.glb": {
+    "bytes": 4012,
+    "sha256": "63bbbc7f21bed1de40385a1a59ff709a2401bc1be8ad1da92cc9aa5d97d958bc"
+  },
+  "Assets/modern_life/cafe_table/cafe_table_Collision.glb": {
+    "bytes": 8260,
+    "sha256": "eeebec5920fad257458119fda7c1d19378b787e42594a78e535ee53c75d8acaf"
+  },
+  "Assets/modern_life/patio_umbrella/patio_umbrella_Collision.glb": {
+    "bytes": 7100,
+    "sha256": "25c52f28ae21a6cce2466f9bd304092905210cd8fdfc25d4e4293620e44f3d71"
+  },
+  "Assets/modern_life/shop_crate/shop_crate_Collision.glb": {
+    "bytes": 1840,
+    "sha256": "f154578a6cdd027fc01d1b78e4fe56c8ee3e767c76081cbf0a955257816db6e9"
+  },
+  "Assets/nature/shrub_leafy/shrub_leafy.glb": {
+    "bytes": 455496,
+    "sha256": "7b5b1f7373ccfd09882ef462199d7e2627e5246998cbae89342ad34f34ec47bb"
+  },
+  "Assets/nature/tree_blossom/tree_blossom_Collision.glb": {
+    "bytes": 5676,
+    "sha256": "a5144c5fd7cf88f776364639f21bec4c770374d9845f6314bd9d4e1c71f730fd"
+  },
+  "Assets/nature/tree_broadleaf/tree_broadleaf_Collision.glb": {
+    "bytes": 5680,
+    "sha256": "641df56d19c6875e699250a91b78b1f7bd8c8c6f4ce401a62e3e160cc2210cb8"
+  },
+  "Assets/nature/tree_pine_layered/tree_pine_layered_Collision.glb": {
+    "bytes": 5688,
+    "sha256": "ff5ed16ce5580880f8a51c832a7bbaa337194c72b3769ebb64e55864a7bf2357"
+  },
+  "Assets/nature/tree_street_tall/tree_street_tall_Collision.glb": {
+    "bytes": 5684,
+    "sha256": "89f9dae8fe2bc9021bc1c61b714cbadf8f6b0ed3d5f30da2522a161f1fa673d1"
+  },
+  "Assets/roads/crosswalk_marking/crosswalk_marking.glb": {
+    "bytes": 68332,
+    "sha256": "404eb0d608dc59e2d7fa1c9d7222dd371a7d7d765b8979ba2986a3d45c999244"
+  },
+  "Assets/roads/plaza_paving/plaza_paving_Collision.glb": {
+    "bytes": 19400,
+    "sha256": "951aebb3512177960ab7c01a239cd35174beb60acd357b3b4c9a98c7a36b6e91"
+  },
+  "Assets/street_extras/bollard/bollard_Collision.glb": {
+    "bytes": 8192,
+    "sha256": "1f49df61cc8bc21d5303129b259e8e382238add1e828ab1d39a0b3d0ce9ff66a"
+  },
+  "Assets/street_extras/fire_hydrant/fire_hydrant_Collision.glb": {
+    "bytes": 11584,
+    "sha256": "5b3c85a71ff2d4b27ae9c782b1170c8ebd313e3cc406ad3f7c08aac8b0d90398"
+  },
+  "Assets/street_extras/planter/planter_Collision.glb": {
+    "bytes": 8016,
+    "sha256": "e016baff607658ca13379a6cc516eef9a770be270e58bea86275b2a60b58533d"
+  },
+  "Assets/street_extras/traffic_light/traffic_light_Collision.glb": {
+    "bytes": 12616,
+    "sha256": "4d1348d4e6337a64f62a190b6681c7cec42b812182c0735208f40676a4dfd1f8"
+  },
+  "Assets/street_props/bench/bench_Collision.glb": {
+    "bytes": 9484,
+    "sha256": "9a55da473745a1dbea30e5a65523f98fae1b3f80fcc04a1e79ef7e81b5917ce8"
+  },
+  "Assets/street_props/bicycle/bicycle_Collision.glb": {
+    "bytes": 7904,
+    "sha256": "aa29680a8e5023a95a82161f64ff97f4923c51f7117fff386e96a140952543f9"
+  },
+  "Assets/street_props/bus_shelter/bus_shelter_Collision.glb": {
+    "bytes": 7940,
+    "sha256": "7b3bbd2ecefb28e8a684e038d3c56ee1b6cd4233d228d43c0d614856c5af7741"
+  },
+  "Assets/street_props/bus_shelter/bus_shelter_LOD1.glb": {
+    "bytes": 4823436,
+    "sha256": "c7d9a0aebedf41b669d6fe7c9ee14782821a94e1851cf677a0c2ad4a7288d182"
+  },
+  "Assets/street_props/bus_stop_sign/bus_stop_sign.glb": {
+    "bytes": 7313800,
+    "sha256": "add83f06894d85d59e529c7c19626cc7cc6b8ea9c8c6dabd4b59a67427746962"
+  },
+  "Assets/street_props/parcel_locker/parcel_locker_LOD1.glb": {
+    "bytes": 7346616,
+    "sha256": "4c6f1bfa209b9241bbe62af7749b38139109bd4f5838d4cbf2621478d1e32e48"
+  },
+  "Assets/street_props/street_lamp/street_lamp_Collision.glb": {
+    "bytes": 6440,
+    "sha256": "79b3d95034853a7ca812a16275e10232b81191095dcbabe9816fabaec464d381"
+  }
+}

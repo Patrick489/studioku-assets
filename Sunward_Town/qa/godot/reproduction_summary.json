@@ -1,0 +1,501 @@
+{
+  "status": "passed_structural_and_static_physics_checks",
+  "phases": [
+    {
+      "command": [
+        "/usr/local/bin/godot",
+        "--headless",
+        "--path",
+        "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/town_portable_execution_20261019",
+        "--import"
+      ],
+      "exit_code": 0,
+      "seconds": 63.56203386699781,
+      "error_lines": [],
+      "log": "godot_import.log"
+    },
+    {
+      "command": [
+        "/usr/local/bin/godot",
+        "--headless",
+        "--path",
+        "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/town_portable_execution_20261019",
+        "--script",
+        "validate_imports.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 10.696795737996581,
+      "error_lines": [],
+      "log": "godot_runtime.log"
+    },
+    {
+      "command": [
+        "/usr/local/bin/godot",
+        "--headless",
+        "--path",
+        "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/town_portable_execution_20261019",
+        "--script",
+        "validate_default_assembly.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 6.281357168998511,
+      "error_lines": [],
+      "log": "godot_assembly.log"
+    }
+  ],
+  "godot_summary": {
+    "asset_count": 54,
+    "assets_with_physics_colliders": 17,
+    "coverage_note": "Structural pass is not visual sign-off, gameplay QA, target-device performance, or Unity/Unreal certification. Missing collision contracts remain explicitly unverified.",
+    "failed": 0,
+    "passed": 54,
+    "status": "passed",
+    "warnings": 0
+  },
+  "assembly_summary": {
+    "bounds_godot_yup": [
+      [
+        0.0,
+        -0.680000007152557,
+        -400.0
+      ],
+      [
+        400.0,
+        11.3851909637451,
+        0.0
+      ]
+    ],
+    "character_route_tests": [
+      {
+        "end_blender_xyz": [
+          75.0,
+          10.0,
+          0.400000095367432
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "south_road",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          40.0,
+          10.0,
+          0.400000095367432
+        ],
+        "start_clear": true,
+        "support_end_y_m": 9.68575477600098e-08,
+        "support_heights_expected": true,
+        "support_start_y_m": 9.68575477600098e-08
+      },
+      {
+        "end_blender_xyz": [
+          105.0,
+          165.0,
+          0.400000095367432
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "market_west_road",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          105.0,
+          130.0,
+          0.400000095367432
+        ],
+        "start_clear": true,
+        "support_end_y_m": 9.68575477600098e-08,
+        "support_heights_expected": true,
+        "support_start_y_m": 9.68575477600098e-08
+      },
+      {
+        "end_blender_xyz": [
+          260.0,
+          200.0,
+          0.400000095367432
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "central_road",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          225.0,
+          200.0,
+          0.400000095367432
+        ],
+        "start_clear": true,
+        "support_end_y_m": 9.68575477600098e-08,
+        "support_heights_expected": true,
+        "support_start_y_m": 9.68575477600098e-08
+      },
+      {
+        "end_blender_xyz": [
+          295.0,
+          355.0,
+          0.400000095367432
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "north_east_road",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          295.0,
+          320.0,
+          0.400000095367432
+        ],
+        "start_clear": true,
+        "support_end_y_m": 9.68575477600098e-08,
+        "support_heights_expected": true,
+        "support_start_y_m": 9.68575477600098e-08
+      },
+      {
+        "end_blender_xyz": [
+          75.0,
+          14.0,
+          0.464999854564667
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "south_sidewalk",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          40.0,
+          14.0,
+          0.464999973773956
+        ],
+        "start_clear": true,
+        "support_end_y_m": 0.0649998486042023,
+        "support_heights_expected": true,
+        "support_start_y_m": 0.0649999678134918
+      },
+      {
+        "end_blender_xyz": [
+          109.0,
+          165.0,
+          0.465000092983246
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "west_market_sidewalk",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          109.0,
+          130.0,
+          0.465000092983246
+        ],
+        "start_clear": true,
+        "support_end_y_m": 0.0650000870227814,
+        "support_heights_expected": true,
+        "support_start_y_m": 0.0650000870227814
+      },
+      {
+        "end_blender_xyz": [
+          75.0,
+          397.5,
+          0.464999854564667
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "north_perimeter_walk",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          40.0,
+          397.5,
+          0.464999973773956
+        ],
+        "start_clear": true,
+        "support_end_y_m": 0.0649998486042023,
+        "support_heights_expected": true,
+        "support_start_y_m": 0.0649999678134918
+      },
+      {
+        "end_blender_xyz": [
+          397.5,
+          260.0,
+          0.465000092983246
+        ],
+        "end_clear": true,
+        "ground_below_end": true,
+        "ground_below_start": true,
+        "id": "east_perimeter_walk",
+        "passed": true,
+        "safe_unsafe_motion_fraction": [
+          1.0,
+          1.0
+        ],
+        "sphere_radius_m": 0.35,
+        "start_blender_xyz": [
+          397.5,
+          225.0,
+          0.465000092983246
+        ],
+        "start_clear": true,
+        "support_end_y_m": 0.0650000870227814,
+        "support_heights_expected": true,
+        "support_start_y_m": 0.0650000870227814
+      }
+    ],
+    "collision_file_count": 17,
+    "collision_files": [
+      {
+        "id": "WORLD",
+        "path": "res://assets/Collision/WORLD.glb",
+        "scope": "Continuous physical support surfaces only. Visual crosswalk stripes and road paint explicitly excluded.",
+        "sha256": "7d9df54206f5b65d323c8e31eba1ada86b0b5cc570973db17b97c3ab9aa50efb"
+      },
+      {
+        "id": "A1",
+        "path": "res://assets/Collision/A1.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "4b0c9ba990037054eb5797bd80abd5f5b4848ebe9384f15f6384998c16e4dbff"
+      },
+      {
+        "id": "A2",
+        "path": "res://assets/Collision/A2.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "b820b87bdbcffbb8bba797be2b8584ec7b78e348af1f608fc944052ebfde7e1b"
+      },
+      {
+        "id": "A3",
+        "path": "res://assets/Collision/A3.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "9ede968215a209b604f75f78a059d43693c434a0143e2dc3e7a6211f5e457a6d"
+      },
+      {
+        "id": "A4",
+        "path": "res://assets/Collision/A4.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "344be2e9b0f16cad31c176899aee59dee4019c9cb64941bf27573caaea3be0c4"
+      },
+      {
+        "id": "B1",
+        "path": "res://assets/Collision/B1.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "240aeebd1373e06a9003a4df227d84257439e8fb78e17d2f4c61ae1ffe3d4155"
+      },
+      {
+        "id": "B2",
+        "path": "res://assets/Collision/B2.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "78b6132537da68c153d7ec75c2799ae448c84f3fb480c1d83befb0a72b0211c1"
+      },
+      {
+        "id": "B3",
+        "path": "res://assets/Collision/B3.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "ed7c00170847358c44bb063dfad3512def1a64de3b713d1a800090ae1cb4a591"
+      },
+      {
+        "id": "B4",
+        "path": "res://assets/Collision/B4.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "68352e4450a47edc8d55898d68dcff19cd8f6728b3423cc6d9b199bbadc813c8"
+      },
+      {
+        "id": "C1",
+        "path": "res://assets/Collision/C1.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "a9754c997b3b75053d91ca3c3a935a7bc8b85469d74f606a70909a2157ec6774"
+      },
+      {
+        "id": "C2",
+        "path": "res://assets/Collision/C2.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "e0004eed9c799bff35a75786ee64f3dc07716d8b3e161729c6d74027d10b337a"
+      },
+      {
+        "id": "C3",
+        "path": "res://assets/Collision/C3.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "64dc89271725335e8b86971c1ec47754d5b2de4362fa96e79db0786089e779cc"
+      },
+      {
+        "id": "C4",
+        "path": "res://assets/Collision/C4.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "74df96001b36d80ff293cfb048b1dad1713da2d9073dad3fdc40508867bc3cce"
+      },
+      {
+        "id": "D1",
+        "path": "res://assets/Collision/D1.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "e2b6af9eb092f87d822ec7654237dcb18a9b1867f4b0d4058297b1863e0a53ca"
+      },
+      {
+        "id": "D2",
+        "path": "res://assets/Collision/D2.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "c97619142ba3320e7e30ce3e5bb62aebced619ad653d5123b7c214b1909754a5"
+      },
+      {
+        "id": "D3",
+        "path": "res://assets/Collision/D3.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "aa75d1053eb0d37e8eb3de27676d3ec13264f6ff3660e463d495a949ea97da28"
+      },
+      {
+        "id": "D4",
+        "path": "res://assets/Collision/D4.glb",
+        "scope": "Existing closed building-mass collision candidates only, excludes props and soft vegetation; no interior access",
+        "sha256": "a246a62f9dded0f0a536216136419c7b065515655ee65662f5058f51f4de9f67"
+      }
+    ],
+    "default_count": 17,
+    "defaults": [
+      {
+        "id": "WORLD",
+        "path": "res://assets/Scene_LOD1/WORLD.glb",
+        "sha256": "8f94da5e2f19ed0fffff7aae5bcd1711c04ce3f9878802baca6360aab4cf5150"
+      },
+      {
+        "id": "A1",
+        "path": "res://assets/Scene_LOD1/A1.glb",
+        "sha256": "f13e4427a31b8d126f9ccd63c952dec7a9f7c0a9e0959c26aadd3c8edc94d6ce"
+      },
+      {
+        "id": "A2",
+        "path": "res://assets/Scene_LOD1/A2.glb",
+        "sha256": "1f2e6cb14d92d27e835d3716e72a6acd49ac38fa782c142443df097f6b1cf721"
+      },
+      {
+        "id": "A3",
+        "path": "res://assets/Scene_LOD1/A3.glb",
+        "sha256": "c678be5522ef2fd2569a6be225102a8ba2fabceaf40ac75b4a0db2b4e295d600"
+      },
+      {
+        "id": "A4",
+        "path": "res://assets/Scene_LOD1/A4.glb",
+        "sha256": "6c65b54a2e57b6f536e69d33e90dcce92f154dfdb3b84f960f20f33a2fb75183"
+      },
+      {
+        "id": "B1",
+        "path": "res://assets/Scene_LOD1/B1.glb",
+        "sha256": "47860945be5164a93a888cdd029ddc73b2c4b1a5c9076b10c6042e6856826d1a"
+      },
+      {
+        "id": "B2",
+        "path": "res://assets/Scene_LOD1/B2.glb",
+        "sha256": "d8daa60f1fb5631f21ee0778891b99f1b7fdcdcf0cdbbafd4889203ea46c0619"
+      },
+      {
+        "id": "B3",
+        "path": "res://assets/Scene_LOD1/B3.glb",
+        "sha256": "771acf491c9a05e14dcc75dd6c0703f10a193761510690d23b8e2cb9060c6aac"
+      },
+      {
+        "id": "B4",
+        "path": "res://assets/Scene_LOD1/B4.glb",
+        "sha256": "176be54c7b348b449afc438e36c47c2b0d8643edc218ffdcf740c758ce8624e9"
+      },
+      {
+        "id": "C1",
+        "path": "res://assets/Scene_LOD1/C1.glb",
+        "sha256": "a84074681476bde6d4786eb748e8de3f224fa89c7cf9d016edc1f18d26d112bb"
+      },
+      {
+        "id": "C2",
+        "path": "res://assets/Scene_LOD1/C2.glb",
+        "sha256": "26f36ccb689ae0326ca1b6cb02fe7ebd061e11e2f5662c146279438cb2205e05"
+      },
+      {
+        "id": "C3",
+        "path": "res://assets/Scene_LOD1/C3.glb",
+        "sha256": "a108a572beb68d9ff812aa388628e94ce1ae1cfc00ef720b16af6752bd247a6d"
+      },
+      {
+        "id": "C4",
+        "path": "res://assets/Scene_LOD1/C4.glb",
+        "sha256": "4619960b44e09a17aa184076d13b80ff4287550c589b0619bc83dbd08d61b87f"
+      },
+      {
+        "id": "D1",
+        "path": "res://assets/Scene_LOD1/D1.glb",
+        "sha256": "3fcb817a417611bff4dfd4335a1f27a3e541610fecc803fec2d4df5397526fd1"
+      },
+      {
+        "id": "D2",
+        "path": "res://assets/Scene_LOD1/D2.glb",
+        "sha256": "b09dd7b9a2176b58ff8525317d5012b93688ec7473d1cd9e455aff7034a7414e"
+      },
+      {
+        "id": "D3",
+        "path": "res://assets/Scene_LOD1/D3.glb",
+        "sha256": "0c283f7c84a30dee52405ee28e5166073216bace5549ba5d6da646194d41e8db"
+      },
+      {
+        "id": "D4",
+        "path": "res://assets/Scene_LOD1/D4.glb",
+        "sha256": "cba6e0e5a8e19e81d09a8270f3f51d58454f2042bc27d18a7f9501463bb64883"
+      }
+    ],
+    "dimensions_m": [
+      400.0,
+      12.0651912689209,
+      400.0
+    ],
+    "errors": [],
+    "fps_tested": false,
+    "graphics_rendered": false,
+    "limits": [
+      "Collision scope is supplied building exterior envelopes plus world support surfaces; props/trees and full player navigation are not certified",
+      "No interiors, automatic streaming, runtime LOD switching, graphics rendering, FPS, or target-device certification tested",
+      "Collision GLBs require explicit StaticBody3D/trimesh construction with local shape centering and compensating transforms shown in this harness"
+    ],
+    "node_classes": {
+      "CollisionShape3D": 410,
+      "MeshInstance3D": 674,
+      "Node3D": 101,
+      "StaticBody3D": 410
+    },
+    "physics_shape_count": 410,
+    "scope": "Simultaneously load recommended default files plus explicitly supplied collision proxies; no alternate visual LOD is loaded",
+    "status": "passed",
+    "tested_surface_samples": 1230,
+    "visible_mesh_instances": 538
+  },
+  "scope": "Exact-hash 54 town GLBs and verified texture dependencies; 17 default visual files plus 17 supplied collision files in one scene. Includes deterministic exterior and 0.35m character-scale sampled physics. No complete game/navigation claim",
+  "limits": [
+    "KHR_materials_ior is unsupported by this recorded build; source glass IOR is not applied",
+    "No rendered screenshot, GPU/FPS, optical sign-off, dynamic body behavior, automatic LOD switching or Unity/Unreal certification"
+  ]
+}

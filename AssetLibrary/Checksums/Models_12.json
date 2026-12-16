@@ -1,0 +1,118 @@
+{
+  "Assets/architecture/cornice/cornice_LOD1.glb": {
+    "bytes": 1415400,
+    "sha256": "d98771ed870aa547c1288c63b670e18280e1bece569c7d50a353d7bd831dd00f"
+  },
+  "Assets/architecture/foundation_step/foundation_step.glb": {
+    "bytes": 719356,
+    "sha256": "0fa1db6a9b30a5ebca5ebb9f764cce0e382255f6a89bf41584d1f9d558b67b47"
+  },
+  "Assets/architecture/foundation_step/foundation_step_LOD1.glb": {
+    "bytes": 710468,
+    "sha256": "6a01f65cc08e27d2b91173a96e4b8487c34734d140678f6f8ada1593fa7e7a4b"
+  },
+  "Assets/architecture/parapet_straight/parapet_straight_LOD1.glb": {
+    "bytes": 1413992,
+    "sha256": "32a3908aebd4c411a9b034d24d2a59c1039217cf4414961101047cea1b22b666"
+  },
+  "Assets/architecture/roof_flat/roof_flat_LOD1.glb": {
+    "bytes": 1414032,
+    "sha256": "8b5bc67f7b41cac6d9080e1aad2705f273b4a447f464b880170cf5c143c57a66"
+  },
+  "Assets/architecture/roof_pitched_middle/roof_pitched_middle.glb": {
+    "bytes": 799272,
+    "sha256": "5a83865f150c783d3ca40e5a17002a9eaea38bc5e3c8fdfce65b522cfb89a048"
+  },
+  "Assets/architecture/shop_awning/shop_awning.glb": {
+    "bytes": 790464,
+    "sha256": "d94424069193e7950c998a69c7a9349d716dc0ffc51a45180f8779e94292ff2f"
+  },
+  "Assets/modern_life/ev_charger/ev_charger.glb": {
+    "bytes": 951476,
+    "sha256": "52f5a70d5155e3f46df2fffc813407cc5650bb2061825cd2c09806406f71fba4"
+  },
+  "Assets/modern_life/shop_crate/shop_crate.glb": {
+    "bytes": 894184,
+    "sha256": "4b5fdd31b7979ab9d909435159e63c750f01b102b6e070baf4f5b597cdda83c8"
+  },
+  "Assets/nature/fern_arching/fern_arching.glb": {
+    "bytes": 497492,
+    "sha256": "e59b23b9701c7be69e57af65285d0c60f59b52c3ca9c6f643813532954f1c71c"
+  },
+  "Assets/nature/fern_arching/fern_arching_LOD1.glb": {
+    "bytes": 373576,
+    "sha256": "94d423fb3c8a9972fcd8b5593ca4bf80a3118eb3626d45d4b18c3b650f8eee1e"
+  },
+  "Assets/nature/grass_arching/grass_arching_LOD1.glb": {
+    "bytes": 197004,
+    "sha256": "de4211b854b0bce087a171a84df516fbc53c415d5ab932f4cb5c37396dc7ab09"
+  },
+  "Assets/nature/grass_upright/grass_upright.glb": {
+    "bytes": 210880,
+    "sha256": "2695dcda688d122a5eb58563d0e40e6c193ce62b3fc80a4935513cd05ac61a6e"
+  },
+  "Assets/nature/grass_upright/grass_upright_LOD1.glb": {
+    "bytes": 193336,
+    "sha256": "2453e0c63dc64d16de7c6fcaff10c02274d8548fe97d70087fc52e4c3226286c"
+  },
+  "Assets/nature/shrub_leafy/shrub_leafy_LOD1.glb": {
+    "bytes": 398876,
+    "sha256": "1322fb2020ceca4a0bb578e9afdb465bef982b63c3e724afc4ac2b3cc59b96e7"
+  },
+  "Assets/nature/tree_blossom/tree_blossom.glb": {
+    "bytes": 714700,
+    "sha256": "a92bc2e490c5d4cc690d12232e072d6f712d10fa26eb28724197fad3820a4e08"
+  },
+  "Assets/nature/tree_blossom/tree_blossom_LOD1.glb": {
+    "bytes": 552468,
+    "sha256": "5b73240a9fb9ca691b7c22d73eeb41609f634f271ebc9042f6173f14ed6bf7d7"
+  },
+  "Assets/nature/tree_pine_layered/tree_pine_layered.glb": {
+    "bytes": 849804,
+    "sha256": "c981668b40a0669d04a8285e2515675929fc098e85b5f3f81d43de030c7383a9"
+  },
+  "Assets/nature/tree_pine_layered/tree_pine_layered_LOD1.glb": {
+    "bytes": 552356,
+    "sha256": "634aee0eb89d6efbd2568a863bfcba187f11bd21a43487e8750b71cd5dac6f89"
+  },
+  "Assets/nature/tree_street_tall/tree_street_tall.glb": {
+    "bytes": 1026240,
+    "sha256": "c381d4b6cd1dfb2c665f304bab3313fb38fce11b17fdedaf02d318d66be0bd41"
+  },
+  "Assets/roads/drain_channel/drain_channel.glb": {
+    "bytes": 894808,
+    "sha256": "5239b4385e65fe89f61b52289f84b57499e7bd325ffa78aaaecd8aff33d02d7c"
+  },
+  "Assets/roads/drain_channel/drain_channel_LOD1.glb": {
+    "bytes": 860916,
+    "sha256": "53682bb889da3dbedf988c5061ae831b3a973b0b88bea671b20efe6c17f6d21d"
+  },
+  "Assets/roads/road_cross_junction/road_cross_junction.glb": {
+    "bytes": 724036,
+    "sha256": "77cf8857d11c713cdb2d6841ab8cd988e27d1b1bf104536c9442c6905d5fc005"
+  },
+  "Assets/roads/road_curve/road_curve.glb": {
+    "bytes": 722820,
+    "sha256": "bd2141685922f39f975ad4ead45635ea28094a60ab48186896deaf500bdae945"
+  },
+  "Assets/roads/road_straight/road_straight.glb": {
+    "bytes": 723416,
+    "sha256": "d908e256e522ba7e90c76cc174790fe6cc125f1c2c438a3a93b292bb80a02708"
+  },
+  "Assets/roads/road_t_junction/road_t_junction.glb": {
+    "bytes": 722632,
+    "sha256": "99eff68471a78d1377593b66e43c5448d28cce91bdc72d25b527b2932ab75c3b"
+  },
+  "Assets/street_extras/fire_hydrant/fire_hydrant.glb": {
+    "bytes": 985856,
+    "sha256": "57071a6cb049eae7abae420be4c2a430384c064777eaccdc120d34bd2241f1e2"
+  },
+  "Assets/street_extras/fire_hydrant/fire_hydrant_LOD1.glb": {
+    "bytes": 874576,
+    "sha256": "6d75970422c8ad2bfe04519c7ddea1ad0dc4cec4d356405f16bc196c28de4524"
+  },
+  "Assets/street_extras/shop_hanging_sign/shop_hanging_sign.glb": {
+    "bytes": 1459680,
+    "sha256": "3f12d3c5e5a73282070409afd0d06f4f18f93c2d7645c8e76d1e761a87d67bc1"
+  }
+}
