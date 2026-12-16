@@ -1,0 +1,1758 @@
+{
+  "utc": "2026-10-19T15:22:23.993330+00:00",
+  "assets_compared": 175,
+  "only_compression_parameter_changed": true,
+  "unexpected_differences": [],
+  "assets": [
+    {
+      "id": "balcony_platform",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "balcony_railing",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "balcony_railing",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "column",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "corner_external",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "corner_internal",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "cornice",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "cornice",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "exterior_stair",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "exterior_stair",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "foundation_step",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "foundation_step",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parapet_corner",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parapet_straight",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parapet_straight",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "porch_canopy",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_flat",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_flat",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_hvac",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_hvac",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_pitched_end",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_pitched_end",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_pitched_middle",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shop_awning",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "solar_rack",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "solar_rack",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_entry",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_entry",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_shop_entry",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_shop_entry",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_shop_window",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_shop_window",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_solid",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_solid",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_window",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_window",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "car_compact",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "car_compact",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "delivery_van",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "delivery_van",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "vending_machine",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "cafe_table",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "cafe_chair",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "patio_umbrella",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shop_crate",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "ev_charger",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_broadleaf",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_broadleaf",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_street_tall",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_street_tall",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_pine_layered",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_pine_layered",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_blossom",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_blossom",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shrub_leafy",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shrub_leafy",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fern_arching",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fern_arching",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "grass_upright",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "grass_upright",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "grass_arching",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "grass_arching",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "rock_single",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "rock_single",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "flowers_meadow",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "flowers_meadow",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "crosswalk_marking",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "curb_ramp",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "curb_ramp",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "drain_channel",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "drain_channel",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parking_marking",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "plaza_paving",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "plaza_paving",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_cross_junction",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_curve",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_straight",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_t_junction",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "sidewalk_external_corner",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "sidewalk_internal_corner",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "sidewalk_straight",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bollard",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "direction_sign",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fire_hydrant",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fire_hydrant",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fountain",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fountain",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "menu_board",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "menu_board",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "planter",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shop_hanging_sign",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "traffic_light",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "traffic_light",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bus_shelter",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bus_shelter",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bus_stop_sign",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "trash_bin",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "recycling_bin",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "post_box",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parcel_locker",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parcel_locker",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bicycle_rack",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bicycle",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bicycle",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bench",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bench",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "street_lamp",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "notice_board",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "notice_board",
+      "level": "LOD1",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "drinking_fountain",
+      "level": "LOD0",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "balcony_platform",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "balcony_railing",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "column",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "corner_external",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "corner_internal",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "cornice",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "exterior_stair",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "foundation_step",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parapet_corner",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parapet_straight",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "porch_canopy",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_flat",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_hvac",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_pitched_end",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "roof_pitched_middle",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shop_awning",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "solar_rack",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_entry",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_shop_entry",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_shop_window",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_solid",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "wall_window",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "car_compact",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "delivery_van",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "vending_machine",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "cafe_table",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "cafe_chair",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "patio_umbrella",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shop_crate",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "ev_charger",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_broadleaf",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_street_tall",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_pine_layered",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "tree_blossom",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "rock_single",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "curb_ramp",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "drain_channel",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "plaza_paving",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_cross_junction",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_curve",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_straight",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "road_t_junction",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "sidewalk_external_corner",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "sidewalk_internal_corner",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "sidewalk_straight",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bollard",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "direction_sign",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fire_hydrant",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "fountain",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "menu_board",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "planter",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "shop_hanging_sign",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "traffic_light",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bus_shelter",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bus_stop_sign",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "trash_bin",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "recycling_bin",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "post_box",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "parcel_locker",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bicycle_rack",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bicycle",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "bench",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "street_lamp",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "notice_board",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    },
+    {
+      "id": "drinking_fountain",
+      "level": "Collision",
+      "differences": {
+        "meshes/force_disable_compression": {
+          "old": "false",
+          "new": "true"
+        }
+      }
+    }
+  ]
+}

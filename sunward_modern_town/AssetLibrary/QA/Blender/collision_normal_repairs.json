@@ -1,0 +1,1694 @@
+[
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__slab",
+    "volume_before": -0.4320001773834292,
+    "volume_after": 0.4320001773834292
+  },
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__deck",
+    "volume_before": -0.05606244964897346,
+    "volume_after": 0.05606244964897345
+  },
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__corbel",
+    "volume_before": -0.051358703693457866,
+    "volume_after": 0.051358703693457866
+  },
+  {
+    "id": "balcony_platform",
+    "mesh": "COL_balcony_platform__corbel.001",
+    "volume_before": -0.051358703693457866,
+    "volume_after": 0.05135870369345788
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__top_rail",
+    "volume_before": -0.009800028246661263,
+    "volume_after": 0.009800028246661263
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__bottom_rail",
+    "volume_before": -0.005000017285361924,
+    "volume_after": 0.005000017285361924
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket",
+    "volume_before": -0.0009420784004592845,
+    "volume_after": 0.0009420784004592862
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.001",
+    "volume_before": -0.0009420784004592854,
+    "volume_after": 0.0009420784004592862
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.002",
+    "volume_before": -0.0009420784004592862,
+    "volume_after": 0.0009420784004592862
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.003",
+    "volume_before": -0.0009420801552200292,
+    "volume_after": 0.0009420801552200292
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.004",
+    "volume_before": -0.0009420801552200296,
+    "volume_after": 0.0009420801552200296
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.005",
+    "volume_before": -0.0009420800455474833,
+    "volume_after": 0.0009420800455474833
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.006",
+    "volume_before": -0.0009420801552200294,
+    "volume_after": 0.0009420801552200294
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.007",
+    "volume_before": -0.0009420801552200292,
+    "volume_after": 0.0009420801552200292
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.008",
+    "volume_before": -0.0009420784004592862,
+    "volume_after": 0.0009420784004592862
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.009",
+    "volume_before": -0.0009420784004592871,
+    "volume_after": 0.0009420784004592854
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__picket.010",
+    "volume_before": -0.0009420784004592845,
+    "volume_after": 0.0009420784004592862
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__base_plate",
+    "volume_before": -0.000503999925971034,
+    "volume_after": 0.0005039999259710338
+  },
+  {
+    "id": "balcony_railing",
+    "mesh": "COL_balcony_railing__base_plate.001",
+    "volume_before": -0.000503999925971034,
+    "volume_after": 0.0005039999259710339
+  },
+  {
+    "id": "column",
+    "mesh": "COL_column__post",
+    "volume_before": -0.12000000357627871,
+    "volume_after": 0.12000000357627871
+  },
+  {
+    "id": "column",
+    "mesh": "COL_column__base",
+    "volume_before": -0.02312000083088876,
+    "volume_after": 0.02312000083088876
+  },
+  {
+    "id": "column",
+    "mesh": "COL_column__capital",
+    "volume_before": -0.01849598274993859,
+    "volume_after": 0.01849598274993859
+  },
+  {
+    "id": "corner_external",
+    "mesh": "COL_corner_external__corner_x",
+    "volume_before": -0.7500000111758709,
+    "volume_after": 0.7500000111758709
+  },
+  {
+    "id": "corner_external",
+    "mesh": "COL_corner_external__vertical_quoin",
+    "volume_before": -0.04319999538660062,
+    "volume_after": 0.04319999538660062
+  },
+  {
+    "id": "corner_internal",
+    "mesh": "COL_corner_internal__corner_x",
+    "volume_before": -0.7500000111758709,
+    "volume_after": 0.7500000111758709
+  },
+  {
+    "id": "corner_internal",
+    "mesh": "COL_corner_internal__inside_cover",
+    "volume_before": -0.007499999105930355,
+    "volume_after": 0.007499999105930355
+  },
+  {
+    "id": "cornice",
+    "mesh": "COL_cornice__lower",
+    "volume_before": -0.03679999984502791,
+    "volume_after": 0.03679999984502791
+  },
+  {
+    "id": "cornice",
+    "mesh": "COL_cornice__crown",
+    "volume_before": -0.09519999634027475,
+    "volume_after": 0.09519999634027475
+  },
+  {
+    "id": "cornice",
+    "mesh": "COL_cornice__drip",
+    "volume_before": -0.004799999189376792,
+    "volume_after": 0.004799999189376792
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step",
+    "volume_before": -0.029866687631603796,
+    "volume_after": 0.02986668763160382
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.001",
+    "volume_before": -0.02986667149861399,
+    "volume_after": 0.029866671498614033
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.002",
+    "volume_before": -0.029866658147176664,
+    "volume_after": 0.029866658147176636
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.003",
+    "volume_before": -0.0298666803995757,
+    "volume_after": 0.029866680399575643
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.004",
+    "volume_before": -0.029866680399575556,
+    "volume_after": 0.029866680399575612
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.005",
+    "volume_before": -0.029866687075299304,
+    "volume_after": 0.02986668707529929
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.006",
+    "volume_before": -0.02986663589477763,
+    "volume_after": 0.02986663589477761
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.007",
+    "volume_before": -0.02986664257049134,
+    "volume_after": 0.029866642570491358
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.008",
+    "volume_before": -0.029866639232634454,
+    "volume_after": 0.029866639232634447
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.009",
+    "volume_before": -0.029866639232634447,
+    "volume_after": 0.029866639232634454
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.010",
+    "volume_before": -0.029866642570491347,
+    "volume_after": 0.0298666425704913
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.011",
+    "volume_before": -0.02986663589477763,
+    "volume_after": 0.02986663589477762
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.012",
+    "volume_before": -0.02986664257049147,
+    "volume_after": 0.029866642570491417
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.013",
+    "volume_before": -0.02986663589477785,
+    "volume_after": 0.029866635894777803
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.014",
+    "volume_before": -0.029866635894777716,
+    "volume_after": 0.029866635894777695
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.015",
+    "volume_before": -0.029866635894777692,
+    "volume_after": 0.029866635894777702
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.016",
+    "volume_before": -0.029866649246204448,
+    "volume_after": 0.029866649246205197
+  },
+  {
+    "id": "exterior_stair",
+    "mesh": "COL_exterior_stair__step.017",
+    "volume_before": -0.029866662597632362,
+    "volume_after": 0.029866662597632345
+  },
+  {
+    "id": "foundation_step",
+    "mesh": "COL_foundation_step__plinth",
+    "volume_before": -0.18000001430511503,
+    "volume_after": 0.18000001430511503
+  },
+  {
+    "id": "foundation_step",
+    "mesh": "COL_foundation_step__approach",
+    "volume_before": -0.18000001430511503,
+    "volume_after": 0.18000001430511503
+  },
+  {
+    "id": "parapet_corner",
+    "mesh": "COL_parapet_corner__wall_x",
+    "volume_before": -0.15000000819563875,
+    "volume_after": 0.15000000819563875
+  },
+  {
+    "id": "parapet_corner",
+    "mesh": "COL_parapet_corner__coping_x",
+    "volume_before": -0.0264500158339748,
+    "volume_after": 0.0264500158339748
+  },
+  {
+    "id": "parapet_straight",
+    "mesh": "COL_parapet_straight__wall",
+    "volume_before": -0.24000001311302194,
+    "volume_after": 0.24000001311302194
+  },
+  {
+    "id": "parapet_straight",
+    "mesh": "COL_parapet_straight__coping",
+    "volume_before": -0.048000027656556185,
+    "volume_after": 0.048000027656556185
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__canopy",
+    "volume_before": -0.28800002288818405,
+    "volume_after": 0.28800002288818405
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__fascia",
+    "volume_before": -0.02239997396469562,
+    "volume_after": 0.02239997396469562
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__wall_bracket",
+    "volume_before": -0.035494913600018635,
+    "volume_after": 0.035494913600018635
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__mount_plate",
+    "volume_before": -0.0027000002145767255,
+    "volume_after": 0.0027000002145767255
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__wall_bracket.001",
+    "volume_before": -0.035494913600018635,
+    "volume_after": 0.03549491360001865
+  },
+  {
+    "id": "porch_canopy",
+    "mesh": "COL_porch_canopy__mount_plate.001",
+    "volume_before": -0.0027000002145767255,
+    "volume_after": 0.0027000002145767255
+  },
+  {
+    "id": "roof_flat",
+    "mesh": "COL_roof_flat__deck",
+    "volume_before": -0.4399999976158141,
+    "volume_after": 0.4399999976158141
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__case",
+    "volume_before": -0.41399999861419146,
+    "volume_after": 0.41399999861419146
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__fan_recess",
+    "volume_before": -0.011531994907617485,
+    "volume_after": 0.011531994907617488
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__isolator",
+    "volume_before": -0.0048640006275176735,
+    "volume_after": 0.0048640006275176735
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__isolator.001",
+    "volume_before": -0.0048640006275176735,
+    "volume_after": 0.0048640006275176735
+  },
+  {
+    "id": "roof_hvac",
+    "mesh": "COL_roof_hvac__drain_pipe",
+    "volume_before": -0.000450000500679125,
+    "volume_after": 0.00045000050067912564
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__roof_slope",
+    "volume_before": -4.512094706346942,
+    "volume_after": 4.512094706346942
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__roof_slope.001",
+    "volume_before": -4.512094706346943,
+    "volume_after": 4.512094706346943
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__ridge_cap",
+    "volume_before": -0.045000030398369965,
+    "volume_after": 0.045000030398369965
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__gable",
+    "volume_before": -0.8639999828338603,
+    "volume_after": 0.8639999828338603
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__gable_fascia",
+    "volume_before": -0.26844510518737014,
+    "volume_after": 0.2684451051873701
+  },
+  {
+    "id": "roof_pitched_end",
+    "mesh": "COL_roof_pitched_end__gable_fascia.001",
+    "volume_before": -0.2684461883540886,
+    "volume_after": 0.26844618835408884
+  },
+  {
+    "id": "roof_pitched_middle",
+    "mesh": "COL_roof_pitched_middle__roof_slope",
+    "volume_before": -4.512094706346942,
+    "volume_after": 4.512094706346942
+  },
+  {
+    "id": "roof_pitched_middle",
+    "mesh": "COL_roof_pitched_middle__roof_slope.001",
+    "volume_before": -4.512094706346943,
+    "volume_after": 4.512094706346943
+  },
+  {
+    "id": "roof_pitched_middle",
+    "mesh": "COL_roof_pitched_middle__ridge_cap",
+    "volume_before": -0.045000030398369965,
+    "volume_after": 0.045000030398369965
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas",
+    "volume_before": -0.06859102401524135,
+    "volume_after": 0.0685910240152413
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.001",
+    "volume_before": -0.06859100779165771,
+    "volume_after": 0.06859100779165771
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.001",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.002",
+    "volume_before": -0.06859101184755362,
+    "volume_after": 0.0685910118475536
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.002",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.003",
+    "volume_before": -0.0685910118475536,
+    "volume_after": 0.06859101184755359
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.003",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.004",
+    "volume_before": -0.0685910118475536,
+    "volume_after": 0.0685910118475536
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.004",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.005",
+    "volume_before": -0.06859101184755359,
+    "volume_after": 0.0685910118475536
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.005",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.006",
+    "volume_before": -0.06859100779165772,
+    "volume_after": 0.06859100779165771
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.006",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__canvas.007",
+    "volume_before": -0.06859102401524134,
+    "volume_after": 0.06859102401524132
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__scalloped_hem.007",
+    "volume_before": -0.0016874984577297525,
+    "volume_after": 0.0016874984577297525
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__brace",
+    "volume_before": -0.021894863326653385,
+    "volume_after": 0.021894863326653413
+  },
+  {
+    "id": "shop_awning",
+    "mesh": "COL_shop_awning__brace.001",
+    "volume_before": -0.0218948633266534,
+    "volume_after": 0.021894863326653413
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__module_frame",
+    "volume_before": -0.6343453943138577,
+    "volume_after": 0.6343453943138577
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__frame_leg",
+    "volume_before": -0.000974999266862669,
+    "volume_after": 0.0009749992668626594
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__brace",
+    "volume_before": -0.009508335441933413,
+    "volume_after": 0.009508335441933406
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__frame_leg.001",
+    "volume_before": -0.0009749992668626681,
+    "volume_after": 0.0009749992668626611
+  },
+  {
+    "id": "solar_rack",
+    "mesh": "COL_solar_rack__brace.001",
+    "volume_before": -0.0095083354419334,
+    "volume_after": 0.00950833544193342
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__wall_substrate",
+    "volume_before": 0.6960000132322319,
+    "volume_after": 0.6960000132322319
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__glazing",
+    "volume_before": -0.05626000586554426,
+    "volume_after": 0.05626000586554426
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__door_kick_panel",
+    "volume_before": -0.024794999960660903,
+    "volume_after": 0.024794999960660903
+  },
+  {
+    "id": "wall_entry",
+    "mesh": "COL_wall_entry__threshold",
+    "volume_before": -0.02710400036406515,
+    "volume_after": 0.02710400036406515
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__wall_substrate",
+    "volume_before": 0.47999997854232745,
+    "volume_after": 0.47999997854232745
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__glazing",
+    "volume_before": -0.08236000366836776,
+    "volume_after": 0.08236000366836776
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__door_kick_panel",
+    "volume_before": -0.036539999778270674,
+    "volume_after": 0.036539999778270674
+  },
+  {
+    "id": "wall_shop_entry",
+    "mesh": "COL_wall_shop_entry__threshold",
+    "volume_before": -0.037183998579502116,
+    "volume_after": 0.037183998579502116
+  },
+  {
+    "id": "wall_shop_window",
+    "mesh": "COL_wall_shop_window__wall_substrate",
+    "volume_before": 0.3950000642985115,
+    "volume_after": 0.3950000642985115
+  },
+  {
+    "id": "wall_shop_window",
+    "mesh": "COL_wall_shop_window__glazing",
+    "volume_before": -0.09268499866958685,
+    "volume_after": 0.09268499866958683
+  },
+  {
+    "id": "wall_solid",
+    "mesh": "COL_wall_solid__wall_substrate",
+    "volume_before": 1.2000000178813934,
+    "volume_after": 1.2000000178813934
+  },
+  {
+    "id": "wall_window",
+    "mesh": "COL_wall_window__wall_substrate",
+    "volume_before": 0.8399999982118604,
+    "volume_after": 0.8399999982118604
+  },
+  {
+    "id": "wall_window",
+    "mesh": "COL_wall_window__glazing",
+    "volume_before": -0.03976000437915338,
+    "volume_after": 0.03976000437915338
+  },
+  {
+    "id": "car_compact",
+    "mesh": "COL_car_chassis",
+    "volume_before": 4.141619962344169,
+    "volume_after": 4.141619962344169
+  },
+  {
+    "id": "car_compact",
+    "mesh": "COL_car_cabin",
+    "volume_before": 2.5993106628983114,
+    "volume_after": 2.5993106628983114
+  },
+  {
+    "id": "delivery_van",
+    "mesh": "COL_van_chassis",
+    "volume_before": 6.065387999783992,
+    "volume_after": 6.065387999783992
+  },
+  {
+    "id": "delivery_van",
+    "mesh": "COL_van_cargo",
+    "volume_before": 6.388991424766555,
+    "volume_after": 6.388991424766555
+  },
+  {
+    "id": "delivery_van",
+    "mesh": "COL_van_cab",
+    "volume_before": 2.5250398560774325,
+    "volume_after": 2.5250398560774325
+  },
+  {
+    "id": "vending_machine",
+    "mesh": "COL_vending",
+    "volume_before": 1.8487039047164928,
+    "volume_after": 1.8487039047164928
+  },
+  {
+    "id": "cafe_table",
+    "mesh": "COL_table_top",
+    "volume_before": 0.03605546643305729,
+    "volume_after": 0.03605546643305729
+  },
+  {
+    "id": "cafe_table",
+    "mesh": "COL_table_pedestal",
+    "volume_before": 0.01267135260271168,
+    "volume_after": 0.01267135260271168
+  },
+  {
+    "id": "cafe_table",
+    "mesh": "COL_table_base",
+    "volume_before": 0.03665641794214934,
+    "volume_after": 0.03665641794214934
+  },
+  {
+    "id": "cafe_chair",
+    "mesh": "COL_chair_lower",
+    "volume_before": 0.12484799254024044,
+    "volume_after": 0.12484799254024044
+  },
+  {
+    "id": "cafe_chair",
+    "mesh": "COL_chair_back",
+    "volume_before": 0.02708999508738543,
+    "volume_after": 0.02708999508738543
+  },
+  {
+    "id": "patio_umbrella",
+    "mesh": "COL_umbrella_base",
+    "volume_before": 0.0376520184224855,
+    "volume_after": 0.0376520184224855
+  },
+  {
+    "id": "patio_umbrella",
+    "mesh": "COL_umbrella_pole",
+    "volume_before": 0.01212829514267626,
+    "volume_after": 0.01212829514267626
+  },
+  {
+    "id": "patio_umbrella",
+    "mesh": "COL_umbrella_canopy",
+    "volume_before": 0.8947727604400764,
+    "volume_after": 0.8947727604400764
+  },
+  {
+    "id": "shop_crate",
+    "mesh": "COL_crate",
+    "volume_before": 0.18772320702806713,
+    "volume_after": 0.18772320702806713
+  },
+  {
+    "id": "ev_charger",
+    "mesh": "COL_charger",
+    "volume_before": 0.39216000744581214,
+    "volume_after": 0.39216000744581214
+  },
+  {
+    "id": "ev_charger",
+    "mesh": "COL_cable_reserve",
+    "volume_before": 0.07391999039411566,
+    "volume_after": 0.07391999039411566
+  },
+  {
+    "id": "tree_broadleaf",
+    "mesh": "COL_MT_tree_broadleaf",
+    "volume_before": 0.3643189481739158,
+    "volume_after": 0.3643189481739158
+  },
+  {
+    "id": "tree_street_tall",
+    "mesh": "COL_MT_tree_street_tall",
+    "volume_before": 0.27911809461565273,
+    "volume_after": 0.27911809461565273
+  },
+  {
+    "id": "tree_pine_layered",
+    "mesh": "COL_MT_tree_pine_layered",
+    "volume_before": 0.21159371812729863,
+    "volume_after": 0.21159371812729863
+  },
+  {
+    "id": "tree_blossom",
+    "mesh": "COL_MT_tree_blossom",
+    "volume_before": 0.1049044016273142,
+    "volume_after": 0.1049044016273142
+  },
+  {
+    "id": "rock_single",
+    "mesh": "COL_MT_rock_single",
+    "volume_before": 0.461442989149982,
+    "volume_after": 0.461442989149982
+  },
+  {
+    "id": "curb_ramp",
+    "mesh": "COL_curb_ramp__ramp",
+    "volume_before": 0.30000001192092896,
+    "volume_after": 0.30000001192092896
+  },
+  {
+    "id": "drain_channel",
+    "mesh": "COL_drain_channel__drain_bed",
+    "volume_before": -0.023999998182058224,
+    "volume_after": 0.023999998182058224
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__base",
+    "volume_before": -0.2800000011920929,
+    "volume_after": 0.2800000011920929
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile",
+    "volume_before": -0.014113501393377827,
+    "volume_after": 0.014113501393377827
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.001",
+    "volume_before": -0.014113501393377824,
+    "volume_after": 0.014113501393377827
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.002",
+    "volume_before": -0.014113501393377824,
+    "volume_after": 0.014113501393377827
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.003",
+    "volume_before": -0.014113501393377824,
+    "volume_after": 0.01411350139337783
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.004",
+    "volume_before": -0.014113501393377827,
+    "volume_after": 0.014113501393377826
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.005",
+    "volume_before": -0.014113501393377826,
+    "volume_after": 0.014113501393377824
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.006",
+    "volume_before": -0.014113501393377826,
+    "volume_after": 0.014113501393377824
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.007",
+    "volume_before": -0.014113501393377826,
+    "volume_after": 0.014113501393377827
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.008",
+    "volume_before": -0.014113501393377827,
+    "volume_after": 0.014113501393377826
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.009",
+    "volume_before": -0.014113501393377824,
+    "volume_after": 0.014113501393377826
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.010",
+    "volume_before": -0.014113501393377824,
+    "volume_after": 0.014113501393377826
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.011",
+    "volume_before": -0.014113501393377826,
+    "volume_after": 0.014113501393377827
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.012",
+    "volume_before": -0.014113501393377829,
+    "volume_after": 0.014113501393377826
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.013",
+    "volume_before": -0.014113501393377827,
+    "volume_after": 0.014113501393377824
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.014",
+    "volume_before": -0.014113501393377827,
+    "volume_after": 0.014113501393377824
+  },
+  {
+    "id": "plaza_paving",
+    "mesh": "COL_plaza_paving__paving_tile.015",
+    "volume_before": -0.014113501393377827,
+    "volume_after": 0.014113501393377827
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__center",
+    "volume_before": -6.480000257492065,
+    "volume_after": 6.480000257492065
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__x_branch",
+    "volume_before": -2.1600000858306885,
+    "volume_after": 2.1600000858306885
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__x_branch.001",
+    "volume_before": -2.1600000858306885,
+    "volume_after": 2.1600000858306885
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__y_branch",
+    "volume_before": -2.1600000858306885,
+    "volume_after": 2.1600000858306885
+  },
+  {
+    "id": "road_cross_junction",
+    "mesh": "COL_road_cross_junction__y_branch.001",
+    "volume_before": -2.1600000858306885,
+    "volume_after": 2.1600000858306885
+  },
+  {
+    "id": "road_curve",
+    "mesh": "COL_road_curve__curved_roadbed",
+    "volume_before": 11.870452032855548,
+    "volume_after": 11.870452032855548
+  },
+  {
+    "id": "road_straight",
+    "mesh": "COL_road_straight__substrate",
+    "volume_before": -4.320000171661377,
+    "volume_after": 4.320000171661377
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__center",
+    "volume_before": -6.480000257492065,
+    "volume_after": 6.480000257492065
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__x_branch",
+    "volume_before": -2.1600000858306885,
+    "volume_after": 2.1600000858306885
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__x_branch.001",
+    "volume_before": -2.1600000858306885,
+    "volume_after": 2.1600000858306885
+  },
+  {
+    "id": "road_t_junction",
+    "mesh": "COL_road_t_junction__y_branch",
+    "volume_before": -2.1600000858306885,
+    "volume_after": 2.1600000858306885
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__corner_pavement",
+    "volume_before": 0.37591541803504547,
+    "volume_after": 0.37591541803504547
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block",
+    "volume_before": -0.015214818608114404,
+    "volume_after": 0.0152148186081144
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.001",
+    "volume_before": -0.01815089678082423,
+    "volume_after": 0.01815089678082423
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.002",
+    "volume_before": -0.02067510824819612,
+    "volume_after": 0.020675108248196118
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.003",
+    "volume_before": -0.022827833720858434,
+    "volume_after": 0.022827833720858413
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.004",
+    "volume_before": -0.024492936526530857,
+    "volume_after": 0.024492936526530878
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.005",
+    "volume_before": -0.025354861682589314,
+    "volume_after": 0.025354861682589293
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.006",
+    "volume_before": -0.025354861682589293,
+    "volume_after": 0.025354861682589314
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.007",
+    "volume_before": -0.024492936526530878,
+    "volume_after": 0.024492936526530857
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.008",
+    "volume_before": -0.022827833720858413,
+    "volume_after": 0.022827833720858434
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.009",
+    "volume_before": -0.020675108248196114,
+    "volume_after": 0.02067510824819612
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.010",
+    "volume_before": -0.01815089678082423,
+    "volume_after": 0.01815089678082423
+  },
+  {
+    "id": "sidewalk_external_corner",
+    "mesh": "COL_sidewalk_external_corner__curved_curb_block.011",
+    "volume_before": -0.0152148186081144,
+    "volume_after": 0.0152148186081144
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__corner_pavement",
+    "volume_before": 1.1277462541051364,
+    "volume_after": 1.1277462541051364
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block",
+    "volume_before": -0.017166133718613915,
+    "volume_after": 0.01716613371861392
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.001",
+    "volume_before": -0.02049934986068237,
+    "volume_after": 0.020499349860682376
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.002",
+    "volume_before": -0.023372601364473233,
+    "volume_after": 0.02337260136447323
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.003",
+    "volume_before": -0.025815948072152956,
+    "volume_after": 0.02581594807215293
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.004",
+    "volume_before": -0.02769558836547819,
+    "volume_after": 0.027695588365478183
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.005",
+    "volume_before": -0.028668563818753594,
+    "volume_after": 0.028668563818753604
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.006",
+    "volume_before": -0.028668563818753604,
+    "volume_after": 0.028668563818753594
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.007",
+    "volume_before": -0.027695588365478186,
+    "volume_after": 0.02769558836547819
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.008",
+    "volume_before": -0.02581594360748014,
+    "volume_after": 0.025815943607480157
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.009",
+    "volume_before": -0.02337260136447323,
+    "volume_after": 0.02337260136447323
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.010",
+    "volume_before": -0.02049934986068238,
+    "volume_after": 0.02049934986068237
+  },
+  {
+    "id": "sidewalk_internal_corner",
+    "mesh": "COL_sidewalk_internal_corner__curved_curb_block.011",
+    "volume_before": -0.017166131013202246,
+    "volume_after": 0.01716613101320224
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__base",
+    "volume_before": -0.7200000286102295,
+    "volume_after": 0.7200000286102295
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb",
+    "volume_before": -0.05122000582724792,
+    "volume_after": 0.05122000582724792
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb.001",
+    "volume_before": -0.05121999962836499,
+    "volume_after": 0.05121999962836499
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb.002",
+    "volume_before": -0.05121999962836499,
+    "volume_after": 0.05121999962836499
+  },
+  {
+    "id": "sidewalk_straight",
+    "mesh": "COL_sidewalk_straight__curb.003",
+    "volume_before": -0.05122000582724792,
+    "volume_after": 0.05122000582724792
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__post",
+    "volume_before": -0.01724800005340576,
+    "volume_after": 0.017248000053405762
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__collar",
+    "volume_before": -0.00180000110864647,
+    "volume_after": 0.0018000011086464702
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__base",
+    "volume_before": -0.0039200000917911535,
+    "volume_after": 0.0039200000917911535
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor",
+    "volume_before": -1.2873757402647309e-05,
+    "volume_after": 1.2873757402647318e-05
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor.001",
+    "volume_before": -1.2873759565443512e-05,
+    "volume_after": 1.2873759565443512e-05
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor.002",
+    "volume_before": -1.287375740264731e-05,
+    "volume_after": 1.2873757402647318e-05
+  },
+  {
+    "id": "bollard",
+    "mesh": "COL_bollard__anchor.003",
+    "volume_before": -1.2873759565443512e-05,
+    "volume_after": 1.2873759565443512e-05
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__post",
+    "volume_before": -0.0218700021243096,
+    "volume_after": 0.0218700021243096
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__base",
+    "volume_before": -0.0028000000953674322,
+    "volume_after": 0.0028000000953674322
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__arrow",
+    "volume_before": -0.02799999651312834,
+    "volume_after": 0.027999996513128334
+  },
+  {
+    "id": "direction_sign",
+    "mesh": "COL_direction_sign__arrow.001",
+    "volume_before": -0.028000008434057033,
+    "volume_after": 0.028000008434057033
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__base",
+    "volume_before": -0.01920000014305114,
+    "volume_after": 0.01920000014305114
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__barrel",
+    "volume_before": -0.05248800625705744,
+    "volume_after": 0.05248800625705744
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__flange",
+    "volume_before": -0.009072007518768865,
+    "volume_after": 0.009072007518768865
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__dome",
+    "volume_before": -0.01350000093877283,
+    "volume_after": 0.013500000938772834
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__side_cap",
+    "volume_before": -0.004860001866817682,
+    "volume_after": 0.004860001866817679
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__cap_nut",
+    "volume_before": -0.00015030041353515015,
+    "volume_after": 0.00015030041353515005
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__side_cap.001",
+    "volume_before": -0.004860001866817681,
+    "volume_after": 0.00486000186681768
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__cap_nut.001",
+    "volume_before": -0.0001503004135351502,
+    "volume_after": 0.00015030041353514994
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__front_outlet",
+    "volume_before": -0.008400000256299936,
+    "volume_after": 0.008400000256299936
+  },
+  {
+    "id": "fire_hydrant",
+    "mesh": "COL_fire_hydrant__front_cap",
+    "volume_before": -0.0037440003211497543,
+    "volume_after": 0.0037440003211497543
+  },
+  {
+    "id": "fountain",
+    "mesh": "COL_fountain__basin_profile",
+    "volume_before": 1.8486079383542378,
+    "volume_after": 1.8486079383542378
+  },
+  {
+    "id": "fountain",
+    "mesh": "COL_fountain__center_pedestal",
+    "volume_before": -0.14904001647949278,
+    "volume_after": 0.14904001647949278
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg",
+    "volume_before": -0.017839412036437123,
+    "volume_after": 0.017839412036437116
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg.001",
+    "volume_before": -0.017839399290521564,
+    "volume_after": 0.017839399290521564
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg.002",
+    "volume_before": -0.017839412036437116,
+    "volume_after": 0.01783941203643712
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__wood_leg.003",
+    "volume_before": -0.01783939929052156,
+    "volume_after": 0.017839399290521567
+  },
+  {
+    "id": "menu_board",
+    "mesh": "COL_menu_board__panel_frame",
+    "volume_before": -0.029184000141143765,
+    "volume_after": 0.029184000141143765
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__planter_body",
+    "volume_before": -0.7526400363159182,
+    "volume_after": 0.7526400363159182
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_x",
+    "volume_before": -0.011520007095337438,
+    "volume_after": 0.011520007095337431
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_x.001",
+    "volume_before": -0.011520007095337428,
+    "volume_after": 0.011520007095337442
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_y",
+    "volume_before": -0.009600005531311236,
+    "volume_after": 0.009600005531311236
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__rim_y.001",
+    "volume_before": -0.009600005531311236,
+    "volume_after": 0.009600005531311236
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__feet",
+    "volume_before": -0.006300000236928462,
+    "volume_after": 0.006300000236928462
+  },
+  {
+    "id": "planter",
+    "mesh": "COL_planter__feet.001",
+    "volume_before": -0.006300000236928462,
+    "volume_after": 0.006300000236928462
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__wall_arm",
+    "volume_before": -0.0032400052008051405,
+    "volume_after": 0.0032400052008051405
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__wall_plate",
+    "volume_before": -0.008639998884200924,
+    "volume_after": 0.008639998884200922
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_hanger",
+    "volume_before": -0.00010368018509398529,
+    "volume_after": 0.00010368018509398537
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_hanger.001",
+    "volume_before": -0.00010368005634782347,
+    "volume_after": 0.00010368005634782369
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_board",
+    "volume_before": -0.028874999184161417,
+    "volume_after": 0.028874999184161417
+  },
+  {
+    "id": "shop_hanging_sign",
+    "mesh": "COL_shop_hanging_sign__sign_face",
+    "volume_before": -0.0058751998599529225,
+    "volume_after": 0.005875199859952924
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__post",
+    "volume_before": -0.043559998373985304,
+    "volume_after": 0.043559998373985304
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__base",
+    "volume_before": -0.009000000849366212,
+    "volume_after": 0.009000000849366212
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__signal_case",
+    "volume_before": -0.07603200820541411,
+    "volume_after": 0.07603200820541411
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__lens",
+    "volume_before": -0.0016939982022048813,
+    "volume_after": 0.0016939982022048789
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__visor",
+    "volume_before": -0.006422005337238022,
+    "volume_after": 0.0064220053372380185
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__lens.001",
+    "volume_before": -0.0016939982022048795,
+    "volume_after": 0.0016939982022048789
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__visor.001",
+    "volume_before": -0.006422005337238034,
+    "volume_after": 0.00642200533723805
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__lens.002",
+    "volume_before": -0.001693998202204877,
+    "volume_after": 0.00169399820220488
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__visor.002",
+    "volume_before": -0.006421993559360828,
+    "volume_after": 0.006421993559360802
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__crossing_button_box",
+    "volume_before": -0.008063999316215492,
+    "volume_after": 0.00806399931621549
+  },
+  {
+    "id": "traffic_light",
+    "mesh": "COL_traffic_light__push_button",
+    "volume_before": -0.00015999988198276986,
+    "volume_after": 0.00015999988198277007
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_00_roof",
+    "volume_before": 1.7361720655617712,
+    "volume_after": 1.7361720655617712
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_01_rear_post",
+    "volume_before": 0.046648002640247356,
+    "volume_after": 0.046648002640247356
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_02_rear_post",
+    "volume_before": 0.046648002640247356,
+    "volume_after": 0.046648002640247356
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_03_rear_glazing",
+    "volume_before": 0.4124119632015239,
+    "volume_after": 0.4124119632015239
+  },
+  {
+    "id": "bus_shelter",
+    "mesh": "UCX_MT_bus_shelter_04_left_windbreak",
+    "volume_before": 0.16469699193811413,
+    "volume_after": 0.16469699193811413
+  },
+  {
+    "id": "bus_stop_sign",
+    "mesh": "UCX_MT_bus_stop_sign_00_post",
+    "volume_before": 0.02166000031709669,
+    "volume_after": 0.02166000031709669
+  },
+  {
+    "id": "bus_stop_sign",
+    "mesh": "UCX_MT_bus_stop_sign_01_route_flag",
+    "volume_before": 0.05277999677002434,
+    "volume_after": 0.05277999677002434
+  },
+  {
+    "id": "bus_stop_sign",
+    "mesh": "UCX_MT_bus_stop_sign_02_timetable",
+    "volume_before": 0.026711999733209556,
+    "volume_after": 0.026711999733209556
+  },
+  {
+    "id": "trash_bin",
+    "mesh": "UCX_MT_trash_bin_00_cabinet_envelope",
+    "volume_before": 0.3489678772980375,
+    "volume_after": 0.3489678772980375
+  },
+  {
+    "id": "recycling_bin",
+    "mesh": "UCX_MT_recycling_bin_00_cabinet_envelope",
+    "volume_before": 0.3925125434406548,
+    "volume_after": 0.3925125434406548
+  },
+  {
+    "id": "post_box",
+    "mesh": "UCX_MT_post_box_00_pedestal",
+    "volume_before": 0.021760000066757188,
+    "volume_after": 0.021760000066757188
+  },
+  {
+    "id": "post_box",
+    "mesh": "UCX_MT_post_box_01_mailbox",
+    "volume_before": 0.20825818218455333,
+    "volume_after": 0.20825818218455333
+  },
+  {
+    "id": "parcel_locker",
+    "mesh": "UCX_MT_parcel_locker_00_cabinet_envelope",
+    "volume_before": 2.666606779812696,
+    "volume_after": 2.666606779812696
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_00_upright",
+    "volume_before": 0.0046079999771118105,
+    "volume_after": 0.0046079999771118105
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_01_upright",
+    "volume_before": 0.0046079999771118105,
+    "volume_after": 0.0046079999771118105
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_02_toprail",
+    "volume_before": 0.007199999755620955,
+    "volume_after": 0.007199999755620955
+  },
+  {
+    "id": "bicycle_rack",
+    "mesh": "UCX_MT_bicycle_rack_03_lowerrail",
+    "volume_before": 0.0031679998412132288,
+    "volume_after": 0.0031679998412132288
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_00_bicycle_envelope",
+    "volume_before": 1.055973056655114,
+    "volume_after": 1.055973056655114
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_00_upright",
+    "volume_before": 0.0046079999771118105,
+    "volume_after": 0.0046079999771118105
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_01_upright",
+    "volume_before": 0.0046079999771118105,
+    "volume_after": 0.0046079999771118105
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_02_toprail",
+    "volume_before": 0.007199999755620955,
+    "volume_after": 0.007199999755620955
+  },
+  {
+    "id": "bicycle",
+    "mesh": "UCX_MT_bicycle_rack_03_lowerrail",
+    "volume_before": 0.0031679998412132288,
+    "volume_after": 0.0031679998412132288
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_00_seat",
+    "volume_before": 0.08775000911951096,
+    "volume_after": 0.08775000911951096
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_01_back",
+    "volume_before": 0.11319750914901519,
+    "volume_after": 0.11319750914901519
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_02_leg_frame",
+    "volume_before": 0.026460002617836077,
+    "volume_after": 0.026460002617836077
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_03_armrest",
+    "volume_before": 0.005320000035166739,
+    "volume_after": 0.005320000035166739
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_04_leg_frame",
+    "volume_before": 0.026460002617836077,
+    "volume_after": 0.026460002617836077
+  },
+  {
+    "id": "bench",
+    "mesh": "UCX_MT_bench_05_armrest",
+    "volume_before": 0.005320000035166739,
+    "volume_after": 0.005320000035166739
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_00_base",
+    "volume_before": 0.04624000166177752,
+    "volume_after": 0.04624000166177752
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_01_pole",
+    "volume_before": 0.08055000468492507,
+    "volume_after": 0.08055000468492507
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_02_arm",
+    "volume_before": 0.01458599911320211,
+    "volume_after": 0.01458599911320211
+  },
+  {
+    "id": "street_lamp",
+    "mesh": "UCX_MT_street_lamp_03_luminaire",
+    "volume_before": 0.041183999205350805,
+    "volume_after": 0.041183999205350805
+  },
+  {
+    "id": "notice_board",
+    "mesh": "UCX_MT_notice_board_00_cabinet",
+    "volume_before": 0.5651519498310104,
+    "volume_after": 0.5651519498310104
+  },
+  {
+    "id": "notice_board",
+    "mesh": "UCX_MT_notice_board_01_post",
+    "volume_before": 0.014220001163184674,
+    "volume_after": 0.014220001163184674
+  },
+  {
+    "id": "notice_board",
+    "mesh": "UCX_MT_notice_board_02_post",
+    "volume_before": 0.014220001163184674,
+    "volume_after": 0.014220001163184674
+  },
+  {
+    "id": "drinking_fountain",
+    "mesh": "UCX_MT_drinking_fountain_00_pedestal",
+    "volume_before": 0.07316699619030956,
+    "volume_after": 0.07316699619030956
+  },
+  {
+    "id": "drinking_fountain",
+    "mesh": "UCX_MT_drinking_fountain_01_basin",
+    "volume_before": 0.047487996577262916,
+    "volume_after": 0.047487996577262916
+  }
+]

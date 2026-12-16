@@ -1,0 +1,2375 @@
+{
+  "project": "Sunward Modern Town",
+  "stage": "72 source/GLB assets verified in Blender and Godot headless; documented engine IOR limitation",
+  "independent_candidate_count": 72,
+  "counting_rule": "LOD, collision, material colors, construction pieces and assembled building instances do not count as extra assets",
+  "source_triangles_LOD0_total": 308956,
+  "assets": [
+    {
+      "id": "balcony_platform",
+      "family": "architecture",
+      "triangles_LOD0": 496,
+      "dimensions_m": [
+        2.0,
+        1.2000000476837158,
+        0.6914979517459869
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_balcony_platform",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "阳台平台",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 1,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/balcony_platform/balcony_platform.glb",
+          "sha256": "c94b5aa3546ac48acc828180f6b75c9d74a01a5b565ffb3dd14509112bed86d4",
+          "bytes": 2149944
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/balcony_platform/balcony_platform_Collision.glb",
+          "sha256": "7125b733874b83bd1b5f390e2bb863f931cd0679172bad2d79bea3d639cbed74",
+          "bytes": 4844
+        }
+      ]
+    },
+    {
+      "id": "balcony_railing",
+      "family": "architecture",
+      "triangles_LOD0": 3548,
+      "dimensions_m": [
+        2.0,
+        0.11999999731779099,
+        1.0550000667572021
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_balcony_railing",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "阳台栏杆",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 2,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/balcony_railing/balcony_railing.glb",
+          "sha256": "c30b8338d871919e5ec8840b2b1025890885109d2bb5065c9f9d121910874fb1",
+          "bytes": 1654144
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/balcony_railing/balcony_railing_LOD1.glb",
+          "sha256": "0bf79e7c0e6a7f53c0236bdb9f6c4dd189a797938b213557cc8b802b83bf9fd8",
+          "bytes": 1570060
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/balcony_railing/balcony_railing_Collision.glb",
+          "sha256": "f8dd3f3864e150d5c07e36d0052c5134e452442615f36e0b10d3b70c3d8735b8",
+          "bytes": 17124
+        }
+      ]
+    },
+    {
+      "id": "column",
+      "family": "architecture",
+      "triangles_LOD0": 324,
+      "dimensions_m": [
+        0.3400000035762787,
+        0.3400000035762787,
+        3.0
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_column",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "立柱模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 3,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/column/column.glb",
+          "sha256": "ea694276060cbc047a5ccde30da586274ac01ba9929118e4abdfd3ab9ad15dd4",
+          "bytes": 1429128
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/column/column_Collision.glb",
+          "sha256": "22227777625d9a3da7768ff6700d07a9a4a06134999dfc9d7e0a4882b880f67c",
+          "bytes": 3684
+        }
+      ]
+    },
+    {
+      "id": "corner_external",
+      "family": "architecture",
+      "triangles_LOD0": 274,
+      "dimensions_m": [
+        0.5600000023841858,
+        0.5600000023841858,
+        3.0
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_corner_external",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "建筑外转角模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 4,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/corner_external/corner_external.glb",
+          "sha256": "30c3eabfd93f860840d2fe9c0eb2010325476603d8406f6a07b7700d73b0f6c1",
+          "bytes": 1427380
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/corner_external/corner_external_Collision.glb",
+          "sha256": "fcb280e0e0af3eba3472d4df199935fc9b98e69920639179ea51ac41e64fed14",
+          "bytes": 2612
+        }
+      ]
+    },
+    {
+      "id": "corner_internal",
+      "family": "architecture",
+      "triangles_LOD0": 274,
+      "dimensions_m": [
+        0.5,
+        0.5000000074505806,
+        3.0
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_corner_internal",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "建筑内转角模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 5,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/corner_internal/corner_internal.glb",
+          "sha256": "dc12a31325e0ed910c0dcc7c501722e90ef028a0e0b291fa1c19a4959d8aff05",
+          "bytes": 1424636
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/corner_internal/corner_internal_Collision.glb",
+          "sha256": "0005a86098d94fb6fae0bdf83e49e5c94fea3a8d57f2aba23a5906ce748c8ab9",
+          "bytes": 2612
+        }
+      ]
+    },
+    {
+      "id": "cornice",
+      "family": "architecture",
+      "triangles_LOD0": 324,
+      "dimensions_m": [
+        2.0,
+        0.3400000035762787,
+        0.23999999463558197
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_cornice",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "层间檐口模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 6,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/cornice/cornice.glb",
+          "sha256": "caf7842d0aec85ba1989a5977afd6c7a021661294140b23d31b36bbba255048f",
+          "bytes": 1429664
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/cornice/cornice_LOD1.glb",
+          "sha256": "d98771ed870aa547c1288c63b670e18280e1bece569c7d50a353d7bd831dd00f",
+          "bytes": 1415400
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/cornice/cornice_Collision.glb",
+          "sha256": "bf694c3f3a130fcbd4dda5073ac252ddcae7a5fb7c33da340f1ea2d79cd8145c",
+          "bytes": 3628
+        }
+      ]
+    },
+    {
+      "id": "exterior_stair",
+      "family": "architecture",
+      "triangles_LOD0": 4568,
+      "dimensions_m": [
+        1.4400004148483276,
+        4.866228103637695,
+        4.045117020606995
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_exterior_stair",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "室外楼梯",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 7,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/exterior_stair/exterior_stair.glb",
+          "sha256": "58fb6c4c2eefd0cef482f88cfffe9bb24b2e39fdf8b10614ccea1a2068413f51",
+          "bytes": 1698496
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/exterior_stair/exterior_stair_LOD1.glb",
+          "sha256": "0b8e76e0991afe77232ac5b5f9d84146963f0efc0c0d2ad052b229aa6e4810ac",
+          "bytes": 1613676
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/exterior_stair/exterior_stair_Collision.glb",
+          "sha256": "9211e85f27e885b1eba304004003857c9e02d8b8fc479d48d88a4214faf9db87",
+          "bytes": 20276
+        }
+      ]
+    },
+    {
+      "id": "foundation_step",
+      "family": "architecture",
+      "triangles_LOD0": 216,
+      "dimensions_m": [
+        2.0,
+        0.7000000178813934,
+        0.30000001192092896
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_foundation_step",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "地基台阶",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 8,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/foundation_step/foundation_step.glb",
+          "sha256": "0fa1db6a9b30a5ebca5ebb9f764cce0e382255f6a89bf41584d1f9d558b67b47",
+          "bytes": 719356
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/foundation_step/foundation_step_LOD1.glb",
+          "sha256": "6a01f65cc08e27d2b91173a96e4b8487c34734d140678f6f8ada1593fa7e7a4b",
+          "bytes": 710468
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/foundation_step/foundation_step_Collision.glb",
+          "sha256": "143781eac004b2b3f4523142e3b83e302cf5f3807e623bdff2b05a4d1f476877",
+          "bytes": 2572
+        }
+      ]
+    },
+    {
+      "id": "parapet_corner",
+      "family": "architecture",
+      "triangles_LOD0": 368,
+      "dimensions_m": [
+        0.5750000178813934,
+        0.5750000178813934,
+        0.6650000214576721
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_parapet_corner",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "女儿墙转角",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 9,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/parapet_corner/parapet_corner.glb",
+          "sha256": "443ff8fba97036e34c2cf4d9c67fdc0d8b225f4b2dda618573e6316c4af58bf5",
+          "bytes": 1434516
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/parapet_corner/parapet_corner_Collision.glb",
+          "sha256": "aa9e98f1aa84116b890e588320e65ee306837eef00dfbdb0c1653e7fe2de5f81",
+          "bytes": 2652
+        }
+      ]
+    },
+    {
+      "id": "parapet_straight",
+      "family": "architecture",
+      "triangles_LOD0": 216,
+      "dimensions_m": [
+        2.0,
+        0.30000001192092896,
+        0.6650000214576721
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_parapet_straight",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "平屋顶女儿墙",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 10,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/parapet_straight/parapet_straight.glb",
+          "sha256": "b7aef7aa1c38b203cca36bf948043559937eff5a7a1ffd54d2ddb16d4cb6d16e",
+          "bytes": 1422108
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/parapet_straight/parapet_straight_LOD1.glb",
+          "sha256": "32a3908aebd4c411a9b034d24d2a59c1039217cf4414961101047cea1b22b666",
+          "bytes": 1413992
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/parapet_straight/parapet_straight_Collision.glb",
+          "sha256": "5293897ed7524d8519a3cfc925d634b1a9c73bf034af16cfcfb6f430e615ec07",
+          "bytes": 2584
+        }
+      ]
+    },
+    {
+      "id": "porch_canopy",
+      "family": "architecture",
+      "triangles_LOD0": 840,
+      "dimensions_m": [
+        2.0,
+        1.2350000143051147,
+        0.5892921388149261
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_porch_canopy",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "门廊顶棚",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 11,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/porch_canopy/porch_canopy.glb",
+          "sha256": "fe868267d007ba53636c9b7a1e86e97c5941bc600f48a2dac2bb93f9b911afb1",
+          "bytes": 1454560
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/porch_canopy/porch_canopy_Collision.glb",
+          "sha256": "185872454a281566fbde36bc45ebcc42e97f1fe8453ab85bcac9b839eed523e0",
+          "bytes": 6996
+        }
+      ]
+    },
+    {
+      "id": "roof_flat",
+      "family": "architecture",
+      "triangles_LOD0": 648,
+      "dimensions_m": [
+        2.0,
+        2.0,
+        0.16499999165534973
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_roof_flat",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "平屋顶板",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 12,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/roof_flat/roof_flat.glb",
+          "sha256": "c545db12e13d8ba062e4c51220403f7da6516cbcfa03c61bbc21f54db5324f52",
+          "bytes": 1439616
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/roof_flat/roof_flat_LOD1.glb",
+          "sha256": "8b5bc67f7b41cac6d9080e1aad2705f273b4a447f464b880170cf5c143c57a66",
+          "bytes": 1414032
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/roof_flat/roof_flat_Collision.glb",
+          "sha256": "69554985005b9acb423c41781bf5d0d0ecd14e6d1d25f081c19de424765196a1",
+          "bytes": 1456
+        }
+      ]
+    },
+    {
+      "id": "roof_hvac",
+      "family": "architecture",
+      "triangles_LOD0": 4660,
+      "dimensions_m": [
+        1.149999976158142,
+        0.5356360375881195,
+        0.8450000286102295
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_roof_hvac",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "屋顶空调外机",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 13,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/roof_hvac/roof_hvac.glb",
+          "sha256": "c49eb824dee702b7ce9620fc98ee38902ae38e33f73082146d9ea5de79fc1c31",
+          "bytes": 1035684
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/roof_hvac/roof_hvac_LOD1.glb",
+          "sha256": "6dd3f664245ad5adc3a936b83a686a4915c1e133472b9031f8ba43ee5ab6490c",
+          "bytes": 917768
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/roof_hvac/roof_hvac_Collision.glb",
+          "sha256": "8313f06aac12eee4d8fb6cf69b0f32c441817496e50579df4a76cde5ff8d0a3e",
+          "bytes": 5952
+        }
+      ]
+    },
+    {
+      "id": "roof_pitched_end",
+      "family": "architecture",
+      "triangles_LOD0": 1812,
+      "dimensions_m": [
+        4.0713887214660645,
+        2.0550003051757812,
+        1.2750000953674316
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_roof_pitched_end",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "坡屋顶端部",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 14,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/roof_pitched_end/roof_pitched_end.glb",
+          "sha256": "61b66e25296334690966645f1c40ab2c89681768d206f7a806702391dc585f78",
+          "bytes": 2231500
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/roof_pitched_end/roof_pitched_end_LOD1.glb",
+          "sha256": "1c6e311055c352ce661815c09e0d561f03d3a1fa39afa55b3bc0dfcdb7fd7a3b",
+          "bytes": 2186956
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/roof_pitched_end/roof_pitched_end_Collision.glb",
+          "sha256": "4a42f31a7dfb6d5bede5952eb113525e299a998440c1f05f4331010abdc23dbb",
+          "bytes": 6972
+        }
+      ]
+    },
+    {
+      "id": "roof_pitched_middle",
+      "family": "architecture",
+      "triangles_LOD0": 1524,
+      "dimensions_m": [
+        4.0713887214660645,
+        2.0,
+        1.2270654439926147
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_roof_pitched_middle",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "坡屋顶中段",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 15,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/roof_pitched_middle/roof_pitched_middle.glb",
+          "sha256": "5a83865f150c783d3ca40e5a17002a9eaea38bc5e3c8fdfce65b522cfb89a048",
+          "bytes": 799272
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/roof_pitched_middle/roof_pitched_middle_Collision.glb",
+          "sha256": "047cb1c306bd5efb53bd5c3f7b4dac3401cd5870fdbaf8a446592fc863996cb0",
+          "bytes": 3696
+        }
+      ]
+    },
+    {
+      "id": "shop_awning",
+      "family": "architecture",
+      "triangles_LOD0": 1528,
+      "dimensions_m": [
+        2.002000093460083,
+        1.2597004175186157,
+        0.5618096143007278
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_shop_awning",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "商铺遮阳棚",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 16,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/shop_awning/shop_awning.glb",
+          "sha256": "d94424069193e7950c998a69c7a9349d716dc0ffc51a45180f8779e94292ff2f",
+          "bytes": 790464
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/shop_awning/shop_awning_Collision.glb",
+          "sha256": "9b32a46508d809cd0248abcf79ed56d9f1e68ee549bd5cf49963d6d17d6a87fd",
+          "bytes": 20248
+        }
+      ]
+    },
+    {
+      "id": "solar_rack",
+      "family": "architecture",
+      "triangles_LOD0": 3388,
+      "dimensions_m": [
+        2.0,
+        1.0855263471603394,
+        0.5041512846946716
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_solar_rack",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "屋顶太阳能板架",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 17,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/solar_rack/solar_rack.glb",
+          "sha256": "8a7e1ecfa430acfe769e327cb1e789dbf608305a9868e61868929526bbcd4153",
+          "bytes": 196420
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/solar_rack/solar_rack_LOD1.glb",
+          "sha256": "8bd6c399dc6fde57fc5d16b7e4d83d9583112e3a3ec3dbf5b0f43e57bb18c6a7",
+          "bytes": 158588
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/solar_rack/solar_rack_Collision.glb",
+          "sha256": "24bdb8efc81e599784b0fb45dc92778583dea849d394210b631ae0534adc9404",
+          "bytes": 5900
+        }
+      ]
+    },
+    {
+      "id": "wall_entry",
+      "family": "architecture",
+      "triangles_LOD0": 2112,
+      "dimensions_m": [
+        2.0,
+        0.3500000014901161,
+        3.0749999284744263
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_wall_entry",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "入户门墙模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 18,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/wall_entry/wall_entry.glb",
+          "sha256": "33c27a489f6f88daecfcc67640d47d92a04156b1e8a827a6c8318f946515fff5",
+          "bytes": 2245444
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/wall_entry/wall_entry_LOD1.glb",
+          "sha256": "dab6693cacc374a8c54fd78a98fb6c559457988242bad4bc9d553926e61f5964",
+          "bytes": 2139828
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/wall_entry/wall_entry_Collision.glb",
+          "sha256": "e4eec6e297a4919d51900f09be17c6855aaa85ef080ffc986152bab93fb2acda",
+          "bytes": 6188
+        }
+      ]
+    },
+    {
+      "id": "wall_shop_entry",
+      "family": "architecture",
+      "triangles_LOD0": 2220,
+      "dimensions_m": [
+        2.0,
+        0.3500000014901161,
+        3.0749999284744263
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_wall_shop_entry",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "商铺入口模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 19,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/wall_shop_entry/wall_shop_entry.glb",
+          "sha256": "3671b545157dec3eed9a1dcc567ab525c56b5a7fa9c415e6ab4b45f031d5f51e",
+          "bytes": 2250484
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/wall_shop_entry/wall_shop_entry_LOD1.glb",
+          "sha256": "afc766dd8358dba1e76d98aaa93a9a430193326489f9a09d55132e82752cdc59",
+          "bytes": 2141392
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/wall_shop_entry/wall_shop_entry_Collision.glb",
+          "sha256": "2aef7e8eb00e75e7bc2aec0f93538dbf3b1cf32ce08d31b9d8b3be17643fc78f",
+          "bytes": 6212
+        }
+      ]
+    },
+    {
+      "id": "wall_shop_window",
+      "family": "architecture",
+      "triangles_LOD0": 1252,
+      "dimensions_m": [
+        2.0,
+        0.45000002533197403,
+        3.0
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_wall_shop_window",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "商铺橱窗模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 20,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/wall_shop_window/wall_shop_window.glb",
+          "sha256": "425e972349411a49444593fb8767d60975d0a4688107cfc9804c8afaf057395d",
+          "bytes": 2186404
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/wall_shop_window/wall_shop_window_LOD1.glb",
+          "sha256": "9b0208e94a3bc78e177b401f2bac65e66bd7d286a7e033346fdd1b7cc6a9a448",
+          "bytes": 2134024
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/wall_shop_window/wall_shop_window_Collision.glb",
+          "sha256": "e8f8ec0542e0cc1993f5a3b5b5053d0079137745a2c6ad1c3e2eb79b139090ca",
+          "bytes": 4028
+        }
+      ]
+    },
+    {
+      "id": "wall_solid",
+      "family": "architecture",
+      "triangles_LOD0": 228,
+      "dimensions_m": [
+        2.0,
+        0.21399999409914017,
+        3.0
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_wall_solid",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "实墙模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 21,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/wall_solid/wall_solid.glb",
+          "sha256": "6ae36e047d7c6b999e76076237dd49b0f311a7d03043c51cea5e719ed934ee8c",
+          "bytes": 1425828
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/wall_solid/wall_solid_LOD1.glb",
+          "sha256": "026535829e65b05ca6de8bfa5f2c78f5a4616c66664a0c7fa166a5af9f89579f",
+          "bytes": 1415600
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/wall_solid/wall_solid_Collision.glb",
+          "sha256": "621ff8c5b5bdf0a32d768688a59b5762caafeea65c92b65af1e2d743a35dc487",
+          "bytes": 1812
+        }
+      ]
+    },
+    {
+      "id": "wall_window",
+      "family": "architecture",
+      "triangles_LOD0": 1252,
+      "dimensions_m": [
+        2.0,
+        0.45000002533197403,
+        3.0
+      ],
+      "source_blend": "Blender/architecture_library.blend",
+      "collection": "MT_wall_window",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "窗墙模块",
+      "origin_convention": "Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",
+      "contact_sheet_index": 22,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/architecture/wall_window/wall_window.glb",
+          "sha256": "dc2387a0ff1707c0dc72ca704d637231d96cb6981b16a43c816526e84c7ffb5f",
+          "bytes": 2186664
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/architecture/wall_window/wall_window_LOD1.glb",
+          "sha256": "a8dcdefbf260c8d12f3444836f8ee74865e3f548f1f9adc4bb129ba95be3d0d8",
+          "bytes": 2133932
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/architecture/wall_window/wall_window_Collision.glb",
+          "sha256": "63bbbc7f21bed1de40385a1a59ff709a2401bc1be8ad1da92cc9aa5d97d958bc",
+          "bytes": 4012
+        }
+      ]
+    },
+    {
+      "id": "crosswalk_marking",
+      "family": "roads",
+      "triangles_LOD0": 1080,
+      "dimensions_m": [
+        5.630000352859497,
+        2.4000000953674316,
+        0.00800000037997961
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_crosswalk_marking",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "独立斑马线地面标记",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 23,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/crosswalk_marking/crosswalk_marking.glb",
+          "sha256": "404eb0d608dc59e2d7fa1c9d7222dd371a7d7d765b8979ba2986a3d45c999244",
+          "bytes": 68332
+        }
+      ]
+    },
+    {
+      "id": "curb_ramp",
+      "family": "roads",
+      "triangles_LOD0": 5288,
+      "dimensions_m": [
+        2.0,
+        2.0,
+        0.15000000596046448
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_curb_ramp",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "无障碍坡道",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 24,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/curb_ramp/curb_ramp.glb",
+          "sha256": "ab7b9734f683b9c54de197a8a4158ca0c4520d0e312e045b1d7a96d1f5cd9558",
+          "bytes": 1766220
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/roads/curb_ramp/curb_ramp_LOD1.glb",
+          "sha256": "7c15d5082dbde8adc8efd721f53050bacaef580d96124c6e90ba48146bff9c65",
+          "bytes": 1666060
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/curb_ramp/curb_ramp_Collision.glb",
+          "sha256": "83c1c53be82268ec1f3caa057b31cd124fc4c6ad4edb89ddbbe4a4880171bc75",
+          "bytes": 1564
+        }
+      ]
+    },
+    {
+      "id": "drain_channel",
+      "family": "roads",
+      "triangles_LOD0": 3240,
+      "dimensions_m": [
+        0.3050000071525574,
+        2.0,
+        0.14000000059604645
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_drain_channel",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "排水沟段",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 25,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/drain_channel/drain_channel.glb",
+          "sha256": "5239b4385e65fe89f61b52289f84b57499e7bd325ffa78aaaecd8aff33d02d7c",
+          "bytes": 894808
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/roads/drain_channel/drain_channel_LOD1.glb",
+          "sha256": "53682bb889da3dbedf988c5061ae831b3a973b0b88bea671b20efe6c17f6d21d",
+          "bytes": 860916
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/drain_channel/drain_channel_Collision.glb",
+          "sha256": "c9deebf5ce832361bce2c4404c626395a7a0c506e14fb531a089aab3f0e3c408",
+          "bytes": 1528
+        }
+      ]
+    },
+    {
+      "id": "parking_marking",
+      "family": "roads",
+      "triangles_LOD0": 324,
+      "dimensions_m": [
+        2.5,
+        5.0,
+        0.00800000037997961
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_parking_marking",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "独立停车位地面标记",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 26,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/parking_marking/parking_marking.glb",
+          "sha256": "2135a8b8eb8193dafa15f2474dc385cfe4c3df3f547a073492d3d402a6c4cf48",
+          "bytes": 19304
+        }
+      ]
+    },
+    {
+      "id": "plaza_paving",
+      "family": "roads",
+      "triangles_LOD0": 1740,
+      "dimensions_m": [
+        2.0,
+        2.0,
+        0.12000000476837158
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_plaza_paving",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "广场铺地块",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 27,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/plaza_paving/plaza_paving.glb",
+          "sha256": "5f890b3f415a7a2334538401a8e286b78456732461a5d2401b4affe134781f23",
+          "bytes": 1500716
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/roads/plaza_paving/plaza_paving_LOD1.glb",
+          "sha256": "bfda05766e68fdd9e6cff43174b24591db80e4349033d3a9f835cff45730ced4",
+          "bytes": 1498004
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/plaza_paving/plaza_paving_Collision.glb",
+          "sha256": "951aebb3512177960ab7c01a239cd35174beb60acd357b3b4c9a98c7a36b6e91",
+          "bytes": 19400
+        }
+      ]
+    },
+    {
+      "id": "road_cross_junction",
+      "family": "roads",
+      "triangles_LOD0": 276,
+      "dimensions_m": [
+        10.0,
+        10.0,
+        0.1920000072568655
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_road_cross_junction",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "十字路口块",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 28,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/road_cross_junction/road_cross_junction.glb",
+          "sha256": "77cf8857d11c713cdb2d6841ab8cd988e27d1b1bf104536c9442c6905d5fc005",
+          "bytes": 724036
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/road_cross_junction/road_cross_junction_Collision.glb",
+          "sha256": "eb83a25d50eda31d3b41b0011ba944146033a241b000a410b303cd7de16b29c1",
+          "bytes": 5616
+        }
+      ]
+    },
+    {
+      "id": "road_curve",
+      "family": "roads",
+      "triangles_LOD0": 290,
+      "dimensions_m": [
+        10.0,
+        10.0,
+        0.18600000720471144
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_road_curve",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "道路弯角块",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 29,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/road_curve/road_curve.glb",
+          "sha256": "bd2141685922f39f975ad4ead45635ea28094a60ab48186896deaf500bdae945",
+          "bytes": 722820
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/road_curve/road_curve_Collision.glb",
+          "sha256": "933c19a87dde19dfa3c0217fe3860b678c294401d08f7829a263fc834aa802a5",
+          "bytes": 15232
+        }
+      ]
+    },
+    {
+      "id": "road_straight",
+      "family": "roads",
+      "triangles_LOD0": 336,
+      "dimensions_m": [
+        6.0,
+        4.0,
+        0.18800000753253698
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_road_straight",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "直行道路块",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 30,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/road_straight/road_straight.glb",
+          "sha256": "d908e256e522ba7e90c76cc174790fe6cc125f1c2c438a3a93b292bb80a02708",
+          "bytes": 723416
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/road_straight/road_straight_Collision.glb",
+          "sha256": "76e25a829b960e92da625d8110731d6c72bba9d60e869b0022635ffc3b2b1803",
+          "bytes": 1472
+        }
+      ]
+    },
+    {
+      "id": "road_t_junction",
+      "family": "roads",
+      "triangles_LOD0": 264,
+      "dimensions_m": [
+        10.0,
+        8.0,
+        0.1920000072568655
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_road_t_junction",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "T形路口块",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 31,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/road_t_junction/road_t_junction.glb",
+          "sha256": "99eff68471a78d1377593b66e43c5448d28cce91bdc72d25b527b2932ab75c3b",
+          "bytes": 722632
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/road_t_junction/road_t_junction_Collision.glb",
+          "sha256": "90ce78eab8f0ebe5d9bd199dff74021bc189f1c71d525c6b8ec22cb3de221044",
+          "bytes": 4564
+        }
+      ]
+    },
+    {
+      "id": "sidewalk_external_corner",
+      "family": "roads",
+      "triangles_LOD0": 1348,
+      "dimensions_m": [
+        2.016183763742447,
+        2.016183763742447,
+        0.2199999988079071
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_sidewalk_external_corner",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "人行道外转角",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 32,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/sidewalk_external_corner/sidewalk_external_corner.glb",
+          "sha256": "877cb7481524df5fc035b42ebca36a449b514814b32cf72be1e4e67cc8e80f8f",
+          "bytes": 1496712
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/sidewalk_external_corner/sidewalk_external_corner_Collision.glb",
+          "sha256": "5ed4d49898a374ac1f237274f6010376dd491febca03f93a68665163bd78908d",
+          "bytes": 17612
+        }
+      ]
+    },
+    {
+      "id": "sidewalk_internal_corner",
+      "family": "roads",
+      "triangles_LOD0": 1396,
+      "dimensions_m": [
+        4.003169596195221,
+        4.003169611096382,
+        0.2199999988079071
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_sidewalk_internal_corner",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "人行道内转角",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 33,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/sidewalk_internal_corner/sidewalk_internal_corner.glb",
+          "sha256": "bb8368d014ce65345ffd3a66d8a5e09c591c8d4763ef88daf241c451f8b15e1f",
+          "bytes": 1508212
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/sidewalk_internal_corner/sidewalk_internal_corner_Collision.glb",
+          "sha256": "199668a157951aa4e39e4b838ac056707391778bea9315fa7d748b879a298fd2",
+          "bytes": 20228
+        }
+      ]
+    },
+    {
+      "id": "sidewalk_straight",
+      "family": "roads",
+      "triangles_LOD0": 1308,
+      "dimensions_m": [
+        2.0,
+        4.0,
+        0.20000000298023224
+      ],
+      "source_blend": "Blender/roads_library.blend",
+      "collection": "MT_sidewalk_straight",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "人行道直段",
+      "origin_convention": "Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.",
+      "contact_sheet_index": 34,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/roads/sidewalk_straight/sidewalk_straight.glb",
+          "sha256": "68f3071bc394da70ab57988ea38304ad188f41dfc282769be2eaab561f5c87b7",
+          "bytes": 1483960
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/roads/sidewalk_straight/sidewalk_straight_Collision.glb",
+          "sha256": "f631fe7c7a217543c98fd25a868fe8d306ba9a66ae138e3623c368dcf0faf82c",
+          "bytes": 5796
+        }
+      ]
+    },
+    {
+      "id": "bollard",
+      "family": "street_extras",
+      "triangles_LOD0": 1364,
+      "dimensions_m": [
+        0.2800000011920929,
+        0.2800000011920929,
+        0.8899999856948853
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_bollard",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "防撞柱",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 35,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/bollard/bollard.glb",
+          "sha256": "5826206f8859d2e7d7c03424ecbe2abcb945a837f2335d7056c1958bb5303b25",
+          "bytes": 1502744
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/bollard/bollard_Collision.glb",
+          "sha256": "1f49df61cc8bc21d5303129b259e8e382238add1e828ab1d39a0b3d0ce9ff66a",
+          "bytes": 8192
+        }
+      ]
+    },
+    {
+      "id": "direction_sign",
+      "family": "street_extras",
+      "triangles_LOD0": 1372,
+      "dimensions_m": [
+        1.2999999523162842,
+        0.20000000298023224,
+        2.700000047683716
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_direction_sign",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "街道导向牌",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 36,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/direction_sign/direction_sign.glb",
+          "sha256": "9156142435d32b1c3f729d890ca4fa917591c3017c235a5a85b01a4d66a91864",
+          "bytes": 1482784
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/direction_sign/direction_sign_Collision.glb",
+          "sha256": "65cd852462aaae6fc0611f3b11456e4559b24ab4e656ff13c0536d6520fb52cc",
+          "bytes": 4852
+        }
+      ]
+    },
+    {
+      "id": "fire_hydrant",
+      "family": "street_extras",
+      "triangles_LOD0": 4148,
+      "dimensions_m": [
+        0.6550000309944153,
+        0.5302312523126602,
+        0.8849999904632568
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_fire_hydrant",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "消防栓",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 37,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/fire_hydrant/fire_hydrant.glb",
+          "sha256": "57071a6cb049eae7abae420be4c2a430384c064777eaccdc120d34bd2241f1e2",
+          "bytes": 985856
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_extras/fire_hydrant/fire_hydrant_LOD1.glb",
+          "sha256": "6d75970422c8ad2bfe04519c7ddea1ad0dc4cec4d356405f16bc196c28de4524",
+          "bytes": 874576
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/fire_hydrant/fire_hydrant_Collision.glb",
+          "sha256": "5b3c85a71ff2d4b27ae9c782b1170c8ebd313e3cc406ad3f7c08aac8b0d90398",
+          "bytes": 11584
+        }
+      ]
+    },
+    {
+      "id": "fountain",
+      "family": "street_extras",
+      "triangles_LOD0": 4406,
+      "dimensions_m": [
+        3.200000047683716,
+        3.200000047683716,
+        1.6725000143051147
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_fountain",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "小型喷泉",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 38,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/fountain/fountain.glb",
+          "sha256": "a498bb5018ede2d43d0c69469ca5916e93d3992c44660bd30390abb2ab8c5cef",
+          "bytes": 1009364
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_extras/fountain/fountain_LOD1.glb",
+          "sha256": "dc312499764585af2a5acb502943a21d1de5e2b5efd9457373b792b6ecd0b187",
+          "bytes": 869496
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/fountain/fountain_Collision.glb",
+          "sha256": "cd5f1eb5268be279c6b80a80160cbad84406132eb4712890fd4c5ead441a8970",
+          "bytes": 39632
+        }
+      ]
+    },
+    {
+      "id": "menu_board",
+      "family": "street_extras",
+      "triangles_LOD0": 2564,
+      "dimensions_m": [
+        0.6800000071525574,
+        0.6236947774887085,
+        1.1095793843269348
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_menu_board",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "店外落地菜单牌",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 39,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/menu_board/menu_board.glb",
+          "sha256": "64b06064b2f2fa77e48dab486df664fbe1fca1ead5238236012115c3ffd7362e",
+          "bytes": 1540116
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_extras/menu_board/menu_board_LOD1.glb",
+          "sha256": "77c639c8548b6aff869fd214deace1bede0159775d3bcdbf2aa3739878007f07",
+          "bytes": 1485868
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/menu_board/menu_board_Collision.glb",
+          "sha256": "338ff0979475d8a2d7c370ac594c304c199f3e2f1bfa3b1397c63ce81812a880",
+          "bytes": 6008
+        }
+      ]
+    },
+    {
+      "id": "planter",
+      "family": "street_extras",
+      "triangles_LOD0": 676,
+      "dimensions_m": [
+        1.2400000095367432,
+        1.2400000095367432,
+        0.6600000262260437
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_planter",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "广场花池",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 40,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/planter/planter.glb",
+          "sha256": "6ae7b403c39e5f7c65c0f0d59d571395c8f67d0354a7a36c10de21ed3cc04c2b",
+          "bytes": 1448556
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/planter/planter_Collision.glb",
+          "sha256": "e016baff607658ca13379a6cc516eef9a770be270e58bea86275b2a60b58533d",
+          "bytes": 8016
+        }
+      ]
+    },
+    {
+      "id": "shop_hanging_sign",
+      "family": "street_extras",
+      "triangles_LOD0": 1408,
+      "dimensions_m": [
+        0.9649999737739563,
+        0.18000000715255737,
+        0.8150000274181366
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_shop_hanging_sign",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "商铺悬挂牌",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 41,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/shop_hanging_sign/shop_hanging_sign.glb",
+          "sha256": "3f12d3c5e5a73282070409afd0d06f4f18f93c2d7645c8e76d1e761a87d67bc1",
+          "bytes": 1459680
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/shop_hanging_sign/shop_hanging_sign_Collision.glb",
+          "sha256": "da002f760c48c53d8db20ad4306d036e1c63221c08bda1bf0044581a2e60982d",
+          "bytes": 7176
+        }
+      ]
+    },
+    {
+      "id": "traffic_light",
+      "family": "street_extras",
+      "triangles_LOD0": 1852,
+      "dimensions_m": [
+        0.36000001430511475,
+        0.49000000953674316,
+        3.5999999046325684
+      ],
+      "source_blend": "Blender/street_extras_library.blend",
+      "collection": "MT_traffic_light",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "道路交通灯",
+      "origin_convention": "Ground/support construction origin; decoration may extend asymmetrically.",
+      "contact_sheet_index": 42,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_extras/traffic_light/traffic_light.glb",
+          "sha256": "1b89afbbb17e2cea7bb81a2cde095334fb7e6e797c61362e443a5dd67b42d6fa",
+          "bytes": 1522180
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_extras/traffic_light/traffic_light_LOD1.glb",
+          "sha256": "89aa8997b27e8c31e4d1dc0d776a2bb30943ae736544e3850ab3181bf8a62899",
+          "bytes": 1474648
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_extras/traffic_light/traffic_light_Collision.glb",
+          "sha256": "4d1348d4e6337a64f62a190b6681c7cec42b812182c0735208f40676a4dfd1f8",
+          "bytes": 12616
+        }
+      ]
+    },
+    {
+      "id": "tree_broadleaf",
+      "family": "nature",
+      "triangles_LOD0": 8796,
+      "triangles_LOD1": 3684,
+      "dimensions_m": [
+        3.9344,
+        3.9827,
+        4.5675
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_tree_broadleaf_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "阔叶树",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 43,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/tree_broadleaf/tree_broadleaf.glb",
+          "sha256": "6b86eeb7b40f8b97f9d4c19833bcb73cc0856455f1ff870c7023a0b8aa7218ae",
+          "bytes": 1138872
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/tree_broadleaf/tree_broadleaf_LOD1.glb",
+          "sha256": "29cba251afd88d7a4a55938375dfa74c1e492d9acc61230981ac661a9e66b315",
+          "bytes": 638184
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/nature/tree_broadleaf/tree_broadleaf_Collision.glb",
+          "sha256": "641df56d19c6875e699250a91b78b1f7bd8c8c6f4ce401a62e3e160cc2210cb8",
+          "bytes": 5680
+        }
+      ]
+    },
+    {
+      "id": "tree_street_tall",
+      "family": "nature",
+      "triangles_LOD0": 8044,
+      "triangles_LOD1": 4988,
+      "dimensions_m": [
+        2.999,
+        2.9797,
+        5.8128
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_tree_street_tall_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "高街树",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 44,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/tree_street_tall/tree_street_tall.glb",
+          "sha256": "c381d4b6cd1dfb2c665f304bab3313fb38fce11b17fdedaf02d318d66be0bd41",
+          "bytes": 1026240
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/tree_street_tall/tree_street_tall_LOD1.glb",
+          "sha256": "e9f5ed69a81ae19d65ca748e377eef6ac0c04b2727442a8d9f2cba939670e56f",
+          "bytes": 738328
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/nature/tree_street_tall/tree_street_tall_Collision.glb",
+          "sha256": "89f9dae8fe2bc9021bc1c61b714cbadf8f6b0ed3d5f30da2522a161f1fa673d1",
+          "bytes": 5684
+        }
+      ]
+    },
+    {
+      "id": "tree_pine_layered",
+      "family": "nature",
+      "triangles_LOD0": 6552,
+      "triangles_LOD1": 3528,
+      "dimensions_m": [
+        3.037,
+        2.9528,
+        4.3942
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_tree_pine_layered_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "层枝常绿树",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 45,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/tree_pine_layered/tree_pine_layered.glb",
+          "sha256": "c981668b40a0669d04a8285e2515675929fc098e85b5f3f81d43de030c7383a9",
+          "bytes": 849804
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/tree_pine_layered/tree_pine_layered_LOD1.glb",
+          "sha256": "634aee0eb89d6efbd2568a863bfcba187f11bd21a43487e8750b71cd5dac6f89",
+          "bytes": 552356
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/nature/tree_pine_layered/tree_pine_layered_Collision.glb",
+          "sha256": "ff5ed16ce5580880f8a51c832a7bbaa337194c72b3769ebb64e55864a7bf2357",
+          "bytes": 5688
+        }
+      ]
+    },
+    {
+      "id": "tree_blossom",
+      "family": "nature",
+      "triangles_LOD0": 5300,
+      "triangles_LOD1": 3564,
+      "dimensions_m": [
+        2.5391,
+        2.3715,
+        2.7256
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_tree_blossom_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "花树",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 46,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/tree_blossom/tree_blossom.glb",
+          "sha256": "a92bc2e490c5d4cc690d12232e072d6f712d10fa26eb28724197fad3820a4e08",
+          "bytes": 714700
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/tree_blossom/tree_blossom_LOD1.glb",
+          "sha256": "5b73240a9fb9ca691b7c22d73eeb41609f634f271ebc9042f6173f14ed6bf7d7",
+          "bytes": 552468
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/nature/tree_blossom/tree_blossom_Collision.glb",
+          "sha256": "a5144c5fd7cf88f776364639f21bec4c770374d9845f6314bd9d4e1c71f730fd",
+          "bytes": 5676
+        }
+      ]
+    },
+    {
+      "id": "shrub_leafy",
+      "family": "nature",
+      "triangles_LOD0": 1440,
+      "triangles_LOD1": 860,
+      "dimensions_m": [
+        0.8818,
+        0.8563,
+        0.9316
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_shrub_leafy_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "独立灌木",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 47,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/shrub_leafy/shrub_leafy.glb",
+          "sha256": "7b5b1f7373ccfd09882ef462199d7e2627e5246998cbae89342ad34f34ec47bb",
+          "bytes": 455496
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/shrub_leafy/shrub_leafy_LOD1.glb",
+          "sha256": "1322fb2020ceca4a0bb578e9afdb465bef982b63c3e724afc4ac2b3cc59b96e7",
+          "bytes": 398876
+        }
+      ]
+    },
+    {
+      "id": "fern_arching",
+      "family": "nature",
+      "triangles_LOD0": 2304,
+      "triangles_LOD1": 1044,
+      "dimensions_m": [
+        1.4199,
+        1.3537,
+        0.42
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_fern_arching_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "蕨草",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 48,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/fern_arching/fern_arching.glb",
+          "sha256": "e59b23b9701c7be69e57af65285d0c60f59b52c3ca9c6f643813532954f1c71c",
+          "bytes": 497492
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/fern_arching/fern_arching_LOD1.glb",
+          "sha256": "94d423fb3c8a9972fcd8b5593ca4bf80a3118eb3626d45d4b18c3b650f8eee1e",
+          "bytes": 373576
+        }
+      ]
+    },
+    {
+      "id": "grass_upright",
+      "family": "nature",
+      "triangles_LOD0": 304,
+      "triangles_LOD1": 132,
+      "dimensions_m": [
+        0.5112,
+        0.5784,
+        0.6783
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_grass_upright_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "直立草丛",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 49,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/grass_upright/grass_upright.glb",
+          "sha256": "2695dcda688d122a5eb58563d0e40e6c193ce62b3fc80a4935513cd05ac61a6e",
+          "bytes": 210880
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/grass_upright/grass_upright_LOD1.glb",
+          "sha256": "2453e0c63dc64d16de7c6fcaff10c02274d8548fe97d70087fc52e4c3226286c",
+          "bytes": 193336
+        }
+      ]
+    },
+    {
+      "id": "grass_arching",
+      "family": "nature",
+      "triangles_LOD0": 384,
+      "triangles_LOD1": 168,
+      "dimensions_m": [
+        0.9802,
+        0.746,
+        0.3828
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_grass_arching_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "外展草丛",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 50,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/grass_arching/grass_arching.glb",
+          "sha256": "9a824051e729fd315538c1ea335d7286fb6ac351939b62f27b2058566a6dd6cb",
+          "bytes": 219040
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/grass_arching/grass_arching_LOD1.glb",
+          "sha256": "de4211b854b0bce087a171a84df516fbc53c415d5ab932f4cb5c37396dc7ab09",
+          "bytes": 197004
+        }
+      ]
+    },
+    {
+      "id": "rock_single",
+      "family": "nature",
+      "triangles_LOD0": 116,
+      "triangles_LOD1": 50,
+      "dimensions_m": [
+        1.1133,
+        0.8872,
+        0.6726
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_rock_single_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "单块景观石",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 51,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/rock_single/rock_single.glb",
+          "sha256": "44a8cb0c10913877245cdcb926847b946bc85d9211bcb46b84b4c2382ac5d45c",
+          "bytes": 104020
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/rock_single/rock_single_LOD1.glb",
+          "sha256": "c959f299d8bcd7ff5bb72458b14bf47fb76309ad0415c41ecbe44a59922fe64a",
+          "bytes": 99584
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/nature/rock_single/rock_single_Collision.glb",
+          "sha256": "d85e825eb2edc1610f6ff900d63df415b2ca396dbf9984cf3829c4d5894f850f",
+          "bytes": 6100
+        }
+      ]
+    },
+    {
+      "id": "flowers_meadow",
+      "family": "nature",
+      "triangles_LOD0": 1232,
+      "triangles_LOD1": 896,
+      "dimensions_m": [
+        0.7045,
+        0.6953,
+        0.5657
+      ],
+      "source_blend": "Blender/nature_library.blend",
+      "object": "MT_flowers_meadow_LOD0",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "独立花丛",
+      "origin_convention": "Bottom-centre origin, Z-up, metres.",
+      "contact_sheet_index": 52,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/nature/flowers_meadow/flowers_meadow.glb",
+          "sha256": "bdaaf48ebf178c0c4896b098765777dfc4f77e369c8282ead6f717bcf4229f6e",
+          "bytes": 296844
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/nature/flowers_meadow/flowers_meadow_LOD1.glb",
+          "sha256": "321c8135b92f61360dedcdce11df954be4e2fee70e6e17db1fa5ddd9e56133ec",
+          "bytes": 267052
+        }
+      ]
+    },
+    {
+      "id": "bus_shelter",
+      "family": "street_props",
+      "triangles_LOD0": 10140,
+      "dimensions_m": [
+        3.48,
+        1.6626,
+        2.6375
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_bus_shelter",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "公交候车亭",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 53,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/bus_shelter/bus_shelter.glb",
+          "sha256": "84bf71bddd84c2ea495f8415b1d915c2a9bce0274ce0b8807ac9e24df0dc4868",
+          "bytes": 5198168
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_props/bus_shelter/bus_shelter_LOD1.glb",
+          "sha256": "c7d9a0aebedf41b669d6fe7c9ee14782821a94e1851cf677a0c2ad4a7288d182",
+          "bytes": 4823436
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/bus_shelter/bus_shelter_Collision.glb",
+          "sha256": "7b3bbd2ecefb28e8a684e038d3c56ee1b6cd4233d228d43c0d614856c5af7741",
+          "bytes": 7940
+        }
+      ]
+    },
+    {
+      "id": "bus_stop_sign",
+      "family": "street_props",
+      "triangles_LOD0": 6660,
+      "dimensions_m": [
+        0.58,
+        0.2515,
+        2.505
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_bus_stop_sign",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "公交站牌",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 54,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/bus_stop_sign/bus_stop_sign.glb",
+          "sha256": "add83f06894d85d59e529c7c19626cc7cc6b8ea9c8c6dabd4b59a67427746962",
+          "bytes": 7313800
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/bus_stop_sign/bus_stop_sign_Collision.glb",
+          "sha256": "378004c6a307f92c5932d39a229cd0f4e3f0b7cf770f57eb6c07550cc7b238b0",
+          "bytes": 4932
+        }
+      ]
+    },
+    {
+      "id": "trash_bin",
+      "family": "street_props",
+      "triangles_LOD0": 3900,
+      "dimensions_m": [
+        0.61,
+        0.553,
+        1.0345
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_trash_bin",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "公共垃圾桶",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 55,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/trash_bin/trash_bin.glb",
+          "sha256": "f5cb076e9264262f5e197b5987717b0d6cbde944081249849cf95df5d7b0109f",
+          "bytes": 4808460
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/trash_bin/trash_bin_Collision.glb",
+          "sha256": "54aca1ae015918f2496e929ef7f9f878fda6860419935867e75780a7590298b0",
+          "bytes": 1924
+        }
+      ]
+    },
+    {
+      "id": "recycling_bin",
+      "family": "street_props",
+      "triangles_LOD0": 5668,
+      "dimensions_m": [
+        0.61,
+        0.5718,
+        1.1253
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_recycling_bin",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "分类回收箱",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 56,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/recycling_bin/recycling_bin.glb",
+          "sha256": "95aeb68de682e94c0d6aae1784d065ffba50b53dbd94a5d3bbbc8eea7027dd33",
+          "bytes": 4861472
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/recycling_bin/recycling_bin_Collision.glb",
+          "sha256": "1a6d0978e8c8ede1dc2130ef6a9db3090fe1cda238af0d0f5f8620b8ce71c78b",
+          "bytes": 1928
+        }
+      ]
+    },
+    {
+      "id": "post_box",
+      "family": "street_props",
+      "triangles_LOD0": 4620,
+      "dimensions_m": [
+        0.59,
+        0.53,
+        1.445
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_post_box",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "邮筒",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 57,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/post_box/post_box.glb",
+          "sha256": "5785b79958be63533a15024fb6986a89e4f9882e9a1b0ef66513bcc9653d5496",
+          "bytes": 7209224
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/post_box/post_box_Collision.glb",
+          "sha256": "081eaeb6ccd3eb72eb5330c60f415f6067dab4d2b6717f062372777b3636a79c",
+          "bytes": 3412
+        }
+      ]
+    },
+    {
+      "id": "parcel_locker",
+      "family": "street_props",
+      "triangles_LOD0": 21980,
+      "dimensions_m": [
+        2.0,
+        0.649,
+        2.0544
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_parcel_locker",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "包裹自提柜",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 58,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/parcel_locker/parcel_locker.glb",
+          "sha256": "f70b0724c3024364b717de1da30e71ff1bd92fefafd54bd4960e1a4717ebde10",
+          "bytes": 8145708
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_props/parcel_locker/parcel_locker_LOD1.glb",
+          "sha256": "4c6f1bfa209b9241bbe62af7749b38139109bd4f5838d4cbf2621478d1e32e48",
+          "bytes": 7346616
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/parcel_locker/parcel_locker_Collision.glb",
+          "sha256": "b5876c8a32bf8e881b368034cc3ab9a44ab2ccd7b2b64c3282033afd43ee9445",
+          "bytes": 1892
+        }
+      ]
+    },
+    {
+      "id": "bicycle_rack",
+      "family": "street_props",
+      "triangles_LOD0": 2492,
+      "dimensions_m": [
+        1.07,
+        0.19,
+        0.845
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_bicycle_rack",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "自行车停放架",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 59,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/bicycle_rack/bicycle_rack.glb",
+          "sha256": "e227d12d3bba3273c89f0df74c9ca7158974449a9c8925816d13dc546010d24d",
+          "bytes": 4679836
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/bicycle_rack/bicycle_rack_Collision.glb",
+          "sha256": "43370f94e197a20ebde481bacfe57d6928de9b33e45ce06058cb841dc2511ba9",
+          "bytes": 6424
+        }
+      ]
+    },
+    {
+      "id": "bicycle",
+      "family": "street_props",
+      "triangles_LOD0": 17352,
+      "dimensions_m": [
+        0.5507,
+        1.8078,
+        1.0608
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_bicycle",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "自行车",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 60,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/bicycle/bicycle.glb",
+          "sha256": "8431026e12751dfc10c18415e411243c60fceae2c2a9147459bec2fb109c1a8b",
+          "bytes": 14805120
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_props/bicycle/bicycle_LOD1.glb",
+          "sha256": "d17b079d6f79b4fb70bb377097d795205ca16f7fa21a3eb3b04f23173c7a33f5",
+          "bytes": 13996984
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/bicycle/bicycle_Collision.glb",
+          "sha256": "aa29680a8e5023a95a82161f64ff97f4923c51f7117fff386e96a140952543f9",
+          "bytes": 7904
+        }
+      ]
+    },
+    {
+      "id": "bench",
+      "family": "street_props",
+      "triangles_LOD0": 9404,
+      "dimensions_m": [
+        1.95,
+        0.691,
+        1.0407
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_bench",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "长椅",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 61,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/bench/bench.glb",
+          "sha256": "f5db2d63fb6b7c62e8f6ac0b60b38f6c136a0849ca5bc02a0a1c1770dafbb06d",
+          "bytes": 10971352
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_props/bench/bench_LOD1.glb",
+          "sha256": "01ba59816fd80ed48a9d13ac4a93c9b89835bfcc0d08816a5a3d759d1bb83e93",
+          "bytes": 10075064
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/bench/bench_Collision.glb",
+          "sha256": "9a55da473745a1dbea30e5a65523f98fae1b3f80fcc04a1e79ef7e81b5917ce8",
+          "bytes": 9484
+        }
+      ]
+    },
+    {
+      "id": "street_lamp",
+      "family": "street_props",
+      "triangles_LOD0": 3372,
+      "dimensions_m": [
+        0.39,
+        1.46,
+        3.9845
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_street_lamp",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "路灯",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 62,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/street_lamp/street_lamp.glb",
+          "sha256": "3a17f6e79d5eeafc7ca6481044f4e993588a22b0c0b08fc9ecac7b565d39612d",
+          "bytes": 4778940
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/street_lamp/street_lamp_Collision.glb",
+          "sha256": "79b3d95034853a7ca812a16275e10232b81191095dcbabe9816fabaec464d381",
+          "bytes": 6440
+        }
+      ]
+    },
+    {
+      "id": "notice_board",
+      "family": "street_props",
+      "triangles_LOD0": 13544,
+      "dimensions_m": [
+        1.68,
+        0.29,
+        2.129
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_notice_board",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "公告栏",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 63,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/notice_board/notice_board.glb",
+          "sha256": "5896744243387eff25820a992a1ed8b44620b5e275cf0ce33993825193530b13",
+          "bytes": 7673260
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/street_props/notice_board/notice_board_LOD1.glb",
+          "sha256": "a7e08b19fd67d1d3521284ff568744c9c51304bc0e03d29f07cdf7823398a0f4",
+          "bytes": 7131476
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/notice_board/notice_board_Collision.glb",
+          "sha256": "874fb438c563dfe8bedf88b90477bc0726190a2658291ad504d5d4c0819ce1df",
+          "bytes": 4952
+        }
+      ]
+    },
+    {
+      "id": "drinking_fountain",
+      "family": "street_props",
+      "triangles_LOD0": 5116,
+      "dimensions_m": [
+        0.533,
+        0.705,
+        0.9911
+      ],
+      "source_blend": "Blender/street_props_library.blend",
+      "object": "MT_drinking_fountain",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "公共饮水台",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 64,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/street_props/drinking_fountain/drinking_fountain.glb",
+          "sha256": "cdc72e4a1171ee306d402ae06feaedf865e6b52a144c2d00d10f977b6c2d7c33",
+          "bytes": 7220448
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/street_props/drinking_fountain/drinking_fountain_Collision.glb",
+          "sha256": "ef62b5b8b8d2cbeb63372a896a82e477c0c3efd6127e483f06d2cd9a74c37cc3",
+          "bytes": 3456
+        }
+      ]
+    },
+    {
+      "id": "car_compact",
+      "family": "modern_life",
+      "triangles_LOD0": 36242,
+      "dimensions_m": [
+        2.2,
+        3.9625,
+        1.673
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_car_compact",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "紧凑型汽车",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 65,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/car_compact/car_compact.glb",
+          "sha256": "21b6f43abbd56ade31d00161164b62f4b2c255dcc98c724ac63c9330cd15766b",
+          "bytes": 3710520
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/modern_life/car_compact/car_compact_LOD1.glb",
+          "sha256": "42212f3ddf221c90ca99ff5f0abb7611c09c2de85711c9d8828c6a528b86de03",
+          "bytes": 2106668
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/car_compact/car_compact_Collision.glb",
+          "sha256": "7bb7c1f1111a752a2aef1ab1742ecb5068558aa258578de6da247a1fa7a069b2",
+          "bytes": 3268
+        }
+      ]
+    },
+    {
+      "id": "delivery_van",
+      "family": "modern_life",
+      "triangles_LOD0": 37696,
+      "dimensions_m": [
+        2.4,
+        4.795,
+        2.338
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_delivery_van",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "厢式配送车",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 66,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/delivery_van/delivery_van.glb",
+          "sha256": "d0aacf09f513f131c9057a5b311c312eb14cd112004279d8372f60d4a1a67076",
+          "bytes": 4520204
+        },
+        {
+          "level": "LOD1",
+          "path": "Assets/modern_life/delivery_van/delivery_van_LOD1.glb",
+          "sha256": "ba4e30a6febf0b482d616ff10aadbef9abd4bb0ba997656e774c64beb0663d68",
+          "bytes": 2844900
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/delivery_van/delivery_van_Collision.glb",
+          "sha256": "356ec89dfc3e6ba8f12561949b638efa8e664b59e3231554e304ce9f3d6e4247",
+          "bytes": 4688
+        }
+      ]
+    },
+    {
+      "id": "vending_machine",
+      "family": "modern_life",
+      "triangles_LOD0": 10052,
+      "dimensions_m": [
+        1.07,
+        0.85,
+        2.01
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_vending_machine",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "自动售货机",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 67,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/vending_machine/vending_machine.glb",
+          "sha256": "cb49cce8de3769f26607c393503175ada869079db6317665ba033fec8e94b033",
+          "bytes": 2796352
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/vending_machine/vending_machine_Collision.glb",
+          "sha256": "056f98af5c272d97131b72860f0890c29df77c6bb3e2766691b1b031e2a5de39",
+          "bytes": 1844
+        }
+      ]
+    },
+    {
+      "id": "cafe_table",
+      "family": "modern_life",
+      "triangles_LOD0": 2796,
+      "dimensions_m": [
+        0.835,
+        0.85228,
+        0.76
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_cafe_table",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "咖啡店户外桌",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 68,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/cafe_table/cafe_table.glb",
+          "sha256": "ab34f5c0f35a48164edd8b9d85bd6f316e0de1463851f7cde2dd0eef2d2a817a",
+          "bytes": 1574096
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/cafe_table/cafe_table_Collision.glb",
+          "sha256": "eeebec5920fad257458119fda7c1d19378b787e42594a78e535ee53c75d8acaf",
+          "bytes": 8260
+        }
+      ]
+    },
+    {
+      "id": "cafe_chair",
+      "family": "modern_life",
+      "triangles_LOD0": 4304,
+      "dimensions_m": [
+        0.50579,
+        0.54519,
+        0.88479
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_cafe_chair",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "咖啡店户外椅",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 69,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/cafe_chair/cafe_chair.glb",
+          "sha256": "1032361bcce074a7fcb744b29e3bf0c7df91beef17fe0a99ebdef41111c937a9",
+          "bytes": 1680472
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/cafe_chair/cafe_chair_Collision.glb",
+          "sha256": "13d9260c69b187bd1be69ac26a428f307993b42ee1377e35bfaae9e4747d107b",
+          "bytes": 3272
+        }
+      ]
+    },
+    {
+      "id": "patio_umbrella",
+      "family": "modern_life",
+      "triangles_LOD0": 5980,
+      "dimensions_m": [
+        2.61534,
+        2.61534,
+        2.77425
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_patio_umbrella",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "折叠遮阳伞",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 70,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/patio_umbrella/patio_umbrella.glb",
+          "sha256": "e69f9e3ff8b4560fe0bfc59a5e83b01de4a593277137434e6c1463e67fe5b2a7",
+          "bytes": 2510444
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/patio_umbrella/patio_umbrella_Collision.glb",
+          "sha256": "25c52f28ae21a6cce2466f9bd304092905210cd8fdfc25d4e4293620e44f3d71",
+          "bytes": 7100
+        }
+      ]
+    },
+    {
+      "id": "shop_crate",
+      "family": "modern_life",
+      "triangles_LOD0": 3028,
+      "dimensions_m": [
+        0.755,
+        0.569,
+        0.4505
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_shop_crate",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "商店周转箱",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 71,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/shop_crate/shop_crate.glb",
+          "sha256": "4b5fdd31b7979ab9d909435159e63c750f01b102b6e070baf4f5b597cdda83c8",
+          "bytes": 894184
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/shop_crate/shop_crate_Collision.glb",
+          "sha256": "f154578a6cdd027fc01d1b78e4fe56c8ee3e767c76081cbf0a955257816db6e9",
+          "bytes": 1840
+        }
+      ]
+    },
+    {
+      "id": "ev_charger",
+      "family": "modern_life",
+      "triangles_LOD0": 3386,
+      "dimensions_m": [
+        0.75264,
+        0.445,
+        1.5325
+      ],
+      "source_blend": "Blender/modern_life_library.blend",
+      "collection": "MT_ev_charger",
+      "thumbnail": "Catalog/model_contact_sheet.png",
+      "name_zh": "车辆充电桩",
+      "origin_convention": "Bottom-centre origin, front -Y in Blender.",
+      "contact_sheet_index": 72,
+      "glb_files": [
+        {
+          "level": "LOD0",
+          "path": "Assets/modern_life/ev_charger/ev_charger.glb",
+          "sha256": "52f5a70d5155e3f46df2fffc813407cc5650bb2061825cd2c09806406f71fba4",
+          "bytes": 951476
+        },
+        {
+          "level": "Collision",
+          "path": "Assets/modern_life/ev_charger/ev_charger_Collision.glb",
+          "sha256": "dc84e1e43c36435333a98017ed88529d7c7768b4d839e536506c679e87bc0832",
+          "bytes": 3264
+        }
+      ]
+    }
+  ],
+  "planned_town_extent_m": [
+    400,
+    400
+  ],
+  "planned_assembly_buildings": 128,
+  "material_note": "Original procedural-painted image textures; not claimed as manually hand-painted",
+  "runtime_note": "175 GLBs pass Blender roundtrip and Godot resource checks; 282 collision shapes / 846 outside probe samples pass physics tests. Godot 4.6.3 does not apply KHR_materials_ior.",
+  "form_approved_asset_count": 72,
+  "independently_verified_asset_count": 72,
+  "source_note": "The Blender library files are supplied in the companion Source_Textures archive; collision face winding corrected in delivery copies, original authoring files retained separately."
+}

@@ -1,0 +1,85 @@
+{
+  "by_level": {
+    "Collision": {
+      "file_bytes": 4857732,
+      "mesh_objects": 136,
+      "evaluated_triangles": 129640,
+      "source_vertices": 65772,
+      "exported_nodes": 153,
+      "exported_meshes": 136,
+      "exported_primitives": 136,
+      "exported_materials": 0,
+      "embedded_images": 0,
+      "file_count": 17
+    },
+    "Scene_LOD0": {
+      "file_bytes": 193085336,
+      "mesh_objects": 26,
+      "evaluated_triangles": 1730056,
+      "source_vertices": 909800,
+      "exported_nodes": 34,
+      "exported_meshes": 26,
+      "exported_primitives": 319,
+      "exported_materials": 64,
+      "embedded_images": 38,
+      "file_count": 4
+    },
+    "Scene_LOD1": {
+      "file_bytes": 797099796,
+      "mesh_objects": 538,
+      "evaluated_triangles": 5358342,
+      "source_vertices": 3097603,
+      "exported_nodes": 587,
+      "exported_meshes": 538,
+      "exported_primitives": 2563,
+      "exported_materials": 750,
+      "embedded_images": 379,
+      "file_count": 17
+    },
+    "Scene_LOD2": {
+      "file_bytes": 4907792,
+      "mesh_objects": 128,
+      "evaluated_triangles": 61716,
+      "source_vertices": 41328,
+      "exported_nodes": 160,
+      "exported_meshes": 128,
+      "exported_primitives": 384,
+      "exported_materials": 79,
+      "embedded_images": 0,
+      "file_count": 16
+    }
+  },
+  "gltf_position_vertex_records_by_level": {
+    "Scene_LOD1": 14019225,
+    "Collision": 100804,
+    "Scene_LOD2": 133052,
+    "Scene_LOD0": 4619418
+  },
+  "nonimage_buffer_view_bytes_by_level": {
+    "Scene_LOD1": 490919244,
+    "Collision": 4728272,
+    "Scene_LOD2": 4586056,
+    "Scene_LOD0": 182361304
+  },
+  "default_unique_material_names": 73,
+  "all_unique_material_names": 73,
+  "all_embedded_image_instances": 417,
+  "unique_encoded_image_payload_hashes": 30,
+  "encoded_image_payload_sum_bytes": 314254871,
+  "unique_encoded_image_payload_bytes": 41078713,
+  "default_unique_encoded_image_payloads": 30,
+  "rgba8_no_mips_unique_source_images_estimate_bytes": 154140672,
+  "rgba8_no_mips_source_image_instances_estimate_bytes_by_level": {
+    "Scene_LOD1": 1479540736,
+    "Scene_LOD0": 159383552
+  },
+  "source_authoring_sha256": "df2838717f03d37259e5b98d56e8bd13e34f90c53577c1eb965e708266b4901a",
+  "runtime_source_sha256": "411f79bb86d1decf4bf61e6cfad3fc71c4a902d43ac06e6f905487a7be1f155c",
+  "notes": [
+    "Buffer-view bytes are serialized geometry storage, not actual engine RAM/VRAM. Engines can repack attributes and indices.",
+    "Texture RGBA8 figures are dimensional estimates only, excluding mipmaps, engine compression, image caches and resource sharing. Source 16-bit PNG files do not dictate target GPU format.",
+    "GLB files embed independent texture payloads; exact source dedup does not guarantee engine cross-file texture/resource sharing.",
+    "Primitive count is a potential render-submission count, not a measured draw-call/FPS result.",
+    "Merged geometry expands shared source instances; reduced object count trades increased unique geometry memory for fewer scene nodes."
+  ]
+}

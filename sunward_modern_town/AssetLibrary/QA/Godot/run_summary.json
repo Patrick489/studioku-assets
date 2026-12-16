@@ -1,0 +1,60 @@
+{
+  "status": "passed_structural_validation",
+  "run_directory": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/runs/20261019T144829_704157Z",
+  "input_count": 175,
+  "source_manifest_sha256": "253949dd4d131352ac74c25dcca09601f9a79ac303f9dd90d255c3b262efd4c2",
+  "phases": [
+    {
+      "command": [
+        "/usr/local/bin/godot",
+        "--headless",
+        "--path",
+        "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/runs/20261019T144829_704157Z",
+        "--import"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 80.152,
+      "log": "runs/20261019T144829_704157Z/godot_import.log",
+      "error_lines": []
+    },
+    {
+      "command": [
+        "/usr/local/bin/godot",
+        "--headless",
+        "--path",
+        "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/runs/20261019T144829_704157Z",
+        "--script",
+        "validate_imports.gd"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 7.294,
+      "log": "runs/20261019T144829_704157Z/godot_runtime.log",
+      "error_lines": []
+    }
+  ],
+  "godot_summary": {
+    "asset_count": 175,
+    "assets_with_physics_colliders": 65,
+    "coverage_note": "Structural pass is not visual sign-off, gameplay QA, target-device performance, or Unity/Unreal certification. Missing collision contracts remain explicitly unverified.",
+    "failed": 0,
+    "passed": 175,
+    "status": "passed",
+    "warnings": 0
+  },
+  "visual_approval": "not_tested",
+  "graphics_screenshots": "not_tested: no usable display; Xorg socket creation blocked",
+  "fps_or_gpu_performance": "not_tested",
+  "unity_or_unreal_certification": "not_tested",
+  "collisions": "Collision GLBs are proxy meshes. With static_trimesh adapter enabled they are explicitly converted to static concave shapes in this Godot harness; dynamic collision suitability is untested.",
+  "material_compatibility_limitations": [
+    "KHR_materials_ior ignored by tested Godot4.6.3 importer for six GLBs; source extension retained, optical equivalence not validated"
+  ],
+  "physics": {
+    "files": 65,
+    "shapes": 282,
+    "outward_closed_shapes": 282,
+    "surface_samples": 846,
+    "passed_surface_samples": 846,
+    "method": "Exterior sampled-surface ray + swept sphere + overlap; inward-winding and zero-layer negative controls verified"
+  }
+}

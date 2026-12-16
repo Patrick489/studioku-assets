@@ -1,0 +1,753 @@
+{
+  "source_report": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/runs/20261019T144829_704157Z/imported_triangle_scan.json",
+  "source_report_sha256": "39e8eef422d03b2241d8d7b10a1e796e67635db0083a1770debdb2076ebaada4",
+  "source_integrity_report_sha256": "5cf39ca7c5bbec3338a427489981e248b6f12ea53fa9901f1e1a9acfe299686a",
+  "scope": "Summary and complete failing asset excerpt of the separately retained 175-cache audit. Does not alter historical structural/static-physics evidence.",
+  "summary": {
+    "assets": 175,
+    "degenerate_triangles": 24,
+    "exact_zero_triangles": 24,
+    "failed_assets": 1,
+    "mesh_instances": 1857,
+    "passed_assets": 174,
+    "small_nonzero_triangles": 28249,
+    "status": "failed",
+    "surfaces": 2009,
+    "triangles": 395326
+  },
+  "levels": {
+    "Collision": {
+      "assets": 65,
+      "degenerate_triangles": 0,
+      "exact_zero_triangles": 0,
+      "failed_assets": 0,
+      "small_nonzero_triangles": 0,
+      "triangles": 4882
+    },
+    "LOD0": {
+      "assets": 72,
+      "degenerate_triangles": 24,
+      "exact_zero_triangles": 24,
+      "failed_assets": 1,
+      "small_nonzero_triangles": 28249,
+      "triangles": 308956
+    },
+    "LOD1": {
+      "assets": 38,
+      "degenerate_triangles": 0,
+      "exact_zero_triangles": 0,
+      "failed_assets": 0,
+      "small_nonzero_triangles": 0,
+      "triangles": 81488
+    }
+  },
+  "failing_assets": [
+    {
+      "cached_scene_path": "res://.godot/imported/bicycle.glb-746e66aa0cca5b24dba287a844de8bd3.scn",
+      "degenerate_triangles": 24,
+      "errors": [
+        "Degenerate triangles detected in actual imported vertex/index arrays"
+      ],
+      "exact_zero_triangles": 24,
+      "id": "bicycle",
+      "import_force_disable_compression": false,
+      "level": "LOD0",
+      "mesh_count": 1,
+      "meshes": [
+        {
+          "name": "MT_bicycle_001",
+          "node_path": "MT_bicycle_001",
+          "surfaces": [
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [],
+              "degenerate_triangles": 0,
+              "errors": [],
+              "exact_zero_triangles": 0,
+              "format": 34896613399,
+              "indices": 7956,
+              "minimum_positive_cross_length_squared": 3.25467539204205e-12,
+              "primitive": 3,
+              "small_nonzero_samples": [],
+              "small_nonzero_triangles": 0,
+              "surface": 0,
+              "triangles": 2652,
+              "vertices": 3300
+            },
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [],
+              "degenerate_triangles": 0,
+              "errors": [],
+              "exact_zero_triangles": 0,
+              "format": 34896613399,
+              "indices": 23400,
+              "minimum_positive_cross_length_squared": 9.86094479725821e-14,
+              "primitive": 3,
+              "small_nonzero_samples": [
+                {
+                  "cross_length_squared": 2.82546609806783e-13,
+                  "indices": [
+                    3496,
+                    5462,
+                    5463
+                  ],
+                  "positions": [
+                    [
+                      -0.072005107998848,
+                      0.363495886325836,
+                      -0.550989091396332
+                    ],
+                    [
+                      -0.0712961256504059,
+                      0.363263159990311,
+                      -0.550729393959045
+                    ],
+                    [
+                      -0.071429580450058,
+                      0.363542437553406,
+                      -0.550132036209106
+                    ]
+                  ],
+                  "triangle": 983
+                },
+                {
+                  "cross_length_squared": 2.86704470928156e-13,
+                  "indices": [
+                    3496,
+                    5463,
+                    5465
+                  ],
+                  "positions": [
+                    [
+                      -0.072005107998848,
+                      0.363495886325836,
+                      -0.550989091396332
+                    ],
+                    [
+                      -0.071429580450058,
+                      0.363542437553406,
+                      -0.550132036209106
+                    ],
+                    [
+                      -0.072005107998848,
+                      0.363728612661362,
+                      -0.550132036209106
+                    ]
+                  ],
+                  "triangle": 985
+                },
+                {
+                  "cross_length_squared": 3.03212045315443e-13,
+                  "indices": [
+                    5466,
+                    5465,
+                    5463
+                  ],
+                  "positions": [
+                    [
+                      -0.072005107998848,
+                      0.363495886325836,
+                      -0.549249053001404
+                    ],
+                    [
+                      -0.072005107998848,
+                      0.363728612661362,
+                      -0.550132036209106
+                    ],
+                    [
+                      -0.071429580450058,
+                      0.363542437553406,
+                      -0.550132036209106
+                    ]
+                  ],
+                  "triangle": 987
+                },
+                {
+                  "cross_length_squared": 3.02287275072421e-13,
+                  "indices": [
+                    5466,
+                    5463,
+                    3499
+                  ],
+                  "positions": [
+                    [
+                      -0.072005107998848,
+                      0.363495886325836,
+                      -0.549249053001404
+                    ],
+                    [
+                      -0.071429580450058,
+                      0.363542437553406,
+                      -0.550132036209106
+                    ],
+                    [
+                      -0.0712961256504059,
+                      0.363263159990311,
+                      -0.549508810043335
+                    ]
+                  ],
+                  "triangle": 988
+                }
+              ],
+              "small_nonzero_triangles": 1128,
+              "surface": 1,
+              "triangles": 7800,
+              "vertices": 11021
+            },
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [],
+              "degenerate_triangles": 0,
+              "errors": [],
+              "exact_zero_triangles": 0,
+              "format": 34896613399,
+              "indices": 7020,
+              "minimum_positive_cross_length_squared": 1.02963996920571e-13,
+              "primitive": 3,
+              "small_nonzero_samples": [
+                {
+                  "cross_length_squared": 5.07740334151907e-13,
+                  "indices": [
+                    1567,
+                    1565,
+                    1569
+                  ],
+                  "positions": [
+                    [
+                      -0.0478095263242722,
+                      0.920769155025482,
+                      -0.399821370840073
+                    ],
+                    [
+                      -0.0475824773311615,
+                      0.921156346797943,
+                      -0.399112790822983
+                    ],
+                    [
+                      -0.0484247803688049,
+                      0.920707225799561,
+                      -0.399112790822983
+                    ]
+                  ],
+                  "triangle": 53
+                },
+                {
+                  "cross_length_squared": 1.11678617471366e-13,
+                  "indices": [
+                    1567,
+                    1569,
+                    1
+                  ],
+                  "positions": [
+                    [
+                      -0.0478095263242722,
+                      0.920769155025482,
+                      -0.399821370840073
+                    ],
+                    [
+                      -0.0484247803688049,
+                      0.920707225799561,
+                      -0.399112790822983
+                    ],
+                    [
+                      -0.0483442097902298,
+                      0.920583248138428,
+                      -0.399692535400391
+                    ]
+                  ],
+                  "triangle": 54
+                },
+                {
+                  "cross_length_squared": 5.07663301587552e-13,
+                  "indices": [
+                    868,
+                    1564,
+                    1571
+                  ],
+                  "positions": [
+                    [
+                      -0.0484247803688049,
+                      0.920707225799561,
+                      -0.191122233867645
+                    ],
+                    [
+                      -0.0475824773311615,
+                      0.921156346797943,
+                      -0.191122233867645
+                    ],
+                    [
+                      -0.0478095263242722,
+                      0.920769155025482,
+                      -0.1904137134552
+                    ]
+                  ],
+                  "triangle": 59
+                },
+                {
+                  "cross_length_squared": 1.11668222683037e-13,
+                  "indices": [
+                    868,
+                    1571,
+                    0
+                  ],
+                  "positions": [
+                    [
+                      -0.0484247803688049,
+                      0.920707225799561,
+                      -0.191122233867645
+                    ],
+                    [
+                      -0.0478095263242722,
+                      0.920769155025482,
+                      -0.1904137134552
+                    ],
+                    [
+                      -0.0483442097902298,
+                      0.920583248138428,
+                      -0.19054251909256
+                    ]
+                  ],
+                  "triangle": 60
+                }
+              ],
+              "small_nonzero_triangles": 360,
+              "surface": 2,
+              "triangles": 2340,
+              "vertices": 3982
+            },
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [],
+              "degenerate_triangles": 0,
+              "errors": [],
+              "exact_zero_triangles": 0,
+              "format": 34896613399,
+              "indices": 5736,
+              "minimum_positive_cross_length_squared": 1.04096592457026e-10,
+              "primitive": 3,
+              "small_nonzero_samples": [],
+              "small_nonzero_triangles": 0,
+              "surface": 3,
+              "triangles": 1912,
+              "vertices": 2942
+            },
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [],
+              "degenerate_triangles": 0,
+              "errors": [],
+              "exact_zero_triangles": 0,
+              "format": 34896613399,
+              "indices": 1908,
+              "minimum_positive_cross_length_squared": 3.45279305147272e-10,
+              "primitive": 3,
+              "small_nonzero_samples": [],
+              "small_nonzero_triangles": 0,
+              "surface": 4,
+              "triangles": 636,
+              "vertices": 1286
+            },
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    4,
+                    5,
+                    6
+                  ],
+                  "positions": [
+                    [
+                      -0.0440000407397747,
+                      0.284074723720551,
+                      -0.894786596298218
+                    ],
+                    [
+                      -0.0440000407397747,
+                      0.251957297325134,
+                      -0.887338697910309
+                    ],
+                    [
+                      -0.0440000407397747,
+                      0.251957297325134,
+                      -0.887338697910309
+                    ]
+                  ],
+                  "triangle": 2
+                },
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    66,
+                    67,
+                    68
+                  ],
+                  "positions": [
+                    [
+                      0.043998759239912,
+                      0.251957297325134,
+                      -0.887338697910309
+                    ],
+                    [
+                      0.043998759239912,
+                      0.251957297325134,
+                      -0.887338697910309
+                    ],
+                    [
+                      0.043998759239912,
+                      0.284074723720551,
+                      -0.894786596298218
+                    ]
+                  ],
+                  "triangle": 130
+                },
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    1961,
+                    1962,
+                    1963
+                  ],
+                  "positions": [
+                    [
+                      -0.0440000407397747,
+                      0.369741678237915,
+                      -0.201163232326508
+                    ],
+                    [
+                      -0.0428304672241211,
+                      0.366934359073639,
+                      -0.200859785079956
+                    ],
+                    [
+                      -0.0428304672241211,
+                      0.366934359073639,
+                      -0.200859785079956
+                    ]
+                  ],
+                  "triangle": 636
+                },
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    1970,
+                    1971,
+                    1972
+                  ],
+                  "positions": [
+                    [
+                      0.0428291819989681,
+                      0.366934359073639,
+                      -0.200859785079956
+                    ],
+                    [
+                      0.0428291819989681,
+                      0.366934359073639,
+                      -0.200859785079956
+                    ],
+                    [
+                      0.043998759239912,
+                      0.369741678237915,
+                      -0.201163232326508
+                    ]
+                  ],
+                  "triangle": 639
+                },
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    360,
+                    361,
+                    362
+                  ],
+                  "positions": [
+                    [
+                      -0.0440000407397747,
+                      0.430441051721573,
+                      0.210459351539612
+                    ],
+                    [
+                      -0.0440000407397747,
+                      0.401025652885437,
+                      0.204556107521057
+                    ],
+                    [
+                      -0.0440000407397747,
+                      0.401025652885437,
+                      0.204556107521057
+                    ]
+                  ],
+                  "triangle": 647
+                },
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    380,
+                    381,
+                    382
+                  ],
+                  "positions": [
+                    [
+                      0.043998759239912,
+                      0.343809098005295,
+                      0.899862170219421
+                    ],
+                    [
+                      0.0440001003444195,
+                      0.313849806785583,
+                      0.898317456245422
+                    ],
+                    [
+                      0.0440001003444195,
+                      0.313849806785583,
+                      0.898317456245422
+                    ]
+                  ],
+                  "triangle": 711
+                },
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    412,
+                    413,
+                    414
+                  ],
+                  "positions": [
+                    [
+                      0.043998759239912,
+                      0.401025652885437,
+                      0.204556107521057
+                    ],
+                    [
+                      0.043998759239912,
+                      0.401025652885437,
+                      0.204556107521057
+                    ],
+                    [
+                      0.043998759239912,
+                      0.430441051721573,
+                      0.210459351539612
+                    ]
+                  ],
+                  "triangle": 774
+                },
+                {
+                  "cross_length_squared": 0.0,
+                  "indices": [
+                    2969,
+                    522,
+                    2970
+                  ],
+                  "positions": [
+                    [
+                      -0.0440000407397747,
+                      0.313849806785583,
+                      0.898317456245422
+                    ],
+                    [
+                      -0.0440000407397747,
+                      0.313849806785583,
+                      0.898317456245422
+                    ],
+                    [
+                      -0.0428304672241211,
+                      0.311033725738525,
+                      0.898179531097412
+                    ]
+                  ],
+                  "triangle": 1278
+                }
+              ],
+              "degenerate_triangles": 24,
+              "errors": [],
+              "exact_zero_triangles": 24,
+              "format": 34896613399,
+              "indices": 5076,
+              "minimum_positive_cross_length_squared": 1.36383620338722e-16,
+              "primitive": 3,
+              "small_nonzero_samples": [
+                {
+                  "cross_length_squared": 8.1372294969892e-13,
+                  "indices": [
+                    30,
+                    31,
+                    32
+                  ],
+                  "positions": [
+                    [
+                      0.043998759239912,
+                      0.402499496936798,
+                      -0.20488715171814
+                    ],
+                    [
+                      0.043998759239912,
+                      0.369741678237915,
+                      -0.201190769672394
+                    ],
+                    [
+                      0.043998759239912,
+                      0.369741678237915,
+                      -0.201163232326508
+                    ]
+                  ],
+                  "triangle": 67
+                },
+                {
+                  "cross_length_squared": 7.09458406532673e-15,
+                  "indices": [
+                    1964,
+                    1965,
+                    1966
+                  ],
+                  "positions": [
+                    [
+                      -0.0428304672241211,
+                      0.366934359073639,
+                      -0.200859785079956
+                    ],
+                    [
+                      -0.0400065630674362,
+                      0.36577633023262,
+                      -0.200721859931946
+                    ],
+                    [
+                      -0.0400065630674362,
+                      0.36577633023262,
+                      -0.200749456882477
+                    ]
+                  ],
+                  "triangle": 637
+                },
+                {
+                  "cross_length_squared": 7.09458067719494e-15,
+                  "indices": [
+                    1967,
+                    1968,
+                    1969
+                  ],
+                  "positions": [
+                    [
+                      0.0400052778422832,
+                      0.36577633023262,
+                      -0.200749456882477
+                    ],
+                    [
+                      0.0400052778422832,
+                      0.36577633023262,
+                      -0.200721859931946
+                    ],
+                    [
+                      0.0428291819989681,
+                      0.366934359073639,
+                      -0.200859785079956
+                    ]
+                  ],
+                  "triangle": 638
+                },
+                {
+                  "cross_length_squared": 7.04866471519018e-15,
+                  "indices": [
+                    1973,
+                    1974,
+                    1975
+                  ],
+                  "positions": [
+                    [
+                      -0.0400065630674362,
+                      0.248070925474167,
+                      -0.886428356170654
+                    ],
+                    [
+                      -0.0400065630674362,
+                      0.248070925474167,
+                      -0.886455953121185
+                    ],
+                    [
+                      -0.0428304672241211,
+                      0.249202623963356,
+                      -0.886704206466675
+                    ]
+                  ],
+                  "triangle": 640
+                }
+              ],
+              "small_nonzero_triangles": 18,
+              "surface": 5,
+              "triangles": 1692,
+              "vertices": 3568
+            },
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [],
+              "degenerate_triangles": 0,
+              "errors": [],
+              "exact_zero_triangles": 0,
+              "format": 34896613399,
+              "indices": 252,
+              "minimum_positive_cross_length_squared": 6.05496364158853e-09,
+              "primitive": 3,
+              "small_nonzero_samples": [],
+              "small_nonzero_triangles": 0,
+              "surface": 6,
+              "triangles": 84,
+              "vertices": 216
+            },
+            {
+              "compression_flag_enabled": true,
+              "degenerate_samples": [],
+              "degenerate_triangles": 0,
+              "errors": [],
+              "exact_zero_triangles": 0,
+              "format": 34896613399,
+              "indices": 708,
+              "minimum_positive_cross_length_squared": 2.54167464852628e-10,
+              "primitive": 3,
+              "small_nonzero_samples": [],
+              "small_nonzero_triangles": 0,
+              "surface": 7,
+              "triangles": 236,
+              "vertices": 322
+            }
+          ]
+        }
+      ],
+      "path": "res://assets/LOD0/bicycle.glb",
+      "role": "visual",
+      "small_nonzero_triangles": 1506,
+      "source_sha256": "8431026e12751dfc10c18415e411243c60fceae2c2a9147459bec2fb109c1a8b",
+      "status": "failed",
+      "surface_count": 8,
+      "triangles": 17352
+    }
+  ],
+  "threshold": 1e-20,
+  "integrity": {
+    "started_utc": "2026-10-19T15:15:20.412656+00:00",
+    "ended_utc": "2026-10-19T15:15:26.068374+00:00",
+    "command": [
+      "/usr/local/bin/godot",
+      "--headless",
+      "--path",
+      "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/runs/20261019T144829_704157Z",
+      "--script",
+      "res://scan_imported_triangles.gd"
+    ],
+    "exit_code": 2,
+    "duration_seconds": 5.656,
+    "environment": {
+      "XDG_DATA_HOME": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/data",
+      "XDG_CACHE_HOME": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/cache",
+      "XDG_CONFIG_HOME": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/config"
+    },
+    "preexisting_file_count": 3277,
+    "modified_preexisting_files": [],
+    "missing_preexisting_files": [],
+    "new_files": [
+      "imported_triangle_scan.json",
+      "imported_triangle_scan.log"
+    ],
+    "integrity_passed": true
+  }
+}

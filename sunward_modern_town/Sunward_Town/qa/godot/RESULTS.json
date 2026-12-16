@@ -1,0 +1,67 @@
+{
+  "status": "passed_in_recorded_scope",
+  "engine": {
+    "build": "official",
+    "hash": "7d41c59c457bd5a245092b4e7eb2d833e3b3f8c3",
+    "hex": 263683,
+    "major": 4,
+    "minor": 6,
+    "patch": 3,
+    "status": "stable",
+    "string": "4.6.3-stable (official)",
+    "timestamp": 0
+  },
+  "source_manifest_sha256": "01e0022536a313fe0e4a74b82c8dc36c43606785137e49958aecd3bfd07487ad",
+  "files_passed": 54,
+  "external_textures_verified": 30,
+  "default_visual_files_loaded_together": 17,
+  "collision_files_loaded_together": 17,
+  "collision_source_meshes": 136,
+  "static_component_shapes": 410,
+  "shape_classes": {
+    "ConcavePolygonShape3D": 171,
+    "BoxShape3D": 239
+  },
+  "strict_exterior_surface_samples_passed": 1230,
+  "character_radius_m": 0.35,
+  "character_contact_component_tests_passed": 410,
+  "character_support_and_building_wall_samples_passed": 560,
+  "character_free_route_segments_passed": 8,
+  "default_dimensions_m": [
+    400.0,
+    12.0651912689209,
+    400.0
+  ],
+  "default_visible_mesh_instances": 538,
+  "imported_zero_area_triangles": 0,
+  "maximum_component_local_reconstruction_error_m": 1.07895930341328e-05,
+  "phases": [
+    {
+      "exit_code": 0,
+      "error_lines": [],
+      "seconds": 63.56203386699781
+    },
+    {
+      "exit_code": 0,
+      "error_lines": [],
+      "seconds": 10.696795737996581
+    },
+    {
+      "exit_code": 0,
+      "error_lines": [],
+      "seconds": 6.281357168998511
+    }
+  ],
+  "limits": [
+    "KHR_materials_ior is unsupported by this recorded build; source glass IOR is not applied",
+    "No rendered screenshot, GPU/FPS, optical sign-off, dynamic body behavior, automatic LOD switching or Unity/Unreal certification",
+    "Collision scope is supplied building exterior envelopes plus world support surfaces; props/trees and full player navigation are not certified",
+    "No interiors, automatic streaming, runtime LOD switching, graphics rendering, FPS, or target-device certification tested",
+    "Collision GLBs require explicit StaticBody3D/trimesh construction with local shape centering and compensating transforms shown in this harness"
+  ],
+  "scope_notes": [
+    "Zero-area scan covers imported base-surface indices only; engine-generated internal LOD and shadow meshes were not inspected",
+    "Exterior and character-contact probes isolate the target body for attribution; eight route sweeps include the complete loaded collision scene",
+    "Box equivalence is within engine floating-point precision; source GLBs are unchanged, but native box resources are not bit-identical triangle representations"
+  ]
+}

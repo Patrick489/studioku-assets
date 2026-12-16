@@ -1,0 +1,158 @@
+{
+  "使用说明.md": {
+    "bytes": 6260,
+    "sha256": "24e6ec4036545f5a63c9f418c11791063fbdcf99b0a589f7e99687ae098c880b"
+  },
+  "PROVENANCE.md": {
+    "bytes": 945,
+    "sha256": "25987997b0dbb7862be3cced79c613292e60a5ab84a2268be0606cc7e11a5afa"
+  },
+  "Catalog/assets.json": {
+    "bytes": 81787,
+    "sha256": "b74aeb4029efff044dd2cdffb7bc122316716e3222779a521aa2779673cc8ef0"
+  },
+  "Catalog/assets.csv": {
+    "bytes": 13483,
+    "sha256": "70bf2f5f36e4634ebe5810e75adf5db342108002f98ef02c29658de337182c60"
+  },
+  "Catalog/exchange_manifest.json": {
+    "bytes": 113628,
+    "sha256": "6fe0396510cf1179f32f7b78afca6ac03a2e59d64376d981e75ffdfc619a5b4c"
+  },
+  "Catalog/model_contact_sheet.png": {
+    "bytes": 3486500,
+    "sha256": "9dc16ddcbe4344d5f1848ed9db9f1d5a5093b32306620bd129a9fa6affa01713"
+  },
+  "QA/Godot/physics_selftest_result.json": {
+    "bytes": 9953,
+    "sha256": "38324e62c7cc1500f2d1f60051162ae51ee8eac98572419e33721ab1761b23c0"
+  },
+  "QA/Godot/godot_runtime.log": {
+    "bytes": 5724,
+    "sha256": "1cd483042785bffa246252fb70fec07dfc7de0e2a2f6e083e0a704904bfec056"
+  },
+  "QA/Godot/validate_imports.gd": {
+    "bytes": 16796,
+    "sha256": "bf9b051f004f6942e2521c605844daab8e2b0389c1a557dbd7f314d7c7a77cbd"
+  },
+  "QA/Godot/portable_reproduction_test.json": {
+    "bytes": 1218,
+    "sha256": "ce7f83cac64d40c6fa8990d09e35ff51d3381a01c76337b3a6c098e597ceb898"
+  },
+  "QA/Godot/godot_validation_report.json": {
+    "bytes": 4376880,
+    "sha256": "12c46b08a28b936dd7ce383ad97a20f300cc585864bd3fd9d3f2d6c3462ff7b9"
+  },
+  "QA/Godot/project.godot": {
+    "bytes": 554,
+    "sha256": "d4b393ae9516db18d0e0b15d6b6b6fe4edc63116bc9a6d5c7fb5829e0ac6c591"
+  },
+  "QA/Godot/run_summary.json": {
+    "bytes": 2387,
+    "sha256": "8e7ac1586be40eef10f730865ae5c7b972e58398251fa96210fe1c7e977f2b02"
+  },
+  "QA/Godot/validation_manifest.json": {
+    "bytes": 183307,
+    "sha256": "cac9a60d2a60470c0da19eb74aa756a30695b8f6ad8c7c38fec9076640be765e"
+  },
+  "QA/Godot/README.md": {
+    "bytes": 3619,
+    "sha256": "046c2ccfd394d1236278da5e2469e8f96eb686636929c19ff867f7f460b63396"
+  },
+  "QA/Godot/material_compatibility.json": {
+    "bytes": 4501,
+    "sha256": "772a88713857bb48671082e425b81a264804a104e46d43828a1d3cc49a742683"
+  },
+  "QA/Godot/godot_import.log": {
+    "bytes": 89071,
+    "sha256": "e6da66731d8903e72b1e8ff6de96ad2de946ea678c79d26b17097fa21fd3d9c5"
+  },
+  "QA/Godot/physics_matrix_selftest_result.json": {
+    "bytes": 19578,
+    "sha256": "6618c14ba224d51c044306eeaf4f475ec337ccf1a998115f295e90bbd7adb301"
+  },
+  "QA/Godot/checksums.sha256": {
+    "bytes": 1236,
+    "sha256": "d508757320acdf474ee3d021c7c81c1371af00bb0429b0bc8d8ba1fb6922b039"
+  },
+  "QA/Godot/reproduce_assets.py": {
+    "bytes": 6064,
+    "sha256": "bb02c25ac7cfcc7b8b267b6861f3d58e93c8ab3bda23b00f66e810f49c885eb4"
+  },
+  "QA/Godot/physics_probe.gd": {
+    "bytes": 7760,
+    "sha256": "8a1aa9b5651dbb54e79fee39b8df249509a9843ef12983c394a6a0585497b847"
+  },
+  "QA/Blender/roundtrip_validation.json": {
+    "bytes": 117412,
+    "sha256": "6c8e8d14d290c105f5f755ab03477088df62089eff361e09048cf6e0fd80140a"
+  },
+  "QA/Blender/collision_normal_repairs.json": {
+    "bytes": 46666,
+    "sha256": "568642b2f7a42c40ecc7eeaa52d5272826199a67b0e635794dd973a777d8502d"
+  },
+  "QA/Blender/collision_normal_audit.json": {
+    "bytes": 42762,
+    "sha256": "652ebd139494a626547e25af6193679efbe7a8e7181d39e966ae426f5ce7e178"
+  },
+  "QA/Blender/status.json": {
+    "bytes": 787,
+    "sha256": "bf0dca2ce58a855cfbc261084b7dcc35c6cac15123a892152e255042b86910d1"
+  },
+  "QA/Materials/ASSET_EXCHANGE_REVIEW.md": {
+    "bytes": 8474,
+    "sha256": "2f1997a27ce783627305459076ec65e11ac53e440406445ad8868aefab818537"
+  },
+  "QA/Materials/review_status.json": {
+    "bytes": 807,
+    "sha256": "6abd52cd362d81620097a82ae52600223ada66f55b2ee2a032db8d1ea6778464"
+  },
+  "QA/Materials/glb_material_texture_audit.json": {
+    "bytes": 569981,
+    "sha256": "e2b47c8246782b82b8f7ff923118bcc78faae25ec64f74acc6355fc69b241213"
+  },
+  "QA/Materials/comparison_sheet_01.jpg": {
+    "bytes": 295153,
+    "sha256": "877221f4ef7c94a3f9709a483abce9dac59e1c0fb94c19e2a737fbf3b80e7430"
+  },
+  "QA/Materials/comparison_sheet_02.jpg": {
+    "bytes": 355877,
+    "sha256": "ef539e678fadb3733f13b6532828035d46d39204572701348cd1da507f3cb7b5"
+  },
+  "QA/Materials/comparison_sheet_03.jpg": {
+    "bytes": 320120,
+    "sha256": "9beba03d376cecd57d8a37be311f20a6b165812d2a3e1991b12d428e0f504185"
+  },
+  "QA/Materials/render_pixel_metrics.json": {
+    "bytes": 5035,
+    "sha256": "94ac5d8360767205d1bf5839428e05f1d7ad824e09bad792c22ec5f43ef42f8f"
+  },
+  "QA/Materials/render_roundtrip_geometry.json": {
+    "bytes": 19797,
+    "sha256": "c7ee98f5487be793ec12c924e8c29a12a81361e15ec6dd4c2dd68aedc5fcfcf4"
+  },
+  "QA/Materials/ior_import_verification.json": {
+    "bytes": 2861,
+    "sha256": "3c33fb49784ac21f90e805fe1df3bbe023e717191cbb96d4bbe0450e6892b197"
+  },
+  "QA/Materials/final_visual_evidence_snapshot.json": {
+    "bytes": 2349,
+    "sha256": "e184ac8981bb3314394b84f9bd5fb16762735d3cdecf04e86b057d2d5b580688"
+  },
+  "QA/Materials/final_ior_spotcheck/render_roundtrip_geometry.json": {
+    "bytes": 3890,
+    "sha256": "6ad9b4c5aec4af381383888abcf9d45aa1e02b88b47eac4ca32ded61da0bff96"
+  },
+  "QA/Materials/final_ior_spotcheck/render_pixel_metrics.json": {
+    "bytes": 1160,
+    "sha256": "c468289028a0a94f72c64bb845f7b85f5b56f4114aaa712acfe7f8acb6c8b9ba"
+  },
+  "QA/Materials/final_ior_spotcheck/comparison_sheet_01.jpg": {
+    "bytes": 204944,
+    "sha256": "d992173d598e25bd95c1a44310421736f821f09c4c4d7d9990dfb474b254866c"
+  },
+  "Catalog/model_packages.json": {
+    "bytes": 13066,
+    "sha256": "bfe6014a3f33aa139b0752ba0d85f7b864f13859007e5549f07e80c3a1b3ce21"
+  }
+}

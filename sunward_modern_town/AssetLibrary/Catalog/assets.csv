@@ -1,0 +1,73 @@
+﻿id,name_zh,category,LOD0_triangles,dimensions_metres,origin_convention,source_blend
+balcony_platform,阳台平台,architecture,496,"[2.0, 1.2000000476837158, 0.6914979517459869]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+balcony_railing,阳台栏杆,architecture,3548,"[2.0, 0.11999999731779099, 1.0550000667572021]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+column,立柱模块,architecture,324,"[0.3400000035762787, 0.3400000035762787, 3.0]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+corner_external,建筑外转角模块,architecture,274,"[0.5600000023841858, 0.5600000023841858, 3.0]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+corner_internal,建筑内转角模块,architecture,274,"[0.5, 0.5000000074505806, 3.0]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+cornice,层间檐口模块,architecture,324,"[2.0, 0.3400000035762787, 0.23999999463558197]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+exterior_stair,室外楼梯,architecture,4568,"[1.4400004148483276, 4.866228103637695, 4.045117020606995]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+foundation_step,地基台阶,architecture,216,"[2.0, 0.7000000178813934, 0.30000001192092896]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+parapet_corner,女儿墙转角,architecture,368,"[0.5750000178813934, 0.5750000178813934, 0.6650000214576721]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+parapet_straight,平屋顶女儿墙,architecture,216,"[2.0, 0.30000001192092896, 0.6650000214576721]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+porch_canopy,门廊顶棚,architecture,840,"[2.0, 1.2350000143051147, 0.5892921388149261]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+roof_flat,平屋顶板,architecture,648,"[2.0, 2.0, 0.16499999165534973]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+roof_hvac,屋顶空调外机,architecture,4660,"[1.149999976158142, 0.5356360375881195, 0.8450000286102295]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+roof_pitched_end,坡屋顶端部,architecture,1812,"[4.0713887214660645, 2.0550003051757812, 1.2750000953674316]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+roof_pitched_middle,坡屋顶中段,architecture,1524,"[4.0713887214660645, 2.0, 1.2270654439926147]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+shop_awning,商铺遮阳棚,architecture,1528,"[2.002000093460083, 1.2597004175186157, 0.5618096143007278]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+solar_rack,屋顶太阳能板架,architecture,3388,"[2.0, 1.0855263471603394, 0.5041512846946716]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+wall_entry,入户门墙模块,architecture,2112,"[2.0, 0.3500000014901161, 3.0749999284744263]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+wall_shop_entry,商铺入口模块,architecture,2220,"[2.0, 0.3500000014901161, 3.0749999284744263]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+wall_shop_window,商铺橱窗模块,architecture,1252,"[2.0, 0.45000002533197403, 3.0]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+wall_solid,实墙模块,architecture,228,"[2.0, 0.21399999409914017, 3.0]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+wall_window,窗墙模块,architecture,1252,"[2.0, 0.45000002533197403, 3.0]","Structural module grid origin; Z=base. Wall Y=structural plane, not decorative-bounds centre.",Blender/architecture_library.blend
+crosswalk_marking,独立斑马线地面标记,roads,1080,"[5.630000352859497, 2.4000000953674316, 0.00800000037997961]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+curb_ramp,无障碍坡道,roads,5288,"[2.0, 2.0, 0.15000000596046448]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+drain_channel,排水沟段,roads,3240,"[0.3050000071525574, 2.0, 0.14000000059604645]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+parking_marking,独立停车位地面标记,roads,324,"[2.5, 5.0, 0.00800000037997961]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+plaza_paving,广场铺地块,roads,1740,"[2.0, 2.0, 0.12000000476837158]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+road_cross_junction,十字路口块,roads,276,"[10.0, 10.0, 0.1920000072568655]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+road_curve,道路弯角块,roads,290,"[10.0, 10.0, 0.18600000720471144]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+road_straight,直行道路块,roads,336,"[6.0, 4.0, 0.18800000753253698]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+road_t_junction,T形路口块,roads,264,"[10.0, 8.0, 0.1920000072568655]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+sidewalk_external_corner,人行道外转角,roads,1348,"[2.016183763742447, 2.016183763742447, 0.2199999988079071]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+sidewalk_internal_corner,人行道内转角,roads,1396,"[4.003169596195221, 4.003169611096382, 0.2199999988079071]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+sidewalk_straight,人行道直段,roads,1308,"[2.0, 4.0, 0.20000000298023224]",Seam/grid origin at nominal road grade; curved pieces use arc-centre pivot.,Blender/roads_library.blend
+bollard,防撞柱,street_extras,1364,"[0.2800000011920929, 0.2800000011920929, 0.8899999856948853]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+direction_sign,街道导向牌,street_extras,1372,"[1.2999999523162842, 0.20000000298023224, 2.700000047683716]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+fire_hydrant,消防栓,street_extras,4148,"[0.6550000309944153, 0.5302312523126602, 0.8849999904632568]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+fountain,小型喷泉,street_extras,4406,"[3.200000047683716, 3.200000047683716, 1.6725000143051147]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+menu_board,店外落地菜单牌,street_extras,2564,"[0.6800000071525574, 0.6236947774887085, 1.1095793843269348]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+planter,广场花池,street_extras,676,"[1.2400000095367432, 1.2400000095367432, 0.6600000262260437]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+shop_hanging_sign,商铺悬挂牌,street_extras,1408,"[0.9649999737739563, 0.18000000715255737, 0.8150000274181366]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+traffic_light,道路交通灯,street_extras,1852,"[0.36000001430511475, 0.49000000953674316, 3.5999999046325684]",Ground/support construction origin; decoration may extend asymmetrically.,Blender/street_extras_library.blend
+tree_broadleaf,阔叶树,nature,8796,"[3.9344, 3.9827, 4.5675]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+tree_street_tall,高街树,nature,8044,"[2.999, 2.9797, 5.8128]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+tree_pine_layered,层枝常绿树,nature,6552,"[3.037, 2.9528, 4.3942]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+tree_blossom,花树,nature,5300,"[2.5391, 2.3715, 2.7256]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+shrub_leafy,独立灌木,nature,1440,"[0.8818, 0.8563, 0.9316]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+fern_arching,蕨草,nature,2304,"[1.4199, 1.3537, 0.42]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+grass_upright,直立草丛,nature,304,"[0.5112, 0.5784, 0.6783]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+grass_arching,外展草丛,nature,384,"[0.9802, 0.746, 0.3828]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+rock_single,单块景观石,nature,116,"[1.1133, 0.8872, 0.6726]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+flowers_meadow,独立花丛,nature,1232,"[0.7045, 0.6953, 0.5657]","Bottom-centre origin, Z-up, metres.",Blender/nature_library.blend
+bus_shelter,公交候车亭,street_props,10140,"[3.48, 1.6626, 2.6375]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+bus_stop_sign,公交站牌,street_props,6660,"[0.58, 0.2515, 2.505]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+trash_bin,公共垃圾桶,street_props,3900,"[0.61, 0.553, 1.0345]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+recycling_bin,分类回收箱,street_props,5668,"[0.61, 0.5718, 1.1253]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+post_box,邮筒,street_props,4620,"[0.59, 0.53, 1.445]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+parcel_locker,包裹自提柜,street_props,21980,"[2.0, 0.649, 2.0544]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+bicycle_rack,自行车停放架,street_props,2492,"[1.07, 0.19, 0.845]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+bicycle,自行车,street_props,17352,"[0.5507, 1.8078, 1.0608]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+bench,长椅,street_props,9404,"[1.95, 0.691, 1.0407]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+street_lamp,路灯,street_props,3372,"[0.39, 1.46, 3.9845]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+notice_board,公告栏,street_props,13544,"[1.68, 0.29, 2.129]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+drinking_fountain,公共饮水台,street_props,5116,"[0.533, 0.705, 0.9911]","Bottom-centre origin, front -Y in Blender.",Blender/street_props_library.blend
+car_compact,紧凑型汽车,modern_life,36242,"[2.2, 3.9625, 1.673]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend
+delivery_van,厢式配送车,modern_life,37696,"[2.4, 4.795, 2.338]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend
+vending_machine,自动售货机,modern_life,10052,"[1.07, 0.85, 2.01]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend
+cafe_table,咖啡店户外桌,modern_life,2796,"[0.835, 0.85228, 0.76]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend
+cafe_chair,咖啡店户外椅,modern_life,4304,"[0.50579, 0.54519, 0.88479]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend
+patio_umbrella,折叠遮阳伞,modern_life,5980,"[2.61534, 2.61534, 2.77425]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend
+shop_crate,商店周转箱,modern_life,3028,"[0.755, 0.569, 0.4505]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend
+ev_charger,车辆充电桩,modern_life,3386,"[0.75264, 0.445, 1.5325]","Bottom-centre origin, front -Y in Blender.",Blender/modern_life_library.blend

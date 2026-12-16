@@ -1,0 +1,940 @@
+[
+  {
+    "id": "roof_hvac",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -0.574999988079071,
+          -0.2906360328197479,
+          0.0
+        ],
+        [
+          0.574999988079071,
+          0.24500000476837158,
+          0.8450000286102295
+        ]
+      ],
+      "dimensions_m": [
+        1.149999976158142,
+        0.5356360375881195,
+        0.8450000286102295
+      ],
+      "triangles": 4660,
+      "vertices": 2392,
+      "mesh_objects": 31,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_linen",
+        "MT_metal",
+        "MT_stone"
+      ],
+      "id": "roof_hvac",
+      "source_blend": "production/architecture/architecture_candidates_v03_optimized_lod.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -0.574999988079071,
+          -0.2906360328197479,
+          0.0
+        ],
+        [
+          0.574999988079071,
+          0.24500000476837158,
+          0.8450000286102295
+        ]
+      ],
+      "dimensions_m": [
+        1.149999976158142,
+        0.5356360375881195,
+        0.8450000286102295
+      ],
+      "triangles": 4660,
+      "vertices": 8567,
+      "mesh_objects": 31,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_linen.001",
+        "MT_metal.001",
+        "MT_stone.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "shop_awning",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -1.0010000467300415,
+          -1.2400000095367432,
+          -0.0220039039850235
+        ],
+        [
+          1.0010000467300415,
+          0.01970040798187256,
+          0.5398057103157043
+        ]
+      ],
+      "dimensions_m": [
+        2.002000093460083,
+        1.2597004175186157,
+        0.5618096143007278
+      ],
+      "triangles": 1528,
+      "vertices": 800,
+      "mesh_objects": 18,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_coral",
+        "MT_linen",
+        "MT_metal"
+      ],
+      "id": "shop_awning",
+      "source_blend": "production/architecture/architecture_candidates_v03_optimized_lod.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -1.0010000467300415,
+          -1.2400000095367432,
+          -0.0220039039850235
+        ],
+        [
+          1.0010000467300415,
+          0.01970040798187256,
+          0.5398057103157043
+        ]
+      ],
+      "dimensions_m": [
+        2.002000093460083,
+        1.2597004175186157,
+        0.5618096143007278
+      ],
+      "triangles": 1528,
+      "vertices": 2218,
+      "mesh_objects": 18,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_coral.001",
+        "MT_linen.002",
+        "MT_metal.002"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "wall_window",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -1.0,
+          -0.3500000238418579,
+          0.0
+        ],
+        [
+          1.0,
+          0.10000000149011612,
+          3.0
+        ]
+      ],
+      "dimensions_m": [
+        2.0,
+        0.45000002533197403,
+        3.0
+      ],
+      "triangles": 1252,
+      "vertices": 648,
+      "mesh_objects": 12,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_glass",
+        "MT_metal",
+        "MT_plaster",
+        "MT_stone",
+        "MT_teal"
+      ],
+      "id": "wall_window",
+      "source_blend": "production/architecture/architecture_candidates_v03_optimized_lod.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -1.0,
+          -0.3500000238418579,
+          0.0
+        ],
+        [
+          1.0,
+          0.10000000149011612,
+          3.0
+        ]
+      ],
+      "dimensions_m": [
+        2.0,
+        0.45000002533197403,
+        3.0
+      ],
+      "triangles": 1252,
+      "vertices": 1696,
+      "mesh_objects": 12,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_glass.001",
+        "MT_metal.003",
+        "MT_plaster.001",
+        "MT_stone.002",
+        "MT_teal.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "car_compact",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -1.100000023841858,
+          -1.9812500476837158,
+          0.0
+        ],
+        [
+          1.100000023841858,
+          1.9812500476837158,
+          1.6729998588562012
+        ]
+      ],
+      "dimensions_m": [
+        2.200000047683716,
+        3.9625000953674316,
+        1.6729998588562012
+      ],
+      "triangles": 36242,
+      "vertices": 18565,
+      "mesh_objects": 242,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_Life_amber",
+        "MT_Life_chrome",
+        "MT_Life_glass",
+        "MT_Life_linen",
+        "MT_Life_metal",
+        "MT_Life_opal",
+        "MT_Life_plaster",
+        "MT_Life_redlamp",
+        "MT_Life_rubber",
+        "MT_Life_teal"
+      ],
+      "id": "car_compact",
+      "source_blend": "production/modern_life/modern_life_candidates_v05_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -1.100000023841858,
+          -1.9812500476837158,
+          0.0
+        ],
+        [
+          1.100000023841858,
+          1.9812500476837158,
+          1.6729998588562012
+        ]
+      ],
+      "dimensions_m": [
+        2.200000047683716,
+        3.9625000953674316,
+        1.6729998588562012
+      ],
+      "triangles": 36242,
+      "vertices": 62352,
+      "mesh_objects": 242,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_Life_amber.001",
+        "MT_Life_chrome.001",
+        "MT_Life_glass.001",
+        "MT_Life_linen.001",
+        "MT_Life_metal.001",
+        "MT_Life_opal.001",
+        "MT_Life_plaster.001",
+        "MT_Life_redlamp.001",
+        "MT_Life_rubber.001",
+        "MT_Life_teal.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "vending_machine",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -0.5350000262260437,
+          -0.42500001192092896,
+          0.0
+        ],
+        [
+          0.5350000262260437,
+          0.42500001192092896,
+          2.009999990463257
+        ]
+      ],
+      "dimensions_m": [
+        1.0700000524520874,
+        0.8500000238418579,
+        2.009999990463257
+      ],
+      "triangles": 10052,
+      "vertices": 5184,
+      "mesh_objects": 79,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_Life_amber",
+        "MT_Life_chrome",
+        "MT_Life_coral",
+        "MT_Life_darkglass",
+        "MT_Life_displayglass",
+        "MT_Life_linen",
+        "MT_Life_metal",
+        "MT_Life_mint",
+        "MT_Life_plaster",
+        "MT_Life_rubber",
+        "MT_Life_teal"
+      ],
+      "id": "vending_machine",
+      "source_blend": "production/modern_life/modern_life_candidates_v05_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -0.5350000262260437,
+          -0.42500001192092896,
+          0.0
+        ],
+        [
+          0.5350000262260437,
+          0.42500001192092896,
+          2.009999990463257
+        ]
+      ],
+      "dimensions_m": [
+        1.0700000524520874,
+        0.8500000238418579,
+        2.009999990463257
+      ],
+      "triangles": 10052,
+      "vertices": 19200,
+      "mesh_objects": 79,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_Life_amber.001",
+        "MT_Life_chrome.001",
+        "MT_Life_coral.001",
+        "MT_Life_darkglass.001",
+        "MT_Life_displayglass.001",
+        "MT_Life_linen.001",
+        "MT_Life_metal.001",
+        "MT_Life_mint.001",
+        "MT_Life_plaster.001",
+        "MT_Life_rubber.001",
+        "MT_Life_teal.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "shop_crate",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -0.3774999976158142,
+          -0.28450000286102295,
+          0.0
+        ],
+        [
+          0.3774999976158142,
+          0.28450000286102295,
+          0.4504999816417694
+        ]
+      ],
+      "dimensions_m": [
+        0.7549999952316284,
+        0.5690000057220459,
+        0.4504999816417694
+      ],
+      "triangles": 3028,
+      "vertices": 1576,
+      "mesh_objects": 33,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_Life_metal",
+        "MT_Life_wood"
+      ],
+      "id": "shop_crate",
+      "source_blend": "production/modern_life/modern_life_candidates_v05_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -0.3774999976158142,
+          -0.28450000286102295,
+          0.0
+        ],
+        [
+          0.3774999976158142,
+          0.28450000286102295,
+          0.4504999816417694
+        ]
+      ],
+      "dimensions_m": [
+        0.7549999952316284,
+        0.5690000057220459,
+        0.4504999816417694
+      ],
+      "triangles": 3028,
+      "vertices": 5896,
+      "mesh_objects": 33,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_Life_metal.003",
+        "MT_Life_wood.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "tree_broadleaf",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -1.9672061204910278,
+          -1.991363525390625,
+          0.0
+        ],
+        [
+          1.9672061204910278,
+          1.991363525390625,
+          4.5675458908081055
+        ]
+      ],
+      "dimensions_m": [
+        3.9344122409820557,
+        3.98272705078125,
+        4.5675458908081055
+      ],
+      "triangles": 8796,
+      "vertices": 4988,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_Bark_ProceduralColor",
+        "M_MT_Leaf_Shade",
+        "M_MT_Leaf_Sunlit",
+        "M_MT_Leaf_Tips"
+      ],
+      "id": "tree_broadleaf",
+      "source_blend": "production/nature/nature_candidates_v02_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -1.9672061204910278,
+          -1.991363525390625,
+          0.0
+        ],
+        [
+          1.9672061204910278,
+          1.991363525390625,
+          4.5675458908081055
+        ]
+      ],
+      "dimensions_m": [
+        3.9344122409820557,
+        3.98272705078125,
+        4.5675458908081055
+      ],
+      "triangles": 8796,
+      "vertices": 23936,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_Bark_ProceduralColor.001",
+        "M_MT_Leaf_Shade.001",
+        "M_MT_Leaf_Sunlit.001",
+        "M_MT_Leaf_Tips.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "grass_upright",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -0.25561174750328064,
+          -0.2891896367073059,
+          0.0
+        ],
+        [
+          0.25561174750328064,
+          0.2891896367073059,
+          0.6783089637756348
+        ]
+      ],
+      "dimensions_m": [
+        0.5112234950065613,
+        0.5783792734146118,
+        0.6783089637756348
+      ],
+      "triangles": 304,
+      "vertices": 190,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_Grass_Green",
+        "M_MT_Leaf_Tips"
+      ],
+      "id": "grass_upright",
+      "source_blend": "production/nature/nature_candidates_v02_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -0.25561174750328064,
+          -0.2891896367073059,
+          0.0
+        ],
+        [
+          0.25561174750328064,
+          0.2891896367073059,
+          0.6783089637756348
+        ]
+      ],
+      "dimensions_m": [
+        0.5112234950065613,
+        0.5783792734146118,
+        0.6783089637756348
+      ],
+      "triangles": 304,
+      "vertices": 912,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_Grass_Green.001",
+        "M_MT_Leaf_Tips.002"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "grass_arching",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -0.4901044964790344,
+          -0.3729954957962036,
+          0.0
+        ],
+        [
+          0.4901044964790344,
+          0.3729954957962036,
+          0.38275688886642456
+        ]
+      ],
+      "dimensions_m": [
+        0.9802089929580688,
+        0.7459909915924072,
+        0.38275688886642456
+      ],
+      "triangles": 384,
+      "vertices": 240,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_Grass_Green",
+        "M_MT_Leaf_Tips"
+      ],
+      "id": "grass_arching",
+      "source_blend": "production/nature/nature_candidates_v02_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -0.4901044964790344,
+          -0.3729954957962036,
+          0.0
+        ],
+        [
+          0.4901044964790344,
+          0.3729954957962036,
+          0.38275688886642456
+        ]
+      ],
+      "dimensions_m": [
+        0.9802089929580688,
+        0.7459909915924072,
+        0.38275688886642456
+      ],
+      "triangles": 384,
+      "vertices": 1152,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_Grass_Green.002",
+        "M_MT_Leaf_Tips.003"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "plaza_paving",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.12000000476837158
+        ]
+      ],
+      "dimensions_m": [
+        2.0,
+        2.0,
+        0.12000000476837158
+      ],
+      "triangles": 1740,
+      "vertices": 904,
+      "mesh_objects": 17,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_paving",
+        "MT_stone"
+      ],
+      "id": "plaza_paving",
+      "source_blend": "production/roads/road_candidates_v02_lod_collision.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.12000000476837158
+        ]
+      ],
+      "dimensions_m": [
+        2.0,
+        2.0,
+        0.12000000476837158
+      ],
+      "triangles": 1740,
+      "vertices": 1920,
+      "mesh_objects": 17,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "MT_paving.001",
+        "MT_stone.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "bus_shelter",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -1.7400000095367432,
+          -0.8313249945640564,
+          0.0
+        ],
+        [
+          1.7400000095367432,
+          0.8313249945640564,
+          2.637500047683716
+        ]
+      ],
+      "dimensions_m": [
+        3.4800000190734863,
+        1.6626499891281128,
+        2.637500047683716
+      ],
+      "triangles": 10140,
+      "vertices": 5196,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_blue_glass",
+        "M_MT_brushed_metal",
+        "M_MT_charcoal",
+        "M_MT_cream_paint",
+        "M_MT_opal_lens",
+        "M_MT_paper",
+        "M_MT_teal_paint"
+      ],
+      "id": "bus_shelter",
+      "source_blend": "production/street_props/street_props_candidates_v02_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -1.7400000095367432,
+          -0.8313249945640564,
+          0.0
+        ],
+        [
+          1.7400000095367432,
+          0.8313249945640564,
+          2.637500047683716
+        ]
+      ],
+      "dimensions_m": [
+        3.4800000190734863,
+        1.6626499891281128,
+        2.637500047683716
+      ],
+      "triangles": 10140,
+      "vertices": 18205,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_blue_glass.001",
+        "M_MT_brushed_metal.001",
+        "M_MT_charcoal.001",
+        "M_MT_cream_paint.001",
+        "M_MT_opal_lens.001",
+        "M_MT_paper.001",
+        "M_MT_teal_paint.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  },
+  {
+    "id": "bench",
+    "native": {
+      "bounds_blender_zup": [
+        [
+          -0.9750000238418579,
+          -0.34550249576568604,
+          0.0
+        ],
+        [
+          0.9750000238418579,
+          0.34550249576568604,
+          1.0407315492630005
+        ]
+      ],
+      "dimensions_m": [
+        1.9500000476837158,
+        0.6910049915313721,
+        1.0407315492630005
+      ],
+      "triangles": 9404,
+      "vertices": 4816,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_brushed_metal",
+        "M_MT_charcoal",
+        "M_MT_teal_paint",
+        "M_MT_warm_wood_bench"
+      ],
+      "id": "bench",
+      "source_blend": "production/street_props/street_props_candidates_v02_export_materials.blend"
+    },
+    "roundtrip": {
+      "bounds_blender_zup": [
+        [
+          -0.9750000238418579,
+          -0.34550249576568604,
+          0.0
+        ],
+        [
+          0.9750000238418579,
+          0.34550249576568604,
+          1.0407315492630005
+        ]
+      ],
+      "dimensions_m": [
+        1.9500000476837158,
+        0.6910049915313721,
+        1.0407315492630005
+      ],
+      "triangles": 9404,
+      "vertices": 15526,
+      "mesh_objects": 1,
+      "all_meshes_have_uv": true,
+      "materials": [
+        "M_MT_brushed_metal.002",
+        "M_MT_charcoal.002",
+        "M_MT_teal_paint.002",
+        "M_MT_warm_wood_bench.001"
+      ]
+    },
+    "same_camera": true,
+    "same_light": true,
+    "samples": 32,
+    "resolution": [
+      448,
+      448
+    ],
+    "seed": 17,
+    "dimension_abs_error_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "triangle_delta": 0
+  }
+]

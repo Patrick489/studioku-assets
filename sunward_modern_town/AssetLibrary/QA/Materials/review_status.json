@@ -1,0 +1,16 @@
+{
+  "status": "PASS: independent Blender/native-GLB material and representative visual exchange QA",
+  "scope": "72 source LOD0 independent geometry, all 175 GLBs JSON/SHA/embedded textures/material parameters; 12 representative visual pairs. Not an engine physics/performance certification.",
+  "manifest_sha256": "253949dd4d131352ac74c25dcca09601f9a79ac303f9dd90d255c3b262efd4c2",
+  "file_count": 175,
+  "independent_assets": 72,
+  "material_comparisons": 416,
+  "failures": 0,
+  "prior_defect": "6 nondefault glass IOR values were omitted; now restored via KHR_materials_ior and reimport verified.",
+  "representative_pair_count": 12,
+  "max_rgb_mae_255": 0.09231813166862188,
+  "max_alpha_mae_255": 0.0,
+  "min_silhouette_iou": 1.0,
+  "source_blends_unchanged": true,
+  "visual_images_inspected": true
+}

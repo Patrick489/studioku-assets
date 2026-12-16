@@ -1,0 +1,44 @@
+{
+  "utc": "2026-10-19T15:17:11.476924+00:00",
+  "phases": [
+    {
+      "command": [
+        "/usr/local/bin/godot",
+        "--headless",
+        "--path",
+        "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/bicycle_uncompressed_check",
+        "--import"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 6.35,
+      "log": "godot_import.log"
+    },
+    {
+      "command": [
+        "/usr/local/bin/godot",
+        "--headless",
+        "--path",
+        "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/bicycle_uncompressed_check",
+        "--script",
+        "res://scan_imported_triangles.gd"
+      ],
+      "exit_code": 0,
+      "duration_seconds": 0.548,
+      "log": "imported_triangle_scan.log"
+    }
+  ],
+  "environment": {
+    "XDG_DATA_HOME": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/data",
+    "XDG_CACHE_HOME": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/cache",
+    "XDG_CONFIG_HOME": "/workspace/scratch/9ee2ca27c321/modern_town_20261019/production/godot_validation/config"
+  },
+  "original_run_file_count": 3280,
+  "modified_original_run_files": [],
+  "missing_original_run_files": [],
+  "approval_file_unchanged": true,
+  "source_glb_unchanged": true,
+  "export_glb_unchanged": true,
+  "copy_glb_unchanged": true,
+  "integrity_passed": true,
+  "full_integrity_report_sha256": "accec25872683481c9938713b4553f82c6cc9216246f65efa33d803d4fe267d6"
+}

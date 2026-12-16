@@ -1,0 +1,31 @@
+{
+  "notes": [
+    "Metrics use PNG display-space RGB, composited on uniform 0.8 gray, across union foreground alpha > 0.1.",
+    "Cycles sampling remains stochastic under changed scene tessellation; interpret small differences as an upper bound including Monte Carlo noise.",
+    "Silhouette IoU is diagnostic, not sufficient on its own to certify materials."
+  ],
+  "assets": [
+    {
+      "id": "vending_machine",
+      "silhouette_iou_alpha_gt_0_1": 1.0,
+      "alpha_mae_foreground": 0.0,
+      "rgb_mae_foreground_srgb": 7.655015255010084e-07,
+      "rgb_rmse_foreground_srgb": 0.00013968816694108003,
+      "rgb_p95_abs_srgb": 0.0,
+      "fraction_foreground_pixels_any_rgb_delta_gt_0_1": 0.0,
+      "max_dimension_error_m": 0.0,
+      "triangle_delta": 0
+    },
+    {
+      "id": "bus_shelter",
+      "silhouette_iou_alpha_gt_0_1": 1.0,
+      "alpha_mae_foreground": 0.0,
+      "rgb_mae_foreground_srgb": 6.936900565079895e-08,
+      "rgb_rmse_foreground_srgb": 1.6493493149652742e-05,
+      "rgb_p95_abs_srgb": 0.0,
+      "fraction_foreground_pixels_any_rgb_delta_gt_0_1": 0.0,
+      "max_dimension_error_m": 0.0,
+      "triangle_delta": 0
+    }
+  ]
+}

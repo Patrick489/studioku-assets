@@ -1,0 +1,580 @@
+{
+  "engine": {
+    "build": "official",
+    "hash": "7d41c59c457bd5a245092b4e7eb2d833e3b3f8c3",
+    "hex": 263683,
+    "major": 4,
+    "minor": 6,
+    "patch": 3,
+    "status": "stable",
+    "string": "4.6.3-stable (official)",
+    "timestamp": 0
+  },
+  "manifest_sha256": "01e0022536a313fe0e4a74b82c8dc36c43606785137e49958aecd3bfd07487ad",
+  "verified_glbs": 54,
+  "verified_external_textures": 30,
+  "configuration": [
+    {
+      "id": "WORLD",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "8f94da5e2f19ed0fffff7aae5bcd1711c04ce3f9878802baca6360aab4cf5150",
+      "import_sidecar_sha256": "052813c50bb0fa3e53f2da63198a264a86c44b94bf79e67643d3df4ca041ce04",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "WORLD",
+      "level": "Collision",
+      "glb_sha256_verified": "7d9df54206f5b65d323c8e31eba1ada86b0b5cc570973db17b97c3ab9aa50efb",
+      "import_sidecar_sha256": "00d58f2dc229eddc929e87c2e880c15095062c7565976f484121022e16259a71",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A1",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "f13e4427a31b8d126f9ccd63c952dec7a9f7c0a9e0959c26aadd3c8edc94d6ce",
+      "import_sidecar_sha256": "51ca9943f54d7a054eea58e9684e18e501d84a910dcc0defd3f5474fe2c4916b",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A1",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "0d7329f834056cfede9b8dddfcfb04987a552959ff5be1c386fccb122aba8d65",
+      "import_sidecar_sha256": "272503d4e22d2e2b858089a3ea5289400a563875588f3ef1bffde2ab13cc9025",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A1",
+      "level": "Collision",
+      "glb_sha256_verified": "4b0c9ba990037054eb5797bd80abd5f5b4848ebe9384f15f6384998c16e4dbff",
+      "import_sidecar_sha256": "b6a4ce3564a77a6875fa780b2bfe5dda8a92de34e09ade7a6c39614ed9014abd",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A2",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "1f2e6cb14d92d27e835d3716e72a6acd49ac38fa782c142443df097f6b1cf721",
+      "import_sidecar_sha256": "633259c24a209c675b0fd652237b961b7e7a498e7c0e55c51524182a1b2bd486",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A2",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "2f1d76eb728b568c9d8aedb6ec82419edc739ab0d97e0c94fb738c455f62c890",
+      "import_sidecar_sha256": "f228f8ad13c1f8a02322771f30e42c8c4ac3bed53e5699044c2efd2c239d25cc",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A2",
+      "level": "Collision",
+      "glb_sha256_verified": "b820b87bdbcffbb8bba797be2b8584ec7b78e348af1f608fc944052ebfde7e1b",
+      "import_sidecar_sha256": "5b6a39a41c65f184d79c4a6d90f44e7ce7cb7bf379a0f74edd6b995effe53acc",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A3",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "c678be5522ef2fd2569a6be225102a8ba2fabceaf40ac75b4a0db2b4e295d600",
+      "import_sidecar_sha256": "2925f2bf1ed8f6e051b94d719a143c9b8bca405ba1c2fa8871facfa9e433e78a",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A3",
+      "level": "Scene_LOD0",
+      "glb_sha256_verified": "6ab5445add4e8e4ed1c2bcd9716ad545bfb46ec8f611a8dc376b8388db69fd96",
+      "import_sidecar_sha256": "f273b81d7bc689fb28f5ea5c502323a50c337ba7ee8715f0e885e8d7cb35e9e8",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A3",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "5a7db5f37166d95bd0766d7a226d0fe2d5b3cfd0b6f656598dee494bd61c1a95",
+      "import_sidecar_sha256": "7e7440df56375b39b2d557a8a31c2ab013126dcf56fe08be335d79c2867566c4",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A3",
+      "level": "Collision",
+      "glb_sha256_verified": "9ede968215a209b604f75f78a059d43693c434a0143e2dc3e7a6211f5e457a6d",
+      "import_sidecar_sha256": "cca431e9cadfd85638cc3092622f4f75200086e05ac2e60882ca7ff0b1b3d4e8",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A4",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "6c65b54a2e57b6f536e69d33e90dcce92f154dfdb3b84f960f20f33a2fb75183",
+      "import_sidecar_sha256": "4ed01bfa1ab383e1f6bd72f0f8a752263278fd8116a2bedb225d312b688f519b",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A4",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "bebf9f6958e426cb3c9e22b2e88c9325177a6673fda3fc58170f39bffcaa1da2",
+      "import_sidecar_sha256": "c8a4a7e7ac77afed3066d4f3bdc6e9ce2ccb7505b94c7ead1780e3e739df2658",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "A4",
+      "level": "Collision",
+      "glb_sha256_verified": "344be2e9b0f16cad31c176899aee59dee4019c9cb64941bf27573caaea3be0c4",
+      "import_sidecar_sha256": "face93799105af77653e729c9f07a74cd1492f1329deda7109c6e2e59966025d",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B1",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "47860945be5164a93a888cdd029ddc73b2c4b1a5c9076b10c6042e6856826d1a",
+      "import_sidecar_sha256": "aad58bdcb306ccc9c3df0d0777ff7651b8d3427ed5771d731ee128d2a90bf89d",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B1",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "fb5648555d5ce6f02ab6985d1edbd5e6902adbf665b267f44d5fc56ea548b4b9",
+      "import_sidecar_sha256": "ccef824d87301a287be898552be95210b1a9f0c6b8ab2c7e69d964ba49acaa8c",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B1",
+      "level": "Collision",
+      "glb_sha256_verified": "240aeebd1373e06a9003a4df227d84257439e8fb78e17d2f4c61ae1ffe3d4155",
+      "import_sidecar_sha256": "2c112cfe07145ddfc611bcf064e3ae7a13157983da1367d9892c4eb791cf6b9e",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B2",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "d8daa60f1fb5631f21ee0778891b99f1b7fdcdcf0cdbbafd4889203ea46c0619",
+      "import_sidecar_sha256": "9167ac55f06a9f16728b8ee35790e7e42eb529bfec96bbd4583f147e3136a4c1",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B2",
+      "level": "Scene_LOD0",
+      "glb_sha256_verified": "6ec88645ace7ac33bbf41e4f6f33c2863d052f39dd30df4fd6544f26df91e6c3",
+      "import_sidecar_sha256": "03cee81bc9435c94db05c60d37fa83947fbb79e7f5904ba06e03da99084dc0e5",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B2",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "58b50cca942fba6f171b467e2b417159fe92a47f3320ab1649d46a7e56e4bc66",
+      "import_sidecar_sha256": "d9a2a9669022ab0eff897aa403253ef4ad18b6536b0da26dcce5f49b711760f5",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B2",
+      "level": "Collision",
+      "glb_sha256_verified": "78b6132537da68c153d7ec75c2799ae448c84f3fb480c1d83befb0a72b0211c1",
+      "import_sidecar_sha256": "257fb556e39180af9fbd6b0f940f824be38da46e0f64dc40f7cf07bd9b6876e1",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B3",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "771acf491c9a05e14dcc75dd6c0703f10a193761510690d23b8e2cb9060c6aac",
+      "import_sidecar_sha256": "da537e26bc1b7eb0f77972c67f779cd522b9c0b9e4f874a42983e662e15e2f83",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B3",
+      "level": "Scene_LOD0",
+      "glb_sha256_verified": "af818a741c95bd805ac1f39fbb788799d555120bfce0d5439ba13875867eeed6",
+      "import_sidecar_sha256": "1036f0d3cba74e3863b35cff7c12ffabee2dbfb8c5e67ef53dd6b5f53d8f1cf4",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B3",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "db36a70fcc3124b3ba3ca1ad45358bf0f5966755da96aaa88000138426da1795",
+      "import_sidecar_sha256": "ad8fcdfd0bd1fe515fbe2387be3e56d7ce459d3a864a63a30b77500244090109",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B3",
+      "level": "Collision",
+      "glb_sha256_verified": "ed7c00170847358c44bb063dfad3512def1a64de3b713d1a800090ae1cb4a591",
+      "import_sidecar_sha256": "779bea155281ee2a0c2951406c086c6b1b9e4bf5045492dafcc39df581c34fac",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B4",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "176be54c7b348b449afc438e36c47c2b0d8643edc218ffdcf740c758ce8624e9",
+      "import_sidecar_sha256": "f8fcd1afe895fa29af6318348d1c65664941e69410ae35487079250004b35d78",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B4",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "9d77aa71c75a94eb992c231cb687275f256abb413aa7d53692f847c8d6476443",
+      "import_sidecar_sha256": "10776c41fc2712398dec0f6d9d3b05ad0acb764a2e5a6560bd92bdd465facaf1",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "B4",
+      "level": "Collision",
+      "glb_sha256_verified": "68352e4450a47edc8d55898d68dcff19cd8f6728b3423cc6d9b199bbadc813c8",
+      "import_sidecar_sha256": "0030d1bdc2faeb11751ccfae6e3dfc6d617255e5247a849a72eb17337a27b8a9",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C1",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "a84074681476bde6d4786eb748e8de3f224fa89c7cf9d016edc1f18d26d112bb",
+      "import_sidecar_sha256": "06c3a62afd315bffb1bae1bd1269dca5acd3f4474a448015654296b9ed5c9466",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C1",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "437eb3557d46e505b79b3ddb34426fe81f182f7667c94797c531f526603e10ec",
+      "import_sidecar_sha256": "83304486f445ef06045a77aa47bffce342b2c9735950c0c23a572266613ad6b8",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C1",
+      "level": "Collision",
+      "glb_sha256_verified": "a9754c997b3b75053d91ca3c3a935a7bc8b85469d74f606a70909a2157ec6774",
+      "import_sidecar_sha256": "b8ca8dc19036b2cba91f02b418a00d41a65269eb02a25e252e978c9881632ae7",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C2",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "26f36ccb689ae0326ca1b6cb02fe7ebd061e11e2f5662c146279438cb2205e05",
+      "import_sidecar_sha256": "6a6b09907cebb7dc3ec3a0b186914195c4e8eb3bf525f70673d05b443ee58490",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C2",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "76fa6c9c2fad5ddf33ba3057cf2ffa2372c431a230a1d42827ae2d38fae46fed",
+      "import_sidecar_sha256": "4cf426369f46cb96fe6bc4aaa5b66c573a8da5f68a66cebe63061dc383fda28d",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C2",
+      "level": "Collision",
+      "glb_sha256_verified": "e0004eed9c799bff35a75786ee64f3dc07716d8b3e161729c6d74027d10b337a",
+      "import_sidecar_sha256": "460be7c1f5f1fdd07e07cf5e0988336783913187bd8c7a10dd28f36aeda2e1c2",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C3",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "a108a572beb68d9ff812aa388628e94ce1ae1cfc00ef720b16af6752bd247a6d",
+      "import_sidecar_sha256": "f87e60b0976cd9bfa1693cf191b17eb2b215458e9166c9990ac804051d2653f1",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C3",
+      "level": "Scene_LOD0",
+      "glb_sha256_verified": "6f4f2a883b49736f57bd39907198ece590ca08983b9b60d57a32b1b4ec664605",
+      "import_sidecar_sha256": "0dc9bd13e404ebfff6cd6f54b74ac64688c8da1ebd2666b17ebda853c60ed142",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C3",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "92aa47543e3fbf752b01eda9b8405ed48b51f8e4890da45b1c27be646a7c7d53",
+      "import_sidecar_sha256": "fcfc127c088bd23a9c5f24c0fc43de1e3610232551bd816718cf5862295d1e06",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C3",
+      "level": "Collision",
+      "glb_sha256_verified": "64dc89271725335e8b86971c1ec47754d5b2de4362fa96e79db0786089e779cc",
+      "import_sidecar_sha256": "b13e1a8973eeae1764af8e778077704969fb7fb0117403bc533f56d6ab005b29",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C4",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "4619960b44e09a17aa184076d13b80ff4287550c589b0619bc83dbd08d61b87f",
+      "import_sidecar_sha256": "913fb584228d5eac5a58c9659e5ea7535254f34844c7458573aefcba748a27f8",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C4",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "dd4dcdf4e1b6d11c80cfdb27a970ccaca4deb7d6ec76dbedb137850648af86a8",
+      "import_sidecar_sha256": "c35b7b8c6df93d2ad500050e950e8c204c75a415e446859ec03e98b99bc705d8",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "C4",
+      "level": "Collision",
+      "glb_sha256_verified": "74df96001b36d80ff293cfb048b1dad1713da2d9073dad3fdc40508867bc3cce",
+      "import_sidecar_sha256": "2c864bfabe5a6bde3fc0fff3c24842f48666f8fc11803283feef01f9695bbe01",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D1",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "3fcb817a417611bff4dfd4335a1f27a3e541610fecc803fec2d4df5397526fd1",
+      "import_sidecar_sha256": "1a1242ddf635912c2ce5ce5ff672b38ab05f6ce6f25d049915a956dff4ed1380",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D1",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "1ce150354ab3a9850df70bda19cd5385e282f15fd1ff324376ecfebb19cb9433",
+      "import_sidecar_sha256": "c17333e6807cba0fd2271381ec6b094661b8568d27e7873a12d4b1f5b41a530e",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D1",
+      "level": "Collision",
+      "glb_sha256_verified": "e2b6af9eb092f87d822ec7654237dcb18a9b1867f4b0d4058297b1863e0a53ca",
+      "import_sidecar_sha256": "a85269ea2284962180651c4fccdf06337aefc0a008ca0e89ff86b4235a9805db",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D2",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "b09dd7b9a2176b58ff8525317d5012b93688ec7473d1cd9e455aff7034a7414e",
+      "import_sidecar_sha256": "536dfa75cc884530875c50a85c46c4bd740d26a167b725620f3c05fa47875747",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D2",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "f8fd945c76866b5ce05fe59a188965862c0152baf454c475ffe5bb4128074096",
+      "import_sidecar_sha256": "c41f7184c11c3a4f7f325cc6e5a60d04df67c2d503df4b0977c2b2444956d1e8",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D2",
+      "level": "Collision",
+      "glb_sha256_verified": "c97619142ba3320e7e30ce3e5bb62aebced619ad653d5123b7c214b1909754a5",
+      "import_sidecar_sha256": "c5bb80af5b76540fec16b2593ba077d68d41fca3736459be6f8ae89557b922ad",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D3",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "0c283f7c84a30dee52405ee28e5166073216bace5549ba5d6da646194d41e8db",
+      "import_sidecar_sha256": "7d3c7d00e6002279a417900573df53db705996211d914522aa9bf72108028460",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D3",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "0d290da4267950d9a66c131ab8ccae7c302c2041ec63e04a24cf30a9e31ebecc",
+      "import_sidecar_sha256": "bef10f34b98d7437982323d880a3092f6b4e729b432c88ac261d0aed38756faa",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D3",
+      "level": "Collision",
+      "glb_sha256_verified": "aa75d1053eb0d37e8eb3de27676d3ec13264f6ff3660e463d495a949ea97da28",
+      "import_sidecar_sha256": "2eaabd9dee91027c0b5ee680d35f28d98322b96fb0c99dc9bfa11576a32bd838",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D4",
+      "level": "Scene_LOD1",
+      "glb_sha256_verified": "cba6e0e5a8e19e81d09a8270f3f51d58454f2042bc27d18a7f9501463bb64883",
+      "import_sidecar_sha256": "fed8b7612ebcc3a5d8c46676743de2cfae205247a5f17e789fd9aaa28e9a9cd2",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D4",
+      "level": "Scene_LOD2",
+      "glb_sha256_verified": "0cd3e8fde2624ba77a16c76adb22df61cc9c670285e73b478d5380c6ac7f9994",
+      "import_sidecar_sha256": "d6b1ec6db0b1ec6d56dc4e3de20a2ea1364b8b344653f0854ec966e3cb1e3b79",
+      "meshes/force_disable_compression": true
+    },
+    {
+      "id": "D4",
+      "level": "Collision",
+      "glb_sha256_verified": "a246a62f9dded0f0a536216136419c7b065515655ee65662f5058f51f4de9f67",
+      "import_sidecar_sha256": "42396ddc3271f48b106589238b3e5a15220a391d01961023469fc897fc98b713",
+      "meshes/force_disable_compression": true
+    }
+  ],
+  "texture_dependencies": [
+    {
+      "uri": "../../textures/c2f9ce9a490d4aa8d62ea39ec545bf69cb1a29f51b95b24faf2befd9c0f25418.png",
+      "path": "res://textures/c2f9ce9a490d4aa8d62ea39ec545bf69cb1a29f51b95b24faf2befd9c0f25418.png",
+      "sha256": "c2f9ce9a490d4aa8d62ea39ec545bf69cb1a29f51b95b24faf2befd9c0f25418",
+      "file_bytes": 74190
+    },
+    {
+      "uri": "../../textures/cee0c31746f4d482daea48108c400b6a1673c9ae508b98793098f0edff122387.png",
+      "path": "res://textures/cee0c31746f4d482daea48108c400b6a1673c9ae508b98793098f0edff122387.png",
+      "sha256": "cee0c31746f4d482daea48108c400b6a1673c9ae508b98793098f0edff122387",
+      "file_bytes": 608148
+    },
+    {
+      "uri": "../../textures/c579f4083830b895345839e6e8e9ca5c93d46cd94b2d7e35481c5643a27b580e.png",
+      "path": "res://textures/c579f4083830b895345839e6e8e9ca5c93d46cd94b2d7e35481c5643a27b580e.png",
+      "sha256": "c579f4083830b895345839e6e8e9ca5c93d46cd94b2d7e35481c5643a27b580e",
+      "file_bytes": 15888
+    },
+    {
+      "uri": "../../textures/2e4c2e0775052822a2f203439a29f4448a148cd84f9073f69005dd9094027002.png",
+      "path": "res://textures/2e4c2e0775052822a2f203439a29f4448a148cd84f9073f69005dd9094027002.png",
+      "sha256": "2e4c2e0775052822a2f203439a29f4448a148cd84f9073f69005dd9094027002",
+      "file_bytes": 79428
+    },
+    {
+      "uri": "../../textures/f487a4f79879e405aa8853062cbbf22620470a1d0e04bf2a3443d2f2deeaccf7.png",
+      "path": "res://textures/f487a4f79879e405aa8853062cbbf22620470a1d0e04bf2a3443d2f2deeaccf7.png",
+      "sha256": "f487a4f79879e405aa8853062cbbf22620470a1d0e04bf2a3443d2f2deeaccf7",
+      "file_bytes": 607740
+    },
+    {
+      "uri": "../../textures/3ad858f92627aa40d1c555cfba872d76602a765c47ce5666cf63745be60a3d2e.png",
+      "path": "res://textures/3ad858f92627aa40d1c555cfba872d76602a765c47ce5666cf63745be60a3d2e.png",
+      "sha256": "3ad858f92627aa40d1c555cfba872d76602a765c47ce5666cf63745be60a3d2e",
+      "file_bytes": 15888
+    },
+    {
+      "uri": "../../textures/7c9545a97a2186c4e3d1b4ca40f4017f01b340e0264ad65d3638c49340b98189.png",
+      "path": "res://textures/7c9545a97a2186c4e3d1b4ca40f4017f01b340e0264ad65d3638c49340b98189.png",
+      "sha256": "7c9545a97a2186c4e3d1b4ca40f4017f01b340e0264ad65d3638c49340b98189",
+      "file_bytes": 82421
+    },
+    {
+      "uri": "../../textures/119f0ccb010352f43e10ceb24ca787b878907dc7ba539f0625fefba088eed1d2.png",
+      "path": "res://textures/119f0ccb010352f43e10ceb24ca787b878907dc7ba539f0625fefba088eed1d2.png",
+      "sha256": "119f0ccb010352f43e10ceb24ca787b878907dc7ba539f0625fefba088eed1d2",
+      "file_bytes": 608155
+    },
+    {
+      "uri": "../../textures/a944e1c20a34b463e24d94015d9d9fc06d3760dd3a722f1cfd8afd3e01ffc18d.png",
+      "path": "res://textures/a944e1c20a34b463e24d94015d9d9fc06d3760dd3a722f1cfd8afd3e01ffc18d.png",
+      "sha256": "a944e1c20a34b463e24d94015d9d9fc06d3760dd3a722f1cfd8afd3e01ffc18d",
+      "file_bytes": 73722
+    },
+    {
+      "uri": "../../textures/c739d027ac27472bfc2c4f01b57a0c845e454c079c3e37998f57da7332a778f3.png",
+      "path": "res://textures/c739d027ac27472bfc2c4f01b57a0c845e454c079c3e37998f57da7332a778f3.png",
+      "sha256": "c739d027ac27472bfc2c4f01b57a0c845e454c079c3e37998f57da7332a778f3",
+      "file_bytes": 607693
+    },
+    {
+      "uri": "../../textures/00968c3737fddd84a405585cc18fd833a34861e2d42fa6f534e8295dae556248.png",
+      "path": "res://textures/00968c3737fddd84a405585cc18fd833a34861e2d42fa6f534e8295dae556248.png",
+      "sha256": "00968c3737fddd84a405585cc18fd833a34861e2d42fa6f534e8295dae556248",
+      "file_bytes": 82784
+    },
+    {
+      "uri": "../../textures/7ee0387fd4749a64a9257eae4870ed889ea2bc0507cad1916691c0de8d742dc8.png",
+      "path": "res://textures/7ee0387fd4749a64a9257eae4870ed889ea2bc0507cad1916691c0de8d742dc8.png",
+      "sha256": "7ee0387fd4749a64a9257eae4870ed889ea2bc0507cad1916691c0de8d742dc8",
+      "file_bytes": 608008
+    },
+    {
+      "uri": "../../textures/a2883dd425c85c3de27b80e1c6e6d08ea8ea441f99cc2ca0bf55056bf6b37098.png",
+      "path": "res://textures/a2883dd425c85c3de27b80e1c6e6d08ea8ea441f99cc2ca0bf55056bf6b37098.png",
+      "sha256": "a2883dd425c85c3de27b80e1c6e6d08ea8ea441f99cc2ca0bf55056bf6b37098",
+      "file_bytes": 2065236
+    },
+    {
+      "uri": "../../textures/3425993f126ebd0b56549f3737ae82058d1198d2311aadd8f882fd731c4d3634.png",
+      "path": "res://textures/3425993f126ebd0b56549f3737ae82058d1198d2311aadd8f882fd731c4d3634.png",
+      "sha256": "3425993f126ebd0b56549f3737ae82058d1198d2311aadd8f882fd731c4d3634",
+      "file_bytes": 54309
+    },
+    {
+      "uri": "../../textures/40bcbc7020e6c9fc168d416b21460589818cbd721911607525e12e75b6fa8a8d.png",
+      "path": "res://textures/40bcbc7020e6c9fc168d416b21460589818cbd721911607525e12e75b6fa8a8d.png",
+      "sha256": "40bcbc7020e6c9fc168d416b21460589818cbd721911607525e12e75b6fa8a8d",
+      "file_bytes": 7623265
+    },
+    {
+      "uri": "../../textures/19b5f1fa1419c80b08bf4625ad87312af0570a231bb081d4343a676b03a7a4f1.png",
+      "path": "res://textures/19b5f1fa1419c80b08bf4625ad87312af0570a231bb081d4343a676b03a7a4f1.png",
+      "sha256": "19b5f1fa1419c80b08bf4625ad87312af0570a231bb081d4343a676b03a7a4f1",
+      "file_bytes": 80140
+    },
+    {
+      "uri": "../../textures/41ec20f59f7dbaba34d82289ab10a5600fb634197ad2fb5f4681ef889d3dbe05.png",
+      "path": "res://textures/41ec20f59f7dbaba34d82289ab10a5600fb634197ad2fb5f4681ef889d3dbe05.png",
+      "sha256": "41ec20f59f7dbaba34d82289ab10a5600fb634197ad2fb5f4681ef889d3dbe05",
+      "file_bytes": 2290111
+    },
+    {
+      "uri": "../../textures/deb6faf65c1b4743607f017328863cfec43ffc2c4a87b3e7623b0c6c3dfc389b.png",
+      "path": "res://textures/deb6faf65c1b4743607f017328863cfec43ffc2c4a87b3e7623b0c6c3dfc389b.png",
+      "sha256": "deb6faf65c1b4743607f017328863cfec43ffc2c4a87b3e7623b0c6c3dfc389b",
+      "file_bytes": 2296484
+    },
+    {
+      "uri": "../../textures/851c357318d8d5ac74c9ecba32e356d51b0676009fccafe70763ca9701676057.png",
+      "path": "res://textures/851c357318d8d5ac74c9ecba32e356d51b0676009fccafe70763ca9701676057.png",
+      "sha256": "851c357318d8d5ac74c9ecba32e356d51b0676009fccafe70763ca9701676057",
+      "file_bytes": 606835
+    },
+    {
+      "uri": "../../textures/a751f5f8b0d317f159e2bcca050fab495c862a1c99083ca973bc2f7d0be1dc7e.png",
+      "path": "res://textures/a751f5f8b0d317f159e2bcca050fab495c862a1c99083ca973bc2f7d0be1dc7e.png",
+      "sha256": "a751f5f8b0d317f159e2bcca050fab495c862a1c99083ca973bc2f7d0be1dc7e",
+      "file_bytes": 88712
+    },
+    {
+      "uri": "../../textures/96805c3b8da314aa38c3f1d1adf5bc3c2a89cfa177c34cd1ea62f2ac90298852.png",
+      "path": "res://textures/96805c3b8da314aa38c3f1d1adf5bc3c2a89cfa177c34cd1ea62f2ac90298852.png",
+      "sha256": "96805c3b8da314aa38c3f1d1adf5bc3c2a89cfa177c34cd1ea62f2ac90298852",
+      "file_bytes": 88726
+    },
+    {
+      "uri": "../../textures/9b7d307618cada3d4c170264e7e4dea0e03f2aa0e007498411dd5d79768dc5f3.png",
+      "path": "res://textures/9b7d307618cada3d4c170264e7e4dea0e03f2aa0e007498411dd5d79768dc5f3.png",
+      "sha256": "9b7d307618cada3d4c170264e7e4dea0e03f2aa0e007498411dd5d79768dc5f3",
+      "file_bytes": 88645
+    },
+    {
+      "uri": "../../textures/3f0e65c9d97db3aee20b05307d84c6c3aa4dbf1b815069218ee1271a3fbd87c1.png",
+      "path": "res://textures/3f0e65c9d97db3aee20b05307d84c6c3aa4dbf1b815069218ee1271a3fbd87c1.png",
+      "sha256": "3f0e65c9d97db3aee20b05307d84c6c3aa4dbf1b815069218ee1271a3fbd87c1",
+      "file_bytes": 608003
+    },
+    {
+      "uri": "../../textures/b0b359e51388f8132eef5b776b46173b9b3361dedc698d9a50cabbb477e9d236.png",
+      "path": "res://textures/b0b359e51388f8132eef5b776b46173b9b3361dedc698d9a50cabbb477e9d236.png",
+      "sha256": "b0b359e51388f8132eef5b776b46173b9b3361dedc698d9a50cabbb477e9d236",
+      "file_bytes": 46216
+    },
+    {
+      "uri": "../../textures/f125addbc5ad4f58de7854fc5c229d2e5dbb65b26fa9fde421a44474360af156.png",
+      "path": "res://textures/f125addbc5ad4f58de7854fc5c229d2e5dbb65b26fa9fde421a44474360af156.png",
+      "sha256": "f125addbc5ad4f58de7854fc5c229d2e5dbb65b26fa9fde421a44474360af156",
+      "file_bytes": 91909
+    },
+    {
+      "uri": "../../textures/1f8d5cc12f609c516195f24a91daf7246e170df47842a1d9006ac66dca5fa283.png",
+      "path": "res://textures/1f8d5cc12f609c516195f24a91daf7246e170df47842a1d9006ac66dca5fa283.png",
+      "sha256": "1f8d5cc12f609c516195f24a91daf7246e170df47842a1d9006ac66dca5fa283",
+      "file_bytes": 88515
+    },
+    {
+      "uri": "../../textures/7453ef990765cf32f1d2669ba82504105552b30e599fc69f0ab4c545f05b2c48.png",
+      "path": "res://textures/7453ef990765cf32f1d2669ba82504105552b30e599fc69f0ab4c545f05b2c48.png",
+      "sha256": "7453ef990765cf32f1d2669ba82504105552b30e599fc69f0ab4c545f05b2c48",
+      "file_bytes": 71460
+    },
+    {
+      "uri": "../../textures/8ce5f0c7f8568143efc91a8c18fd38c0115c2308badfe268a7921d632b10fe7f.png",
+      "path": "res://textures/8ce5f0c7f8568143efc91a8c18fd38c0115c2308badfe268a7921d632b10fe7f.png",
+      "sha256": "8ce5f0c7f8568143efc91a8c18fd38c0115c2308badfe268a7921d632b10fe7f",
+      "file_bytes": 6408588
+    },
+    {
+      "uri": "../../textures/6a63e846e11fc1f27013856b5f6aaeefe8f89e1d2260e3bf48837c4c0caf6100.png",
+      "path": "res://textures/6a63e846e11fc1f27013856b5f6aaeefe8f89e1d2260e3bf48837c4c0caf6100.png",
+      "sha256": "6a63e846e11fc1f27013856b5f6aaeefe8f89e1d2260e3bf48837c4c0caf6100",
+      "file_bytes": 6835262
+    },
+    {
+      "uri": "../../textures/8e5e787a1ca5403ad67b24975c39b66947d3ae9e15669b5979cbbcdd7702c40d.png",
+      "path": "res://textures/8e5e787a1ca5403ad67b24975c39b66947d3ae9e15669b5979cbbcdd7702c40d.png",
+      "sha256": "8e5e787a1ca5403ad67b24975c39b66947d3ae9e15669b5979cbbcdd7702c40d",
+      "file_bytes": 8182232
+    }
+  ],
+  "collision_adapter": "StaticBody3D per position-connected component; exact geometric boxes use BoxShape3D after eight-corner/six-face-area/outward-volume verification, other components use ConcavePolygonShape3D; local AABB center subtracted from shape vertices and added to body transform; no geometry discarded",
+  "note": "Exact delivered helper was executed in a fresh project. These are actual sidecar/GLB checks, not suggested settings."
+}

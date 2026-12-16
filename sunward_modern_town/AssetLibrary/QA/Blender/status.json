@@ -1,0 +1,19 @@
+{
+  "status": "STABLE v2: 175/175 Blender roundtrip pass",
+  "counts": {
+    "independent_assets": 72,
+    "LOD0": 72,
+    "LOD1": 38,
+    "Collision": 65
+  },
+  "total_bytes": 250312476,
+  "exports_stable": true,
+  "manifest_sha256": "253949dd4d131352ac74c25dcca09601f9a79ac303f9dd90d255c3b262efd4c2",
+  "repairs": [
+    "Active-scene-only prevents other source scenes leaking into GLB",
+    "Collision proxies stripped of unnecessary materials/textures",
+    "All collision meshes outward face winding; zero negative or zero signed volumes after clean reimport",
+    "6 visual GLB files preserve nondefault glass IOR via valid KHR_materials_ior, with BIN unchanged"
+  ],
+  "scope": "GLB exchange verification passed, Godot physics and independent final material verification pending"
+}

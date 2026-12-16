@@ -1,0 +1,75 @@
+{
+  "observed_utc": "2026-10-19T14:51:30Z",
+  "stage": "Pre-import manifest and GLB node inspection",
+  "status": "blocked_town_import_pending_coordinate_fix",
+  "findings": [
+    {
+      "id": "D4",
+      "level": "Scene_LOD1",
+      "bounds_blender_zup": [
+        [
+          300,
+          300,
+          -0.16
+        ],
+        [
+          385,
+          385,
+          10.918968200683594
+        ]
+      ]
+    },
+    {
+      "id": "D4",
+      "level": "Collision",
+      "bounds_blender_zup": [
+        [
+          -11,
+          -11,
+          0.1599999964237213
+        ],
+        [
+          11,
+          11,
+          6.159999847412109
+        ]
+      ],
+      "sha256": "f903f06d61ec8ee85025dbfeb1af1fbf400eabdc94c6fb1704ef15705ab40c7e",
+      "node_transforms": "First two mesh nodes have no translation or matrix; already-baked vertices centered at origin"
+    },
+    {
+      "id": "A1",
+      "level": "Collision",
+      "bounds_blender_zup": [
+        [
+          -11,
+          -11,
+          0.1599999964237213
+        ],
+        [
+          11,
+          11,
+          9.15999984741211
+        ]
+      ]
+    },
+    {
+      "id": "D4",
+      "level": "Scene_LOD2",
+      "bounds_blender_zup": [
+        [
+          -11,
+          -11,
+          0
+        ],
+        [
+          381.1400146484375,
+          381.20001220703125,
+          8.297208786010742
+        ]
+      ]
+    }
+  ],
+  "assembler_diagnosis": "Hidden source objects had valid location/rotation but unrefreshed matrix_world after switching scenes; assembler will derive explicit matrix_basis and parent-chain transforms and verify each building against plan components.",
+  "actual_town_imports_for_failed_revision": 0
+}

@@ -1,0 +1,89 @@
+{
+  "changes": [
+    {
+      "file": "native_runtime/districts/RT_A1_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 25
+    },
+    {
+      "file": "native_runtime/districts/RT_A2_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 21
+    },
+    {
+      "file": "native_runtime/districts/RT_A3_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 21
+    },
+    {
+      "file": "native_runtime/districts/RT_A3_LOD0.blend",
+      "images_redirected_to_identical_shared_bytes": 6
+    },
+    {
+      "file": "native_runtime/districts/RT_A4_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 20
+    },
+    {
+      "file": "native_runtime/districts/RT_B1_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 20
+    },
+    {
+      "file": "native_runtime/districts/RT_B2_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 24
+    },
+    {
+      "file": "native_runtime/districts/RT_B2_LOD0.blend",
+      "images_redirected_to_identical_shared_bytes": 10
+    },
+    {
+      "file": "native_runtime/districts/RT_B3_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 23
+    },
+    {
+      "file": "native_runtime/districts/RT_B3_LOD0.blend",
+      "images_redirected_to_identical_shared_bytes": 8
+    },
+    {
+      "file": "native_runtime/districts/RT_B4_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 20
+    },
+    {
+      "file": "native_runtime/districts/RT_C1_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 20
+    },
+    {
+      "file": "native_runtime/districts/RT_C2_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 24
+    },
+    {
+      "file": "native_runtime/districts/RT_C3_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 25
+    },
+    {
+      "file": "native_runtime/districts/RT_C3_LOD0.blend",
+      "images_redirected_to_identical_shared_bytes": 6
+    },
+    {
+      "file": "native_runtime/districts/RT_C4_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 21
+    },
+    {
+      "file": "native_runtime/districts/RT_D1_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 20
+    },
+    {
+      "file": "native_runtime/districts/RT_D2_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 21
+    },
+    {
+      "file": "native_runtime/districts/RT_D3_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 20
+    },
+    {
+      "file": "native_runtime/districts/RT_D4_LOD1.blend",
+      "images_redirected_to_identical_shared_bytes": 22
+    },
+    {
+      "file": "native_authoring/Sunward_Authoring_Editable.blend",
+      "images_redirected_to_identical_shared_bytes": 59
+    }
+  ],
+  "method": "Reuse only byte-identical files already supplied for glTF; no colour-space or pixels changed. Native-only images remain separately included."
+}
