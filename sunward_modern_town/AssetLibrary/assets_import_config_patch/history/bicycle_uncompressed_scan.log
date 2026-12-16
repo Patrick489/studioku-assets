@@ -1,4 +1,0 @@
-Godot Engine v4.6.3.stable.official.7d41c59c4 - https://godotengine.org
-
-TRIANGLE_SCAN LOD0/bicycle passed triangles=17352 degenerate=0 exact_zero=0 small_nonzero=1536
-TRIANGLE_SCAN_SUMMARY {"assets":1,"degenerate_triangles":0,"exact_zero_triangles":0,"failed_assets":0,"mesh_instances":1,"passed_assets":1,"small_nonzero_triangles":1536,"status":"passed","surfaces":8,"triangles":17352}
